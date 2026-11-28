@@ -2,46 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-release-wr-odell-beckham-jr-but-will-re-sign-him-to-the-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Vikings release WR Odell Beckham Jr., but will re-sign him to the practice squad",
-      "published_at": "2026-11-10T21:48:43.000Z",
-      "observed_at": "2026-11-10T22:00:28.594Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/agent-brandon-aiyuk-plans-to-play-this-season-likely-with-somebody-that-knows-him",
-      "source_name": "NFL.com",
-      "headline": "Agent: Brandon Aiyuk plans to play this season, likely with 'somebody that knows him'",
-      "published_at": "2026-11-10T07:46:06.000Z",
-      "observed_at": "2026-11-10T22:20:24.575Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-on-giants-not-adding-a-running-back-they-know-what-i-can-do",
       "source_name": "Pro Football Talk",
       "headline": "Cam Skattebo on Giants not adding a running back: They know what I can do",
@@ -41919,6 +41879,45 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/part-one-of-quarterback-of-the-future-is-posted",
+      "source_name": "Pro Football Talk",
+      "headline": "Part One of Quarterback of the Future is posted",
+      "published_at": "2026-11-28T20:06:36.000Z",
+      "observed_at": "2026-11-28T20:10:16.957Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tetairoa-mcmillan-has-no-injury-designation-for-monday-night",
+      "source_name": "Pro Football Talk",
+      "headline": "Tetairoa McMillan has no injury designation for Monday night",
+      "published_at": "2026-11-28T20:00:37.000Z",
+      "observed_at": "2026-11-28T20:10:16.957Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "TB"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
