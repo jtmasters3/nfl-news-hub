@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-trade-deadline-takeaways-kirk-cousins-jonathan-taylor",
-      "source_name": "FOX Sports",
-      "headline": "Did The Vikings Win The Deadline? 5 Takeaways From The NFL Trade Deadline",
-      "published_at": "2026-11-10T23:38:00.000Z",
-      "observed_at": "2026-11-10T23:40:24.178Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN"
-      ],
-      "detected_category": "trade",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/jaguars-trade-deadline-eagles-bengals",
       "source_name": "FOX Sports",
       "headline": "All-In Jaguars Were Smart To Pounce At Trade Deadline To Give Them Title Shot",
@@ -41923,6 +41902,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-fined-26-867-for-two-infractions-before-being-ejected-last-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "DK Metcalf fined $26,867 for two infractions before being ejected last Sunday",
+      "published_at": "2026-11-28T21:49:51.000Z",
+      "observed_at": "2026-11-28T22:00:29.330Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
