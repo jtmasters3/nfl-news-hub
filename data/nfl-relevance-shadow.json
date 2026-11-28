@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/at-4-5-cowboys-stand-down-at-trade-deadline-and-are-going-with-what-they-got",
-      "source_name": "NFL.com",
-      "headline": "At 4-5, Cowboys stand down at trade deadline and are going with what they got",
-      "published_at": "2026-11-10T10:16:06.000Z",
-      "observed_at": "2026-11-10T22:50:17.921Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "trade",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-cousins-led-vikings-arizona-upset-utah",
       "source_name": "FOX Sports",
       "headline": "Favorite 'Dogs: Back Cousins-Led Vikings; Arizona To Upset Utah",
@@ -41918,6 +41897,29 @@
       "detected_category": "live_game_state",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-activate-wr-andrei-iosivas",
+      "source_name": "Pro Football Talk",
+      "headline": "Bengals activate WR Andrei Iosivas",
+      "published_at": "2026-11-28T21:13:32.000Z",
+      "observed_at": "2026-11-28T21:20:19.814Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "NO"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
