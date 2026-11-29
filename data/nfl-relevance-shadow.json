@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-which-teams-favored-vie-super-bowl-lxi",
-      "source_name": "FOX Sports",
-      "headline": "2026 NFL Odds: Which Teams Are Favored To Vie For Super Bowl LXI?",
-      "published_at": "2026-11-11T14:35:03.000Z",
-      "observed_at": "2026-11-11T14:40:19.965Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/it-was-a-quiet-trade-deadline-for-the-steelers-will-they-regret-it",
       "source_name": "NFL.com",
       "headline": "It was a quiet trade deadline for the Steelers. Will they regret it?",
@@ -41926,6 +41904,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-reportedly-threatened-to-expose-everything-before-being-benched",
+      "source_name": "Pro Football Talk",
+      "headline": "Aaron Rodgers reportedly threatened to \"expose everything\" before being benched",
+      "published_at": "2026-11-29T13:13:04.000Z",
+      "observed_at": "2026-11-29T13:20:20.294Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
