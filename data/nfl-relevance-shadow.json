@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-11",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Browns to start QB Deshaun Watson vs. Texans",
-      "published_at": "2026-11-11T03:23:23.000Z",
-      "observed_at": "2026-11-11T15:40:23.456Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/commanders-vs-giants-three-must-know-storylines-for-thursday-s-week-10-prime-time-game",
       "source_name": "NFL.com",
       "headline": "Commanders vs. Giants: Three must-know storylines for Thursday's Week 10 prime-time game",
@@ -41923,6 +41901,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-week-12-injuries-to-monitor-for-sunday-s-games",
+      "source_name": "NFL.com",
+      "headline": "NFL Week 12 injuries to monitor for Sunday's games",
+      "published_at": "2026-11-29T02:29:31.000Z",
+      "observed_at": "2026-11-29T14:40:17.091Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
