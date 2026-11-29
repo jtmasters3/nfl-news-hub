@@ -2,40 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-tomlin-on-coaching-again-ill-cross-that-bridge-when-i-come-to-it",
-      "source_name": "Pro Football Talk",
-      "headline": "Mike Tomlin on coaching again: \"I'll cross that bridge when I come to it\"",
-      "published_at": "2026-11-11T18:02:33.000Z",
-      "observed_at": "2026-11-11T18:10:17.920Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-josh-jacobs-could-return-in-2-3-weeks-from-broken-finger",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: Josh Jacobs could return in 2-3 weeks from broken finger",
-      "published_at": "2026-11-11T18:15:04.000Z",
-      "observed_at": "2026-11-11T18:20:18.540Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-kickers-in-week-10",
       "source_name": "NFL.com",
       "headline": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Kickers in Week 10",
@@ -41922,6 +41888,50 @@
         "HOU"
       ],
       "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-anderson-is-questionable-to-return-with-an-eye-injury",
+      "source_name": "Pro Football Talk",
+      "headline": "Will Anderson is questionable to return with an eye injury",
+      "published_at": "2026-11-29T18:40:22.000Z",
+      "observed_at": "2026-11-29T18:50:18.384Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "HOU"
+      ],
+      "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-buccaneers-monday-night-game-isnt-sold-out",
+      "source_name": "Pro Football Talk",
+      "headline": "Panthers-Buccaneers Monday night game isn't sold out",
+      "published_at": "2026-11-29T18:33:44.000Z",
+      "observed_at": "2026-11-29T18:50:18.384Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "TB"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
