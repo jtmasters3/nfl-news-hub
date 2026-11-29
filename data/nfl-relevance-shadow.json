@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-how-to-watch-week-10-nfl-games-schedule-munich-game-details-and-more",
-      "source_name": "NFL.com",
-      "headline": "NFL+: How to watch Week 10 NFL games, schedule, Munich game details, and more",
-      "published_at": "2026-11-11T05:29:54.000Z",
-      "observed_at": "2026-11-11T17:30:30.001Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-k-cam-little-is-the-afc-special-teams-player-of-the-week",
       "source_name": "Pro Football Talk",
       "headline": "Jaguars K Cam Little is the AFC special teams player of the week",
@@ -41898,6 +41881,27 @@
         "NYJ"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-bench-harrison-butker-justin-tucker-will-kick-this-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Chiefs bench Harrison Butker; Justin Tucker will kick this week",
+      "published_at": "2026-11-29T17:57:18.000Z",
+      "observed_at": "2026-11-29T18:10:19.752Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
