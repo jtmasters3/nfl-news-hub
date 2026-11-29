@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/mike-tomlin-i-haven-t-given-one-iota-of-thought-about-return-to-coaching",
-      "source_name": "NFL.com",
-      "headline": "Mike Tomlin: 'I haven't given one iota of thought' about return to coaching",
-      "published_at": "2026-11-11T09:01:10.000Z",
-      "observed_at": "2026-11-12T00:00:26.789Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-limited-in-his-return-to-practice",
       "source_name": "Pro Football Talk",
       "headline": "Deebo Samuel limited in his return to practice",
@@ -41954,6 +41937,27 @@
       "detected_teams": [
         "ARI",
         "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-not-starting-marlon-humphrey-was-a-football-decision",
+      "source_name": "Pro Football Talk",
+      "headline": "Jesse Minter: Not starting Marlon Humphrey was a football decision",
+      "published_at": "2026-11-29T23:38:27.000Z",
+      "observed_at": "2026-11-29T23:40:21.526Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
