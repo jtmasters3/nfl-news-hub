@@ -964756,7 +964756,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-11-26T16:10:24.103Z",
-      "updated_at": "2026-11-29T13:50:27.940Z",
+      "updated_at": "2026-11-29T17:00:29.533Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -964764,9 +964764,9 @@
       },
       "source_story": {
         "post_headline": "AARON RODGERS CURRENTLY HAS NO SUITORS",
-        "base_image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/a5d3b1ed-nfl-16x9-1.jpg?ve=1&tl=1",
+        "base_image_url": "https://a57.foxsports.com/statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/1294/728/aaron-rodgers-1.jpg?ve=1&tl=1",
         "source_name": "FOX Sports",
-        "source_url": "https://www.foxsports.com/stories/nfl/jay-glazer-details-how-aaron-rodgers-steelers-exit-unfolded",
+        "source_url": "https://www.foxsports.com/stories/nfl/can-steelers-turn-page-aaron-rodgers-jay-glazer-locker-room-mood",
         "category": "contract",
         "teams": [
           "Pittsburgh Steelers",
@@ -986941,7 +986941,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-11-29T06:20:29.121Z",
-      "updated_at": "2026-11-29T06:20:29.144Z",
+      "updated_at": "2026-11-29T17:00:23.701Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -987092,6 +987092,15 @@
         "message": null,
         "at": null,
         "retry_count": 0
+      },
+      "selection": {
+        "destination": "story",
+        "slot_id": "story:2026-11-29T12:00:00-05:00",
+        "selected_at": "2026-11-29T17:00:23.701Z",
+        "window_start": "2026-11-29T16:00:00.000Z",
+        "window_end": "2026-11-29T17:00:00.000Z",
+        "score": 4,
+        "reason": "final_fallback_recent_pool_importance_score_rank"
       }
     },
     "91dbcc9e-a4b9-498a-88d2-432e03c77c9e": {
@@ -987401,7 +987410,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-11-29T12:50:43.306Z",
-      "updated_at": "2026-11-29T16:00:26.814Z",
+      "updated_at": "2026-11-29T17:00:23.701Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -987551,11 +987560,11 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "story",
-        "slot_id": "story:2026-11-29T11:00:00-05:00",
-        "selected_at": "2026-11-29T16:00:26.814Z",
+        "destination": "feed",
+        "slot_id": "feed:2026-11-29T12:00:00-05:00",
+        "selected_at": "2026-11-29T17:00:23.701Z",
         "window_start": "2026-11-29T15:00:00.000Z",
-        "window_end": "2026-11-29T16:00:00.000Z",
+        "window_end": "2026-11-29T17:00:00.000Z",
         "score": 4,
         "reason": "fallback_recent_pool_importance_score_rank"
       }
@@ -1003526,6 +1003535,24 @@
       "status": "selected",
       "story_id": "f1d7bbf7-dfae-4855-a7fa-dbe32671cc8d",
       "processed_at": "2026-11-29T16:00:26.814Z"
+    },
+    "feed:2026-11-29T12:00:00-05:00": {
+      "destination": "feed",
+      "slot_time": "2026-11-29T17:00:00.000Z",
+      "window_start": "2026-11-29T15:00:00.000Z",
+      "window_end": "2026-11-29T17:00:00.000Z",
+      "status": "selected",
+      "story_id": "f1d7bbf7-dfae-4855-a7fa-dbe32671cc8d",
+      "processed_at": "2026-11-29T17:00:23.701Z"
+    },
+    "story:2026-11-29T12:00:00-05:00": {
+      "destination": "story",
+      "slot_time": "2026-11-29T17:00:00.000Z",
+      "window_start": "2026-11-29T16:00:00.000Z",
+      "window_end": "2026-11-29T17:00:00.000Z",
+      "status": "selected",
+      "story_id": "5c4d15ce-f6db-446f-bfdb-3785e734bbbe",
+      "processed_at": "2026-11-29T17:00:23.701Z"
     }
   }
 }
