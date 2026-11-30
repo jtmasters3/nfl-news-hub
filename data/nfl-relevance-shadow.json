@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-lt-charles-cross-practices-for-the-first-time-since-week-7",
-      "source_name": "Pro Football Talk",
-      "headline": "Seahawks LT Charles Cross practices for the first time since Week 7",
-      "published_at": "2026-11-13T00:00:46.000Z",
-      "observed_at": "2026-11-13T00:10:23.470Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/expectation-tiers-redefining-success-all-32-teams-seasons-halfway-point",
-      "source_name": "FOX Sports",
-      "headline": "Expectation Tiers: Redefining Success For All 32 Teams At Season's Halfway Point",
-      "published_at": "2026-11-12T23:55:31.000Z",
-      "observed_at": "2026-11-13T00:20:18.887Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-is-not-on-chargers-injury-report-as-they-begin-prep-for-ravens",
       "source_name": "Pro Football Talk",
       "headline": "Justin Herbert is not on Chargers' injury report as they begin prep for Ravens",
@@ -41977,6 +41939,51 @@
         "NYJ"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-panthers-vs-buccaneers-tv-channel-live-stream-time-nov-30-2026",
+      "source_name": "FOX Sports",
+      "headline": "How to Watch Panthers vs. Buccaneers: TV Channel, Live Stream, Time",
+      "published_at": "2026-11-30T17:17:12.000Z",
+      "observed_at": "2026-11-30T17:20:24.284Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "TB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-dolphins-wr-malik-washington-tore-his-acl-on-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Dolphins WR Malik Washington tore his ACL on Sunday",
+      "published_at": "2026-11-30T17:15:07.000Z",
+      "observed_at": "2026-11-30T17:20:24.284Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA",
+        "NYJ",
+        "WAS"
+      ],
+      "detected_category": "live_game_state",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
