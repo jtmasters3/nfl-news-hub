@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-nov-12",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Latest league updates from Thursday, Nov. 12",
-      "published_at": "2026-11-12T08:45:03.000Z",
-      "observed_at": "2026-11-12T21:00:24.646Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-re-sign-odell-beckham-jr-to-practice-squad",
       "source_name": "Pro Football Talk",
       "headline": "Vikings re-sign Odell Beckham Jr. to practice squad",
@@ -41992,6 +41975,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-didnt-surprise-myself-i-know-what-im-capable-of",
+      "source_name": "Pro Football Talk",
+      "headline": "Anthony Richardson: I didn't surprise myself, I know what I'm capable of",
+      "published_at": "2026-11-30T11:47:09.000Z",
+      "observed_at": "2026-11-30T12:00:29.153Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
