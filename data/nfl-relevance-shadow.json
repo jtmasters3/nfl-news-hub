@@ -2,69 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50463340/thursday-night-football-commanders-giants-highlights",
-      "source_name": "ESPN",
-      "headline": "Follow live: Commanders strike first on 46-yard FG",
-      "published_at": "2026-11-13T01:54:02.000Z",
-      "observed_at": "2026-11-13T02:00:38.168Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50466164/vikings-hyped-welcome-back-leader-kirk-cousins-1st-day-practice",
-      "source_name": "ESPN",
-      "headline": "Jefferson, Vikings see 'joy' in Cousins' first full day back with team",
-      "published_at": "2026-11-13T01:13:38.000Z",
-      "observed_at": "2026-11-13T02:00:38.168Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50464810/cowboys-joey-porter-absence-due-injury-not-contract",
-      "source_name": "ESPN",
-      "headline": "Cowboys CB Porter: Absence is because of ankle injury, not my contract",
-      "published_at": "2026-11-13T01:13:38.000Z",
-      "observed_at": "2026-11-13T02:00:38.168Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50466270/rams-wide-receiver-puka-nacua-ir-knee-toe-injuries",
       "source_name": "ESPN",
       "headline": "Rams put Nacua on IR after all as they make moves at receiver",
@@ -41980,6 +41917,71 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-week-12-sunday-aftermath-how-49ers-flipped-script-vs-seahawks-afc-playoff-race-tightens",
+      "source_name": "NFL.com",
+      "headline": "NFL Week 12 Sunday aftermath: How 49ers flipped script vs. Seahawks; AFC playoff race tightens",
+      "published_at": "2026-11-30T06:08:32.000Z",
+      "observed_at": "2026-11-30T18:20:22.161Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF",
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-were-not-making-a-qb-decision-right-now",
+      "source_name": "Pro Football Talk",
+      "headline": "Mike Macdonald: We're not making a QB decision right now",
+      "published_at": "2026-11-30T18:10:08.000Z",
+      "observed_at": "2026-11-30T18:20:22.161Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SEA"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-commanders-rookie-wr-antonio-williams-to-have-meniscus-surgery",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Commanders rookie WR Antonio Williams to have meniscus surgery",
+      "published_at": "2026-11-30T18:08:34.000Z",
+      "observed_at": "2026-11-30T18:20:22.161Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ARI",
+        "WAS"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
