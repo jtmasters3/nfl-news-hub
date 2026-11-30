@@ -2,10 +2,209 @@
   "schema_version": 1,
   "observations": [
     {
+      "story_id": "6ccc344e-e986-4a81-a96b-eb18dfbcfd75",
+      "headline": "Dan Campbell: Jack Campbell is still improving",
+      "first_published_at": "2026-11-30T21:03:06.000Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
+      "production_importance_score": 6,
+      "enrichment_status": "partial",
+      "subject": {
+        "visual_subject": "Jack Campbell",
+        "visual_subject_type": "player",
+        "subject_match_count": 1,
+        "candidate_count": 1,
+        "player_list_support": true,
+        "player_subject_established": true
+      },
+      "identity": {
+        "player_id": "00-0039018",
+        "display_name": "Jack Campbell",
+        "confidence": "medium",
+        "matched_by": [
+          "visual_subject",
+          "players"
+        ]
+      },
+      "position": {
+        "normalized_position": "unknown",
+        "confidence": "low"
+      },
+      "baseline_role": {
+        "role": "unknown",
+        "confidence": "low"
+      },
+      "fresh_role": {
+        "fresh_role": "unknown",
+        "confidence": "low",
+        "override_applies": false
+      },
+      "effective_role": "unknown",
+      "qb_importance": {
+        "is_qb": false,
+        "qb_importance": "none",
+        "reason_codes": [
+          "not_qb"
+        ]
+      },
+      "star": {
+        "gsis_id": "00-0039018",
+        "as_of": "2026-11-30T21:03:06.000Z",
+        "effective_from": null,
+        "effective_to": null,
+        "star_level": "none",
+        "matched": false,
+        "reason_codes": [
+          "star_record_not_found"
+        ]
+      },
+      "player_context": {
+        "has_player_subject": true,
+        "normalized_position": "unknown",
+        "effective_role": "unknown",
+        "qb_importance": "none",
+        "player_id": "00-0039018",
+        "identity_confidence": "medium",
+        "star_level": "none",
+        "star_matched": false
+      },
+      "editorial_score_preview": {
+        "total_score": 24,
+        "destination": {
+          "feed_fit": "insufficient_magnitude",
+          "story_fit": "insufficient_magnitude",
+          "feed_block_reasons": [
+            "insufficient_magnitude"
+          ],
+          "story_block_reasons": [
+            "insufficient_magnitude"
+          ],
+          "structurally_story_natured": false
+        },
+        "enriched_total": 21.1,
+        "score_delta": -2.9,
+        "score_delta_percent": -12.1,
+        "enriched_destination_preview": {
+          "feed_fit": "insufficient_magnitude",
+          "story_fit": "insufficient_magnitude",
+          "feed_block_reasons": [
+            "insufficient_magnitude"
+          ],
+          "story_block_reasons": [
+            "insufficient_magnitude"
+          ],
+          "structurally_story_natured": false
+        }
+      },
+      "diagnostics": {
+        "subject_match_count": 1,
+        "candidate_count": 1,
+        "historical_player_row_found": false,
+        "temporal_roster_found": true,
+        "temporal_depth_chart_found": true,
+        "temporal_schedule_found": true
+      },
+      "reason_codes": [
+        "player_subject_confirmed",
+        "players_cross_validated",
+        "unique_name_team_unknown",
+        "schedule_week_selected",
+        "schedule_final_kickoff_anchor",
+        "future_schedule_week_rejected",
+        "roster_selected_exact",
+        "depth_chart_selected",
+        "future_roster_rejected",
+        "roster_schedule_anchored",
+        "player_not_in_temporal_roster",
+        "identity_unresolved",
+        "no_role_statement_found",
+        "star_record_not_found"
+      ],
+      "error_message": null
+    },
+    {
+      "story_id": "770c72c6-5ca8-4b2d-8219-bdd2bf106aaf",
+      "headline": "Cowboys open practice window for LB Malachi Lawrence",
+      "first_published_at": "2026-11-30T21:00:32.000Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
+      "production_importance_score": 4,
+      "enrichment_status": "neutral",
+      "subject": {
+        "visual_subject": "Malachi Lawrence",
+        "visual_subject_type": "player",
+        "subject_match_count": 1,
+        "candidate_count": 1,
+        "player_list_support": false,
+        "player_subject_established": false
+      },
+      "identity": {
+        "player_id": "00-0041537",
+        "display_name": "Malachi Lawrence",
+        "confidence": "high",
+        "matched_by": [
+          "visual_subject",
+          "team"
+        ]
+      },
+      "position": null,
+      "baseline_role": null,
+      "fresh_role": null,
+      "effective_role": null,
+      "qb_importance": null,
+      "star": null,
+      "player_context": {
+        "has_player_subject": false,
+        "normalized_position": null,
+        "effective_role": null,
+        "qb_importance": null,
+        "player_id": null,
+        "identity_confidence": null,
+        "star_level": null,
+        "star_matched": false
+      },
+      "editorial_score_preview": {
+        "total_score": 12,
+        "destination": {
+          "feed_fit": "insufficient_magnitude",
+          "story_fit": "insufficient_magnitude",
+          "feed_block_reasons": [
+            "insufficient_magnitude"
+          ],
+          "story_block_reasons": [
+            "insufficient_magnitude"
+          ],
+          "structurally_story_natured": false
+        },
+        "enriched_total": 12,
+        "score_delta": 0,
+        "score_delta_percent": 0,
+        "enriched_destination_preview": {
+          "feed_fit": "insufficient_magnitude",
+          "story_fit": "insufficient_magnitude",
+          "feed_block_reasons": [
+            "insufficient_magnitude"
+          ],
+          "story_block_reasons": [
+            "insufficient_magnitude"
+          ],
+          "structurally_story_natured": false
+        }
+      },
+      "diagnostics": {
+        "subject_match_count": null,
+        "candidate_count": null
+      },
+      "reason_codes": [
+        "player_subject_not_supported_by_players",
+        "players_empty",
+        "unique_name_team_match"
+      ],
+      "error_message": null
+    },
+    {
       "story_id": "c21d2ef2-8927-4cc0-8fe6-a7465dbd1587",
       "headline": "Broncos DL coach Jamar Cain dies at 46",
       "first_published_at": "2026-11-30T07:18:54.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -124,7 +323,7 @@
       "story_id": "bdc862db-9a83-4615-9842-f582ff75f97b",
       "headline": "Inside Aaron Rodgers’ Unprecedented Ultimatum That Resulted In His Departure",
       "first_published_at": "2026-11-30T20:40:25.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -245,7 +444,7 @@
       "story_id": "f391ef05-9107-4642-b399-da0e46eb4b2a",
       "headline": "Troy Aikman has \"every intention\" of calling the Super Bowl",
       "first_published_at": "2026-11-30T20:36:49.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "partial",
       "subject": {
@@ -364,7 +563,7 @@
       "story_id": "af2d2922-1e07-4f6c-abd1-57d6f4f96237",
       "headline": "Joe Burrow on ankle injury: \"I'll be alright\"",
       "first_published_at": "2026-11-29T21:47:56.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -480,7 +679,7 @@
       "story_id": "81ac798f-8a2a-4c2d-9ccb-787dcc0e99a2",
       "headline": "Falcons Add Former Colts QB Daniel Jones After Releasing Tua Tagovailoa",
       "first_published_at": "2026-11-30T20:07:51.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "partial",
       "subject": {
@@ -601,7 +800,7 @@
       "story_id": "02937d66-ca2e-4ffc-932f-3f9fb1c8d685",
       "headline": "Former Colts QB Jones signing with Falcons, sources say",
       "first_published_at": "2026-11-30T07:35:27.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -678,7 +877,7 @@
       "story_id": "c7756d42-fba7-429f-953e-c697b3480362",
       "headline": "Jaguars fear left tackle Walker Little will miss the rest of the season with knee injury",
       "first_published_at": "2026-11-30T12:39:22.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "partial",
       "subject": {
@@ -790,7 +989,7 @@
       "story_id": "aa85ca41-9caf-43fe-8cf8-e489b890fbc4",
       "headline": "Mike Macdonald on Sam Darnold, when healthy: \"I think he's done a good job\"",
       "first_published_at": "2026-11-28T00:44:40.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "neutral",
       "subject": {
@@ -866,7 +1065,7 @@
       "story_id": "3a5a4305-d292-42b6-9f5c-9a8e63a4344a",
       "headline": "Josh Allen, Trevor Lawrence, Jonathan Taylor among nominees for Art Rooney Sportsmanship Award",
       "first_published_at": "2026-11-30T19:41:54.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -945,7 +1144,7 @@
       "story_id": "462096be-bc54-4001-8a16-0e49a0d84fcd",
       "headline": "Todd Monken: Shedeur Sanders has grown leaps and bounds, I expect him to play well",
       "first_published_at": "2026-11-30T19:41:36.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "partial",
       "subject": {
@@ -1058,7 +1257,7 @@
       "story_id": "fc3b5152-fc43-4d14-b976-a98abb91f088",
       "headline": "Report: Deshaun Watson hospitalized, Browns fear torn ACL and more damage in his knee",
       "first_published_at": "2026-11-30T09:34:07.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "partial",
       "subject": {
@@ -1171,7 +1370,7 @@
       "story_id": "3517e0f8-94a2-4b22-8107-c161ad326d20",
       "headline": "Daniel Jones agrees to join Falcons practice squad",
       "first_published_at": "2026-11-30T18:51:46.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "neutral",
       "subject": {
@@ -1250,7 +1449,7 @@
       "story_id": "b17db9b4-7e00-4203-aaf0-bdb2884ddb30",
       "headline": "Report: Commanders rookie WR Antonio Williams to have meniscus surgery",
       "first_published_at": "2026-11-30T18:08:34.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "partial",
       "subject": {
@@ -1368,7 +1567,7 @@
       "story_id": "2aa5202c-812e-4210-a7b1-60f7d5478d58",
       "headline": "Texans 'optimistic' DE Anderson will return vs. Steelers",
       "first_published_at": "2026-11-30T18:47:28.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -1443,7 +1642,7 @@
       "story_id": "aed3c2db-72d6-4f39-9f4b-84e7fc918914",
       "headline": "Dolphins 3rd-year WR Washington suffered torn ACL in loss to Jets",
       "first_published_at": "2026-11-30T18:47:28.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -1510,7 +1709,7 @@
       "story_id": "d40caaad-201d-4950-a876-98114fb5c557",
       "headline": "Kevin Stefanski sticking with Michael Penix Jr.: \"I believe in his ability to bounce back\"",
       "first_published_at": "2026-11-30T18:42:16.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -1590,7 +1789,7 @@
       "story_id": "e144c35d-eb84-438d-b01e-6ea745f0b918",
       "headline": "Protect College Sports Act may hinge on two Monday meetings",
       "first_published_at": "2026-11-30T17:53:17.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -1665,7 +1864,7 @@
       "story_id": "01ef4b76-e1d8-4fc1-94d5-f793d07d9a01",
       "headline": "Colorado Brings Back Deion Sanders For Fifth Season After 5-7 Campaign",
       "first_published_at": "2026-11-30T17:35:56.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -1740,7 +1939,7 @@
       "story_id": "301e4031-c01d-4477-b461-ca7169a0c089",
       "headline": "How to Watch Commanders vs. Giants: TV Channel, Live Stream, Time",
       "first_published_at": "2026-11-12T15:00:22.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -1815,7 +2014,7 @@
       "story_id": "aa5f7d37-5dbf-4720-965b-de420a4f724a",
       "headline": "Report: Dolphins WR Malik Washington tore his ACL on Sunday",
       "first_published_at": "2026-11-30T17:15:07.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -1927,7 +2126,7 @@
       "story_id": "9dd4fb3d-38c0-445d-a9af-9225013c63c6",
       "headline": "David Bailey sets Jets rookie sack record",
       "first_published_at": "2026-11-29T19:18:20.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "partial",
       "subject": {
@@ -2043,7 +2242,7 @@
       "story_id": "645a9be8-746a-4520-bca8-ec616c57633b",
       "headline": "NFL, CFB Weekend Recap: 'We Got Beat Up In November'",
       "first_published_at": "2026-11-30T16:57:48.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -2118,7 +2317,7 @@
       "story_id": "b728fa40-d24b-4357-8ec5-1f86a68c83c9",
       "headline": "Colorado announces Deion Sanders will return for 2027",
       "first_published_at": "2026-11-30T16:44:56.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -2237,7 +2436,7 @@
       "story_id": "be4ff629-2997-4d32-bcf2-02665eeeb057",
       "headline": "Jamie Foxx will host this season's NFL Honors, which will be streamed on Netflix",
       "first_published_at": "2026-11-30T16:30:20.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -2315,7 +2514,7 @@
       "story_id": "0d4e37e4-6949-4085-bbfb-c47bbbd43a6b",
       "headline": "Replay review whiffed on key Fernando Mendoza fumble",
       "first_published_at": "2026-11-30T16:14:40.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -2393,7 +2592,7 @@
       "story_id": "dc6827c3-41be-491c-bdae-c49dad6d4f8e",
       "headline": "Early betting tips for NFL Week 13: Will Cowboys keep it competitive in Seattle?",
       "first_published_at": "2026-11-30T15:50:34.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -2470,7 +2669,7 @@
       "story_id": "edd91850-f3fe-40fa-a9d4-bc405b85b94c",
       "headline": "Free agents: Can you trust Joe Milton to repeat Week 12's success?",
       "first_published_at": "2026-11-30T15:30:15.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -2547,7 +2746,7 @@
       "story_id": "3af8cb6f-d350-4b58-9b30-22516678497a",
       "headline": "Titans' 171 points allowed in last four games is most in four-game stretch since the 2021 Jets",
       "first_published_at": "2026-11-30T15:21:24.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -2622,7 +2821,7 @@
       "story_id": "74c19732-b408-45a2-91e1-e92669599f95",
       "headline": "2026 Super Bowl Odds: 49ers, Bills Still On Top; Cowboys Plummet",
       "first_published_at": "2026-11-30T15:17:18.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -2697,7 +2896,7 @@
       "story_id": "765c2206-e02e-4f79-9f34-e6a678dd5440",
       "headline": "Deshaun Watson carted off the field with apparent leg injury",
       "first_published_at": "2026-11-30T04:22:08.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "partial",
       "subject": {
@@ -2810,7 +3009,7 @@
       "story_id": "240fae81-7c4f-4c3c-b481-7ceb817b9e97",
       "headline": "2026 NFL Odds Week 13: Lines, Spreads, Results For All 14 Games",
       "first_published_at": "2026-11-30T15:06:10.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -2885,7 +3084,7 @@
       "story_id": "e6cd7f9f-1c19-4b36-a89b-5eba2d86aa6c",
       "headline": "John Harbaugh gets his 200th win",
       "first_published_at": "2026-11-30T14:48:03.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -2963,7 +3162,7 @@
       "story_id": "4d76987e-df2b-4724-bba3-5778f81c5973",
       "headline": "Monday Morning NFL Top 10 Rankings: We Have A New No. 1; Bears Move Into Top 3",
       "first_published_at": "2026-11-30T14:44:33.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3038,7 +3237,7 @@
       "story_id": "b3c18b5e-71f1-488d-a5d7-395305a37cd2",
       "headline": "Falcons have given no thought to a quarterback change",
       "first_published_at": "2026-11-30T14:04:14.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3113,7 +3312,7 @@
       "story_id": "e4bfd033-9498-496e-ad47-202fbc2ce6f7",
       "headline": "Texans gathering information after woman says Blake Fisher pushed and slapped her",
       "first_published_at": "2026-11-28T23:32:52.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -3230,7 +3429,7 @@
       "story_id": "de538c5a-e7e4-4a01-ac7b-bcbc65199892",
       "headline": "Why Drew Lock Should Replace Sam Darnold; Falcons' QB Plan Looks Like A Failure",
       "first_published_at": "2026-11-30T13:55:09.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -3309,7 +3508,7 @@
       "story_id": "9775fd96-c1cf-4800-b8d3-87a229f6f5a3",
       "headline": "Sorting 11 NFL teams that might need a new QB in 2027: Barnwell on the Seahawks, Falcons, more",
       "first_published_at": "2026-11-30T13:44:21.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3384,7 +3583,7 @@
       "story_id": "80152f19-a72c-4dc1-b085-f992270ee14d",
       "headline": "Texans block Ravens field goal to send game to OT",
       "first_published_at": "2026-11-29T21:04:54.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3461,7 +3660,7 @@
       "story_id": "20de5f0b-25e3-4091-ad0f-cab58eb96627",
       "headline": "Dak Prescott's red-hot November goes to waste for Cowboys",
       "first_published_at": "2026-11-30T12:07:21.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3540,7 +3739,7 @@
       "story_id": "58d83141-75ae-4838-b07a-d26b2fd5fa3c",
       "headline": "Steelers' confidence in Mason Rudolph born from experience, history",
       "first_published_at": "2026-11-30T12:07:21.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3617,7 +3816,7 @@
       "story_id": "bd4fda18-3253-44eb-b543-b89241ace946",
       "headline": "C.J. Stroud, Marvin Harrison TD makes it 23-23 in Houston",
       "first_published_at": "2026-11-29T20:50:58.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3696,7 +3895,7 @@
       "story_id": "7b2a5b56-be78-4a33-b19b-a1c636a64a8f",
       "headline": "Falcons face critical questions at quarterback as Michael Penix Jr.'s slump continues",
       "first_published_at": "2026-11-30T12:01:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3775,7 +3974,7 @@
       "story_id": "01dd8577-b897-44da-9128-6a1621ea5c4d",
       "headline": "Emotional Richardson makes most of starting nod, sparks Colts' offense in loss",
       "first_published_at": "2026-11-30T00:18:55.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -3848,7 +4047,7 @@
       "story_id": "6bb8cc49-059d-40fc-b7f6-acafd51197a6",
       "headline": "Joe Burrow strengthens MVP position despite subpar day (and Jahmyr Gibbs is lurking)",
       "first_published_at": "2026-11-30T11:39:06.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -3968,7 +4167,7 @@
       "story_id": "60496b01-cc69-4d3a-aa6d-47b1b6181e7f",
       "headline": "Giants WR Xavier Gipson first player with punt return, rushing TDs in same game since 2015",
       "first_published_at": "2026-11-30T11:35:52.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4046,7 +4245,7 @@
       "story_id": "c6830605-39f5-4e58-b0a9-54db994c5af6",
       "headline": "Kyle Shanahan: I think Deebo Samuel's the greatest gadget player of all time",
       "first_published_at": "2026-11-30T11:24:42.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4125,7 +4324,7 @@
       "story_id": "6c25151c-6dcd-4480-9552-7784c1234a74",
       "headline": "How the Lions can get back in division title position: Analyzing the NFC North race",
       "first_published_at": "2026-11-30T11:16:07.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4200,7 +4399,7 @@
       "story_id": "df1c473f-5bff-407a-92be-d55d928859fc",
       "headline": "While Cowboys' season seems lost, they search for answers with difficult stretch ahead",
       "first_published_at": "2026-11-30T11:16:07.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4275,7 +4474,7 @@
       "story_id": "aca73403-d6ac-44ce-bbb1-6d8e69bfd817",
       "headline": "The Xavier Gipson game: How Giants punt returner became a hero in this third stint with team",
       "first_published_at": "2026-11-30T11:16:07.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4354,7 +4553,7 @@
       "story_id": "487d2c60-aa4d-4609-a8ee-43da7db244c5",
       "headline": "Colts enter bye at 3-9, and there's no reason to think Shane Steichen will be fired",
       "first_published_at": "2026-11-30T11:13:19.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -4424,7 +4623,7 @@
       "story_id": "3c1c0af9-c32f-414d-a233-c5dc6ee02f61",
       "headline": "Anxiety, anger and the 'human side' of a coach on the hot seat",
       "first_published_at": "2026-11-30T11:00:10.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4499,7 +4698,7 @@
       "story_id": "3cf74538-17da-419d-acb8-1e2e197c3b59",
       "headline": "Fernando Mendoza's first win proves the Raiders are an ascending team",
       "first_published_at": "2026-11-30T10:46:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4578,7 +4777,7 @@
       "story_id": "b5f8a8b5-624b-4324-b1c0-9d413eca650f",
       "headline": "Can the Panthers snap their Tampa drought? 5 keys to strengthen NFC South lead",
       "first_published_at": "2026-11-30T10:46:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4653,7 +4852,7 @@
       "story_id": "b2e54e09-017e-4ff4-a0d8-b97b68c1ff2d",
       "headline": "Texans are the betting favorites to earn the seventh and final AFC playoff berth",
       "first_published_at": "2026-11-30T10:43:22.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -4728,7 +4927,7 @@
       "story_id": "3105107c-1236-422b-a563-7258d5725638",
       "headline": "Aaron Rodgers, Tua Tagovailoa, Daniel Jones among QBs available for Browns",
       "first_published_at": "2026-11-30T09:58:24.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -4797,7 +4996,7 @@
       "story_id": "340d2fc3-38c5-4cc6-a078-b2d4eea27c47",
       "headline": "Operations - Art Rooney Sportsmanship Award Nominees",
       "first_published_at": "2026-11-30T07:48:11.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -4916,7 +5115,7 @@
       "story_id": "1b15a94c-98b4-44c7-95a0-c56191f3a663",
       "headline": "Thirty-two players nominated for 2026 Art Rooney Sportsmanship Award",
       "first_published_at": "2026-11-30T07:40:21.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -5035,7 +5234,7 @@
       "story_id": "1085ba51-0bcd-4eed-8ab7-b5f2a29c8654",
       "headline": "Mendoza leads Raiders' comeback for 1st win as starter: 'It's in his genetics'",
       "first_published_at": "2026-11-30T06:52:16.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -5112,7 +5311,7 @@
       "story_id": "083c23da-3bb0-4ce6-8e36-f114892ad253",
       "headline": "Could Mike Macdonald bench Sam Darnold? Seahawks coach says 'we need to evaluate'",
       "first_published_at": "2026-11-30T03:01:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -5191,7 +5390,7 @@
       "story_id": "a8af8656-0e64-48d1-96b1-c74cee6118be",
       "headline": "Aaron Rodgers will be inactive for Steelers Friday vs. Broncos; Mason Rudolph to start",
       "first_published_at": "2026-11-25T02:25:46.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "neutral",
       "subject": {
@@ -5268,7 +5467,7 @@
       "story_id": "9b1aef48-d310-4a16-bc9f-5ee171e6714e",
       "headline": "Christian McCaffrey on Seattle insults: \"That's every week for me\"",
       "first_published_at": "2026-11-30T05:25:58.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -5343,7 +5542,7 @@
       "story_id": "8fb8bc5f-8fd4-472c-94fa-9d8e904ae474",
       "headline": "NFC-leading 49ers prove themselves in fiery win over Seahawks: 'We had to fight'",
       "first_published_at": "2026-11-30T05:16:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -5418,7 +5617,7 @@
       "story_id": "611ec81a-f831-4b47-b13b-6ae813442b74",
       "headline": "Breaking down Fernando Mendoza's first two starts: What he's done well, and where he can improve",
       "first_published_at": "2026-11-28T12:24:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -5536,7 +5735,7 @@
       "story_id": "fbbb8d2a-c6c2-41ba-93fb-c886c89fe93a",
       "headline": "Pats take 'step in right direction' behind Stevenson's NFL-best 4-TD day",
       "first_published_at": "2026-11-30T05:02:48.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -5613,7 +5812,7 @@
       "story_id": "ac38c48e-f6dd-46eb-8880-c519d2b178cd",
       "headline": "Todd Monken on Deshaun Watson injury: It does not look good",
       "first_published_at": "2026-11-30T04:57:21.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -5692,7 +5891,7 @@
       "story_id": "853dc87b-fb31-4b7f-882e-be110154e02f",
       "headline": "At 4-24, Cam Ward has most QB losses in first two seasons since 1950",
       "first_published_at": "2026-11-30T04:45:06.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -5771,7 +5970,7 @@
       "story_id": "99bfd430-1103-4f7b-8634-0e50a383309e",
       "headline": "Sunday Night Football: Fernando Mendoza gets first win, Raiders defeat Browns 16-13",
       "first_published_at": "2026-11-30T04:37:57.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -5891,7 +6090,7 @@
       "story_id": "b2eacdbf-5857-4ec7-9e74-ca7e27654753",
       "headline": "2026 NFL fantasy football waiver wire, Week 13: WR Konata Mumpfield, QB Cam Ward among top targets",
       "first_published_at": "2026-11-30T04:31:41.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -5970,7 +6169,7 @@
       "story_id": "db0a862d-56ca-4bf0-89c5-c53b3187e49f",
       "headline": "NFL Week 12 Defining Stats: Historic Comebacks Highlight Holiday Week",
       "first_published_at": "2026-11-30T04:18:10.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -6049,7 +6248,7 @@
       "story_id": "77e4f64d-cd5d-4542-aa0b-5add343411e0",
       "headline": "Jamie Foxx to host 'NFL Honors' LIVE on Netflix on Saturday, Feb. 13",
       "first_published_at": "2026-11-30T03:34:01.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "partial",
       "subject": {
@@ -6168,7 +6367,7 @@
       "story_id": "b4c57271-1cb6-47d8-852e-a06c80bf11f6",
       "headline": "Our guide to remaining NFL Week 12 games: Matchup previews, predictions, picks and nuggets",
       "first_published_at": "2026-11-27T13:09:22.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -6243,7 +6442,7 @@
       "story_id": "abc35251-fdc7-4c91-ba86-c51ca7f2d047",
       "headline": "Fernando Mendoza tosses TD after Browns fumble second-half kickoff",
       "first_published_at": "2026-11-30T03:11:49.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -6320,7 +6519,7 @@
       "story_id": "d51dc8f1-2075-4897-8914-c48e63a7604d",
       "headline": "NFL news roundup: Latest league updates from Thursday, Nov. 26",
       "first_published_at": "2026-11-26T06:46:08.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -6395,7 +6594,7 @@
       "story_id": "ff4c9c86-1eb8-42b2-b658-5af9c28375c1",
       "headline": "Kyle Juszczyk: Nick Emmanwori crossed the line with trash talk",
       "first_published_at": "2026-11-30T02:03:06.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -6475,7 +6674,7 @@
       "story_id": "eb49b415-dc21-4d6c-9bb2-bfffe2f10e0d",
       "headline": "Commanders rookie Williams set for MRI on knee",
       "first_published_at": "2026-11-30T03:06:51.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "neutral",
       "subject": {
@@ -6552,7 +6751,7 @@
       "story_id": "152ba87a-2d78-4551-a955-5fdaf1f1aa0a",
       "headline": "Judge in Jon Gruden's case against NFL believes he's being \"gaslit\" by Gruden",
       "first_published_at": "2026-11-30T03:01:18.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -6671,7 +6870,7 @@
       "story_id": "ed0ea97a-9e79-4fd2-aed7-60c535083320",
       "headline": "Sunday Night Football: Jerry Jeudy TD gives Browns 10-3 halftime lead",
       "first_published_at": "2026-11-30T02:56:07.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -6750,7 +6949,7 @@
       "story_id": "eb4c007d-e3d2-4aaf-b008-619e0fad6438",
       "headline": "Cardinals QB situation 'week-to-week' after Johnson benched in loss",
       "first_published_at": "2026-11-30T02:31:38.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -6825,7 +7024,7 @@
       "story_id": "357c1167-b2d7-4466-8a02-e7c12e957a26",
       "headline": "49ers Defense Puts On A Show vs. Seahawks; Tom Brady's LFG Player Of The Game Led The Way",
       "first_published_at": "2026-11-30T02:28:28.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -6944,7 +7143,7 @@
       "story_id": "8651b3d0-508c-4718-b688-b584c460c925",
       "headline": "ReportL Cal G.M. Ron Rivera is the favorite to become the next Cal coach",
       "first_published_at": "2026-11-30T02:18:35.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -7063,7 +7262,7 @@
       "story_id": "73d946dd-fc0e-4fc9-bce5-4dfed141c174",
       "headline": "Deebo Samuel's shoulder \"really hurting\" after late injury Sunday",
       "first_published_at": "2026-11-30T01:25:46.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -7179,7 +7378,7 @@
       "story_id": "75503523-f56d-4bb8-b5ed-40fc55648c36",
       "headline": "Kyle Juszczyk accuses Nick Emmanwori of making vulgar comments about his wife during 49ers' win",
       "first_published_at": "2026-11-30T02:01:08.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7258,7 +7457,7 @@
       "story_id": "696713e7-f201-4381-86bb-7bba33f954fe",
       "headline": "Chargers' Justin Herbert (concussion) ruled out; DJ Uiagalelei to make first career start vs. Pats",
       "first_published_at": "2026-11-27T10:13:55.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -7374,7 +7573,7 @@
       "story_id": "7fe3a656-bf01-49ed-8ef7-f8ac4427aca3",
       "headline": "Mike Macdonald won't say whether a quarterback change is on the table",
       "first_published_at": "2026-11-30T01:50:56.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7452,7 +7651,7 @@
       "story_id": "a4b31b22-b9f3-4846-9fa4-58c495c3309b",
       "headline": "David Bailey provided spark, scare as the Jets pulled off 3 Aaron Glenn firsts in Miami",
       "first_published_at": "2026-11-30T01:46:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7531,7 +7730,7 @@
       "story_id": "3c7546d3-2c61-4486-8509-93414747cb82",
       "headline": "After another collapse, the Ravens have no choice but to start building toward next season",
       "first_published_at": "2026-11-30T01:46:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7606,7 +7805,7 @@
       "story_id": "87c35c05-b03d-488a-95bb-105aee13d552",
       "headline": "John Harbaugh's Giants are gritty, not pretty, as they showed again in win over Colts",
       "first_published_at": "2026-11-30T01:46:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7684,7 +7883,7 @@
       "story_id": "470dd77f-cfe5-4172-b5af-d0ecccd5ec62",
       "headline": "How the Bengals' defense further carved an identity for playoff run",
       "first_published_at": "2026-11-30T01:31:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7759,7 +7958,7 @@
       "story_id": "86583114-a774-40ea-8517-da4265870767",
       "headline": "Let's overreact to NFL Week 12: Texans on playoff path?",
       "first_published_at": "2026-11-30T01:17:44.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7836,7 +8035,7 @@
       "story_id": "7fb3736d-1c36-4621-804b-5043fc45ac02",
       "headline": "A Gritty Win For San Fran: 3 Takeaways From 49ers' Victory Over Seahawks",
       "first_published_at": "2026-11-30T01:13:30.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7911,7 +8110,7 @@
       "story_id": "14ce5af2-ba3f-445f-865d-bb5cc6b86574",
       "headline": "Kirk Cousins gifted pound cake from Falcons equipment staff after beating former team",
       "first_published_at": "2026-11-30T01:01:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -7989,7 +8188,7 @@
       "story_id": "053d17cc-a6b4-4252-8722-26895d16b8cc",
       "headline": "49ers smother Seahawks in second half, come back for 20-17 win",
       "first_published_at": "2026-11-30T00:42:39.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -8064,7 +8263,7 @@
       "story_id": "939403c1-f55f-45dd-a0e9-1595bb7e5897",
       "headline": "Cardinals are three games away from tying longest home losing streak in NFL history",
       "first_published_at": "2026-11-29T19:29:24.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -8139,7 +8338,7 @@
       "story_id": "e074a2de-d6e6-4d74-801d-411d9ff332bd",
       "headline": "Falcons' failed QB plan heads toward reunion game against Kirk Cousins and Vikings",
       "first_published_at": "2026-11-27T11:16:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -8259,7 +8458,7 @@
       "story_id": "3b51b178-f144-43da-9d2c-041b53ef649e",
       "headline": "Titans QB Ward sets NFL record with 24th loss in first two seasons",
       "first_published_at": "2026-11-30T00:18:55.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -8336,7 +8535,7 @@
       "story_id": "6ab09fa2-a984-4355-abe7-072638181151",
       "headline": "Jags steadfast amid mounting injuries as three more key players exit early in win",
       "first_published_at": "2026-11-30T00:18:55.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -8411,7 +8610,7 @@
       "story_id": "812b1873-dcf4-41f7-b7e7-e266bba55b47",
       "headline": "🍰 A sweet reunion: Falcons gift Kirk Cousins his favorite cake",
       "first_published_at": "2026-11-30T00:18:55.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -8489,7 +8688,7 @@
       "story_id": "ecbd096e-9a06-401f-b36e-2f5e8495d847",
       "headline": "Tyler Shough exits with apparent right arm injury",
       "first_published_at": "2026-11-29T19:46:25.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -8606,7 +8805,7 @@
       "story_id": "73b7c427-5f55-4205-ac57-eeb9432888b2",
       "headline": "Twice-cut Gipson makes 2-TD statement for Giants: 'Won game for us'",
       "first_published_at": "2026-11-30T00:18:03.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -8683,7 +8882,7 @@
       "story_id": "1eafd067-ad30-44eb-94a8-37a563069716",
       "headline": "Week 12's winners and losers: Taylor, Robinson deliver while Chase, Allen fall flat",
       "first_published_at": "2026-11-30T00:05:31.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -8758,7 +8957,7 @@
       "story_id": "5201793d-27e6-48dd-83ac-c74ff2e6ecb7",
       "headline": "Brock Bowers, Matt Gay questionable for Raiders-Broncos",
       "first_published_at": "2026-11-20T21:08:52.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -8834,7 +9033,7 @@
       "story_id": "bc9413ce-200b-4804-b7b2-aa2d6c807f1e",
       "headline": "Why the Seahawks are turning back to quarterback Sam Darnold vs. the 49ers",
       "first_published_at": "2026-11-27T12:40:41.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -8950,7 +9149,7 @@
       "story_id": "5c4d15ce-f6db-446f-bfdb-3785e734bbbe",
       "headline": "Colts vs. Giants Prediction, Odds, Pick For NFL Week 12",
       "first_published_at": "2026-11-29T06:00:23.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -9025,7 +9224,7 @@
       "story_id": "ef2f94cc-211f-4fa1-b252-e67e2134f278",
       "headline": "Ravens have lost four in a row when they had a 10-point lead",
       "first_published_at": "2026-11-29T23:51:22.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -9100,7 +9299,7 @@
       "story_id": "d6451592-d17c-41b6-b364-525699275d71",
       "headline": "49ers cut Seahawks lead to 17-10 before end of third quarter",
       "first_published_at": "2026-11-29T23:42:53.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -9175,7 +9374,7 @@
       "story_id": "3a377701-9431-4dcb-b755-8e4b00be100f",
       "headline": "Jesse Minter: Not starting Marlon Humphrey was a football decision",
       "first_published_at": "2026-11-29T23:38:27.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -9296,7 +9495,7 @@
       "story_id": "3d036713-d575-439b-a8ae-c5ed1f39cb6e",
       "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
       "first_published_at": "2026-11-29T23:33:40.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -9374,7 +9573,7 @@
       "story_id": "fb17f473-ecfb-445a-aa14-d23fb9cd0f70",
       "headline": "Big questions from Sunday's Week 12 games: How did Giants escape with a win? Can Jaguars overcome injuries?",
       "first_published_at": "2026-11-29T23:15:16.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -9449,7 +9648,7 @@
       "story_id": "eb34319c-5e6d-4244-99c9-863d9c6c2ef6",
       "headline": "Seahawks stretch lead to 17-3 before halftime",
       "first_published_at": "2026-11-29T22:57:12.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -9524,7 +9723,7 @@
       "story_id": "b6e7cc1d-55e1-4e30-92c1-f0ccb171a503",
       "headline": "Commanders have three INTs off Josh Johnson, but are tied with Cardinals 7-7 at halftime",
       "first_published_at": "2026-11-29T22:48:37.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -9644,7 +9843,7 @@
       "story_id": "ee04a1a9-c24c-413c-b1d1-9fbe81574549",
       "headline": "Jaxon Smith-Njigba's 11th touchdown of 2026 puts Seahawks up 14-3",
       "first_published_at": "2026-11-29T22:40:42.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -9765,7 +9964,7 @@
       "story_id": "4a7f4abd-611c-45df-bcb5-72693fc73a65",
       "headline": "DeForest Buckner goes to locker room with upper body injury",
       "first_published_at": "2026-11-29T22:34:01.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -9843,7 +10042,7 @@
       "story_id": "2d39c4df-50bc-4129-a776-85333907192f",
       "headline": "Zach Charbonnet questionable with shoulder injury, Seahawks up 7-3",
       "first_published_at": "2026-11-29T22:05:56.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -9922,7 +10121,7 @@
       "story_id": "5452f04b-9b10-4732-9786-cd3b80911bc1",
       "headline": "Treylon Burks questionable to return with hip injury",
       "first_published_at": "2026-11-29T21:58:12.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -10043,7 +10242,7 @@
       "story_id": "a2573144-8f9b-4efd-a70b-8d65a9ea8e87",
       "headline": "Will Anderson went to the hospital to have eye injury evaluated",
       "first_published_at": "2026-11-29T21:52:18.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -10118,7 +10317,7 @@
       "story_id": "629a5294-130f-4e9e-a811-b3ecc676ff3d",
       "headline": "Dolphins WR Malik Washington carted off with knee injury",
       "first_published_at": "2026-11-29T18:46:42.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "neutral",
       "subject": {
@@ -10191,7 +10390,7 @@
       "story_id": "1d57fe28-9f71-49d3-9370-a31de772ac41",
       "headline": "Texans win on 57-yard FG in overtime",
       "first_published_at": "2026-11-29T21:30:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -10266,7 +10465,7 @@
       "story_id": "877fbcbe-c5f5-41e5-9c16-a5f2ad4c2a4d",
       "headline": "Jets handle Dolphins 23-12 for second straight win",
       "first_published_at": "2026-11-29T21:22:36.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -10341,7 +10540,7 @@
       "story_id": "ea9e6c06-f05a-479f-881f-d88b40d9c3b6",
       "headline": "J.J. McCarthy fourth-down touchdown pass to Malachi Fields gives Giants lead over Colts",
       "first_published_at": "2026-11-29T18:49:27.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -10418,7 +10617,7 @@
       "story_id": "6cd2ea03-fff5-4e3e-a641-52c17a0fc128",
       "headline": "Bengals move to 8-3 with 19-9 victory over Saints",
       "first_published_at": "2026-11-29T21:07:18.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -10493,7 +10692,7 @@
       "story_id": "62656a67-d953-425c-844d-02d1bac130f2",
       "headline": "Jaguars improve to 8-3 with easy win over Titans",
       "first_published_at": "2026-11-29T21:05:52.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -10568,7 +10767,7 @@
       "story_id": "4e38af42-0114-43c9-b56f-53a226afe9a1",
       "headline": "Vikings get four takeaways off Michael Penix, beat Falcons 28-14",
       "first_published_at": "2026-11-29T21:03:19.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -10646,7 +10845,7 @@
       "story_id": "2a7926cf-4087-481a-bae6-79b03506cfe1",
       "headline": "Steelers' drama will continue to have center stage, for at least two more weeks",
       "first_published_at": "2026-11-29T20:37:58.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -10721,7 +10920,7 @@
       "story_id": "1e67385e-fea3-4257-a068-668f27dc0fbe",
       "headline": "Texans' Star Edge Rusher Will Anderson Jr. Leaves Early vs. Ravens Due To Eye Injury",
       "first_published_at": "2026-11-29T20:23:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -10839,7 +11038,7 @@
       "story_id": "4cdcc7fb-fdaf-4eb2-aa46-9a72eac89a04",
       "headline": "Commanders announce C Lucas Patrick is questionable to play in Arizona",
       "first_published_at": "2026-11-29T17:15:09.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -10959,7 +11158,7 @@
       "story_id": "ce7117b0-3ff4-49f7-8025-b1818808399c",
       "headline": "Texans All-Pro DE Anderson ruled out after being poked in eye",
       "first_published_at": "2026-11-29T20:02:53.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -11076,7 +11275,7 @@
       "story_id": "0631cbe2-28d0-4de0-829f-6d9516dfc98d",
       "headline": "Mike Evans is expected to play against the Seahawks",
       "first_published_at": "2026-11-29T13:43:00.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -11198,7 +11397,7 @@
       "story_id": "4bb7a089-e21a-4cc0-bb38-256e580c83c8",
       "headline": "NFL RedZone Channel experiencing audio issues",
       "first_published_at": "2026-11-29T19:53:19.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -11273,7 +11472,7 @@
       "story_id": "74da4bf0-129a-4750-9da6-9894bbc5ede1",
       "headline": "Jets rolling in Miami, lead Dolphins 17-3 at halftime",
       "first_published_at": "2026-11-29T19:48:17.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -11348,7 +11547,7 @@
       "story_id": "bcab861b-3349-48f1-9e1b-6c09bd735cc4",
       "headline": "Texans miss FG before halftime, trail Ravens 13-6",
       "first_published_at": "2026-11-29T19:38:10.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -11423,7 +11622,7 @@
       "story_id": "313d374c-2941-4850-86dd-6d22c0f28158",
       "headline": "Chiefs bench Harrison Butker; Justin Tucker will kick this week",
       "first_published_at": "2026-11-29T06:15:26.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -11503,7 +11702,7 @@
       "story_id": "1fc26e18-1512-4fc0-8595-ec94d5180dce",
       "headline": "After hot start, Vikings lead Falcons 14-7 at halftime",
       "first_published_at": "2026-11-29T19:31:28.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -11578,7 +11777,7 @@
       "story_id": "cab72372-4725-4cf7-a620-c744341382d5",
       "headline": "Jonathan Taylor has his first 100-yard game of the season, and it's still the first half",
       "first_published_at": "2026-11-29T19:21:54.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -11699,7 +11898,7 @@
       "story_id": "fdaf9e37-d61a-493e-964d-aaafd0eb51a0",
       "headline": "Bengals lead Saints 9-0 at halftime",
       "first_published_at": "2026-11-29T19:21:52.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -11774,7 +11973,7 @@
       "story_id": "f7739a1f-cc66-4c2a-b9c8-10f75cf99667",
       "headline": "Jaguars' Chris Rodriguez scores three first-half touchdowns vs. Titans",
       "first_published_at": "2026-11-29T19:05:07.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -11894,7 +12093,7 @@
       "story_id": "b6cacb89-aeb7-41ee-b49f-fdbf55f6630b",
       "headline": "Joe Milton Didn't Want To Join Eagles, Jay Glazer Reveals After Thanksgiving Win",
       "first_published_at": "2026-11-29T18:48:35.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -12011,7 +12210,7 @@
       "story_id": "0ab64d17-7202-4034-8f07-148b90799933",
       "headline": "Will Anderson is questionable to return with an eye injury",
       "first_published_at": "2026-11-29T18:40:22.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -12086,7 +12285,7 @@
       "story_id": "143d6130-b914-4ab6-a586-61ad5a81b1ed",
       "headline": "Panthers-Buccaneers Monday night game isn't sold out",
       "first_published_at": "2026-11-29T18:33:44.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -12161,7 +12360,7 @@
       "story_id": "eef79934-3e24-4c9f-ac4b-660da11b264c",
       "headline": "Ravens take 7-3 lead over Texans on Justice Hill TD",
       "first_published_at": "2026-11-29T18:30:00.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -12238,7 +12437,7 @@
       "story_id": "85d37d93-7c20-4e2f-bc5a-72c5997687fc",
       "headline": "Tee Higgins did not practice Friday, questionable for Sunday vs. Saints",
       "first_published_at": "2026-11-27T20:36:48.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -12354,7 +12553,7 @@
       "story_id": "aa2a725c-b26a-4a3b-85e4-984f2197f60f",
       "headline": "Kirk Cousins TD to T.J. Hockenson gives Vikings 14-0 lead",
       "first_published_at": "2026-11-29T18:27:59.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -12475,7 +12674,7 @@
       "story_id": "be2fc287-208f-4843-b268-da4c6aa36344",
       "headline": "Purdy beats Vikings blitz as 49ers say QB 'best player in the game right now'",
       "first_published_at": "2026-11-23T07:26:53.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -12548,7 +12747,7 @@
       "story_id": "51fe4b89-bb93-4684-b17a-e958b9404fd3",
       "headline": "Joe Burrow rushing TD gives Bengals early lead vs. Saints",
       "first_published_at": "2026-11-29T18:21:56.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -12668,7 +12867,7 @@
       "story_id": "7e0f806b-ba77-4a33-b1ef-6a90fe26b9f1",
       "headline": "Jonathan Taylor's 30-yard touchdown run gives Colts early lead over Giants",
       "first_published_at": "2026-11-29T18:17:08.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -12745,7 +12944,7 @@
       "story_id": "db7c4043-c279-44cb-acbe-39077efed49e",
       "headline": "Myles Price returns opening kickoff for 99-yard touchdown, Vikings lead Falcons 7-0",
       "first_published_at": "2026-11-29T18:08:08.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -12865,7 +13064,7 @@
       "story_id": "6b5231a5-c3ed-48bd-b721-08937adcb28c",
       "headline": "Best plays of NFL Week 12 : Top moments, touchdowns, more",
       "first_published_at": "2026-11-29T17:58:35.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -12940,7 +13139,7 @@
       "story_id": "b606e0f5-538c-4ac4-b007-9706b8d729a7",
       "headline": "Sunday's best: The NFL's most fashionable Week 12 arrivals",
       "first_published_at": "2026-11-29T17:58:35.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13015,7 +13214,7 @@
       "story_id": "ec037afa-1830-455d-b923-239dd99996e0",
       "headline": "Mike Tomlin To Return To Coaching? Mike Vrabel on Hot Seat? Jay Glazer Dispels Rumors",
       "first_published_at": "2026-11-29T17:51:21.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13097,7 +13296,7 @@
       "story_id": "7f066f1d-26c8-4711-9ac9-0ac10d426c9a",
       "headline": "Charles Woodson: Aaron Rodgers ‘Made It Personal’ In Rift With Mike McCarthy",
       "first_published_at": "2026-11-29T17:27:03.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13177,7 +13376,7 @@
       "story_id": "064d849c-2092-4736-aa38-6470d23d0435",
       "headline": "Darnold still on track to face 49ers, but Seahawks holding off on final call",
       "first_published_at": "2026-11-24T01:45:18.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -13250,7 +13449,7 @@
       "story_id": "23ae158e-ac89-4b2d-b0ba-6b5524cf18bd",
       "headline": "After his Pittsburgh exit, what's next for Aaron Rodgers?",
       "first_published_at": "2026-11-26T16:04:23.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -13367,7 +13566,7 @@
       "story_id": "b2ee7fdc-3c0e-4904-8217-b0cfa873c7f9",
       "headline": "Titans could become first team to allow 40+ points in four straight games",
       "first_published_at": "2026-11-29T16:16:46.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13442,7 +13641,7 @@
       "story_id": "e24164de-86d4-491a-a112-940e755a9b1b",
       "headline": "Report: Jerry Jones to consider coaching change after season",
       "first_published_at": "2026-11-29T15:48:41.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13520,7 +13719,7 @@
       "story_id": "f598e5e6-e33e-4297-a7c1-5e265c2a3042",
       "headline": "The best way to revise the catch rule would be to revisit what it means to catch the ball",
       "first_published_at": "2026-11-29T14:35:48.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13595,7 +13794,7 @@
       "story_id": "e5734250-6637-463c-92ca-d8b5056ae140",
       "headline": "Aaron Rodgers reportedly threatened to \"expose everything\" before being benched",
       "first_published_at": "2026-11-29T13:13:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13675,7 +13874,7 @@
       "story_id": "a781a805-0510-458c-9b59-4434ab1b7759",
       "headline": "Sources: Commanders eye Week 14 game vs. Texans for Aiyuk debut",
       "first_published_at": "2026-11-29T13:06:19.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13752,7 +13951,7 @@
       "story_id": "48389e98-b67e-4a12-9209-8626aa731b45",
       "headline": "Neil Reynolds' Week 12 Wrap Up",
       "first_published_at": "2026-11-29T12:56:00.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13831,7 +14030,7 @@
       "story_id": "9d78acfa-8f78-476e-abd4-c57eacf0552a",
       "headline": "Ranking the top 10 individual offensive performances (non-QB) in Super Bowl history",
       "first_published_at": "2026-11-29T12:44:06.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -13908,7 +14107,7 @@
       "story_id": "f1d7bbf7-dfae-4855-a7fa-dbe32671cc8d",
       "headline": "Bears clinch first back-to-back winning seasons since 2005-06",
       "first_published_at": "2026-11-29T12:43:10.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -13985,7 +14184,7 @@
       "story_id": "f73076fc-70fc-45ce-89a9-336d5edc7247",
       "headline": "NFL expected to review catch rules again after recent controversial calls",
       "first_published_at": "2026-11-29T12:40:53.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -14062,7 +14261,7 @@
       "story_id": "3cc5cb1f-9e87-45c2-a1e7-da066b46a95e",
       "headline": "NFL experts' Week 12 takeaways: Who do you trust more in January, Bengals or Jaguars?",
       "first_published_at": "2026-11-29T10:31:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -14137,7 +14336,7 @@
       "story_id": "74c324c0-27c7-4643-8ee2-ec1a727bab0c",
       "headline": "NFL Week 12 what to watch: AFC desperation, Richardson's return, 49ers-Seahawks round 2",
       "first_published_at": "2026-11-29T10:16:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -14212,7 +14411,7 @@
       "story_id": "91dbcc9e-a4b9-498a-88d2-432e03c77c9e",
       "headline": "J.J. McCarthy says he won't let anything bother him after being mocked and humiliated",
       "first_published_at": "2026-11-29T09:40:09.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -14290,7 +14489,7 @@
       "story_id": "a01b4125-ab93-4812-a5ad-b58e1a676396",
       "headline": "2026 NFL season, Week 12: What We Learned from Sunday's games",
       "first_published_at": "2026-11-29T09:38:36.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -14365,7 +14564,7 @@
       "story_id": "e71a3cdc-6e69-47d4-ad71-51f9df32d2ac",
       "headline": "NFL Week 12 injuries to monitor for Sunday's games",
       "first_published_at": "2026-11-29T02:29:31.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -14436,7 +14635,7 @@
       "story_id": "613b706d-0b04-4b82-a9ba-da3b3396ac9d",
       "headline": "NFL Week 12 inactives: Players ruled out for Sunday's 10 games",
       "first_published_at": "2026-11-29T04:40:28.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -14507,7 +14706,7 @@
       "story_id": "a347dae7-1ede-4755-b5d6-b0e2a182334f",
       "headline": "With a win over UCF to finish 5-7, Deion Sanders awaits his fate at Colorado",
       "first_published_at": "2026-11-29T04:03:47.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -14626,7 +14825,7 @@
       "story_id": "d6c3d0f6-9e9e-44b1-b920-0b770cbd9e13",
       "headline": "Singled out in officiating video, Bears' Simmons stokes further ire from Lions",
       "first_published_at": "2026-11-28T04:14:38.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -14701,7 +14900,7 @@
       "story_id": "d5f53fb1-d3c8-473c-913e-642bca7ca2a1",
       "headline": "Steelers release WR Marquez Valdes-Scantling from practice squad",
       "first_published_at": "2026-11-29T00:42:51.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -14778,7 +14977,7 @@
       "story_id": "e54c25bf-7124-4397-93be-582b7b21c9bd",
       "headline": "Bill Belichick, UNC become bowl eligible",
       "first_published_at": "2026-11-29T00:18:17.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -14856,7 +15055,7 @@
       "story_id": "e84175ef-303a-4e58-a41c-d312064b10e0",
       "headline": "John Lynch on Troy Aikman's hypothetical plan to hire Kyle Shanahan: \"You can't have him\"",
       "first_published_at": "2026-11-28T23:56:49.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -14936,7 +15135,7 @@
       "story_id": "572c99c1-9a24-4a48-b7d9-33746524fe86",
       "headline": "Patriots WR A.J. Brown (hamstring) placed on injured reserve for second time this season",
       "first_published_at": "2026-11-28T10:00:56.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -15049,7 +15248,7 @@
       "story_id": "a905a935-95bb-4372-8427-25652fa20f86",
       "headline": "Bengals WR Iosivas activated off IR, questionable vs. Saints",
       "first_published_at": "2026-11-28T23:45:28.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -15126,7 +15325,7 @@
       "story_id": "2f65822f-0813-4206-9be5-398b9fcb617c",
       "headline": "DK Metcalf fined $26,867 for two infractions before being ejected last Sunday",
       "first_published_at": "2026-11-28T21:49:51.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -15201,7 +15400,7 @@
       "story_id": "de0179d2-4fbd-4f61-b5a4-f7b71410a836",
       "headline": "Patriots place A.J. Brown on injured reserve",
       "first_published_at": "2026-11-28T21:21:54.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -15320,7 +15519,7 @@
       "story_id": "c2cf250d-44a7-4087-b0cd-fc113f6f36db",
       "headline": "Raiders sign TE Carter Runyon to active roster",
       "first_published_at": "2026-11-28T21:32:46.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -15399,7 +15598,7 @@
       "story_id": "f646341d-64c6-4c40-8176-355d336ae938",
       "headline": "Bengals activate WR Andrei Iosivas",
       "first_published_at": "2026-11-28T21:13:32.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -15477,7 +15676,7 @@
       "story_id": "98cb84bd-19ab-43ad-9330-5a0db477a0a2",
       "headline": "Davante Adams will not return to practice this week",
       "first_published_at": "2026-11-28T20:54:30.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -15598,7 +15797,7 @@
       "story_id": "13073c61-533b-4001-8a1f-8278c2b3599e",
       "headline": "Tetairoa McMillan has no injury designation for Monday night",
       "first_published_at": "2026-11-28T20:00:37.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -15675,7 +15874,7 @@
       "story_id": "46ee320b-397c-411a-8b7a-cac1854139b3",
       "headline": "Rams to put TE Davis Allen on IR",
       "first_published_at": "2026-11-28T20:14:54.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -15796,7 +15995,7 @@
       "story_id": "6002b351-5034-4d19-aee0-76b36c04a727",
       "headline": "Giants add injury designations for Dru Phillips, Elijah Campbell",
       "first_published_at": "2026-11-28T20:11:30.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -15875,7 +16074,7 @@
       "story_id": "f61875b7-2f91-41e4-90ca-eeedfcd10fe4",
       "headline": "Part One of Quarterback of the Future is posted",
       "first_published_at": "2026-11-28T20:06:36.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -15950,7 +16149,7 @@
       "story_id": "e7e0f80a-acee-44d4-96bb-735a97c30f42",
       "headline": "Falcons Release Statement After Cutting QB Tua Tagovailoa",
       "first_published_at": "2026-11-28T19:41:56.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -16070,7 +16269,7 @@
       "story_id": "b1be1e99-9187-415d-84e0-d6cfdc6f4ae8",
       "headline": "Titans add K Matthew Wright to practice squad",
       "first_published_at": "2026-11-28T19:39:38.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -16148,7 +16347,7 @@
       "story_id": "3cb32b7e-1de4-4220-8188-ae4565650685",
       "headline": "Browns activate Raheim Sanders, waive Jaleel McLaughlin",
       "first_published_at": "2026-11-28T19:26:36.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -16227,7 +16426,7 @@
       "story_id": "5e3e42bb-5f72-49f8-ad7d-4dac3d1dff2e",
       "headline": "Vikings make LB Blake Cashman questionable with a back injury",
       "first_published_at": "2026-11-28T19:23:46.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -16306,7 +16505,7 @@
       "story_id": "9e3fed72-6473-49b3-91ff-a455e56f68f9",
       "headline": "Daniel Jones could land with Falcons, soon",
       "first_published_at": "2026-11-28T19:14:41.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -16386,7 +16585,7 @@
       "story_id": "518e9a90-0c13-419b-aec1-482f6ef64e20",
       "headline": "Falcons cut Tua after 'thoughtful conversations,' end QB's brief Atlanta stint",
       "first_published_at": "2026-11-28T18:55:40.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "neutral",
       "subject": {
@@ -16463,7 +16662,7 @@
       "story_id": "36d91eec-ecea-4cf3-935e-30745e395f7d",
       "headline": "Panthers LB Jones ruled out for MNF vs. Bucs; 3 questionable for matchup",
       "first_published_at": "2026-11-28T18:55:40.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -16536,7 +16735,7 @@
       "story_id": "324e6186-d0c1-4b86-bebb-034a5eefe254",
       "headline": "Rams injuries mount at TE: Allen (ankle) to IR, Higbee (chest) iffy",
       "first_published_at": "2026-11-28T18:55:39.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -16611,7 +16810,7 @@
       "story_id": "db9df24f-6494-44a6-83c9-a77d6ab051da",
       "headline": "Falcons waive Tua Tagovailoa",
       "first_published_at": "2026-11-28T18:40:34.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -16689,7 +16888,7 @@
       "story_id": "55357144-9a95-428a-8750-192ba1ed3026",
       "headline": "Bo Nix's stats continue to get worse in Year 3",
       "first_published_at": "2026-11-28T17:31:54.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -16767,7 +16966,7 @@
       "story_id": "ea3e8564-c5fc-43ba-93dc-363f4a28e32f",
       "headline": "Why can't Bengals' 2025 first-rounder Shemar Stewart crack the lineup?",
       "first_published_at": "2026-11-28T14:58:43.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -16846,7 +17045,7 @@
       "story_id": "e1cbc0c0-a1f3-4537-a9b7-5536b8362611",
       "headline": "The Caleb Williams second contract looms, possibly sooner than anyone realizes",
       "first_published_at": "2026-11-28T14:55:14.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -16920,7 +17119,7 @@
       "story_id": "c520b09d-38e3-40f3-a6aa-7106ee825ebc",
       "headline": "It's time for the clock to have tenths of a second",
       "first_published_at": "2026-11-28T13:56:30.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -16995,7 +17194,7 @@
       "story_id": "9f5f064f-cc24-4f95-8999-572125aab74d",
       "headline": "Week 12 crystal ball: Five analysts make predictions, from upsets to TD scorers",
       "first_published_at": "2026-11-28T13:05:46.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -17070,7 +17269,7 @@
       "story_id": "1fdc61fe-0e16-4d97-9133-379ebfa06ce4",
       "headline": "After one of his worst games as a pro, Broncos' Nix says 'I let the team down'",
       "first_published_at": "2026-11-28T01:53:14.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -17145,7 +17344,7 @@
       "story_id": "78c45ec6-607a-44f0-9946-6a6f807677a5",
       "headline": "A must-listen: KC Concepcion's powerful message on stuttering",
       "first_published_at": "2026-11-28T11:00:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -17220,7 +17419,7 @@
       "story_id": "32f88e0f-ec5c-4730-af8f-814b727fe391",
       "headline": "Rams guard Bill Murray out for season after torn Achilles in first career start",
       "first_published_at": "2026-11-28T08:41:33.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -17291,7 +17490,7 @@
       "story_id": "56a31b4f-07d2-4341-9e69-e1853dce020f",
       "headline": "Falcons release QB Tua Tagovailoa after agreeing to part ways",
       "first_published_at": "2026-11-28T06:44:31.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "partial",
       "subject": {
@@ -17411,7 +17610,7 @@
       "story_id": "4314bedc-0239-49ba-942c-840e3d41b7be",
       "headline": "Mike McCarthy admits he hasn't spent enough time with the defense",
       "first_published_at": "2026-11-28T04:46:15.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -17489,7 +17688,7 @@
       "story_id": "0cdef5df-02b9-4dcb-8854-04ae594d26f2",
       "headline": "Mike Tomlin on current Steelers situation: \"It's a dumpster fire\"",
       "first_published_at": "2026-11-27T03:01:30.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -17600,7 +17799,7 @@
       "story_id": "37d742cf-433f-4a97-bccd-8ed90d25cc5a",
       "headline": "Bo Nix, Broncos continue to flop in tough road matchups: 'We got punched in the mouth'",
       "first_published_at": "2026-11-28T03:31:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -17679,7 +17878,7 @@
       "story_id": "694ba9f0-0a59-48be-937b-1d22deb5faa8",
       "headline": "Cowboys' Jones backing Schottenheimer despite 'damning setbacks'",
       "first_published_at": "2026-11-27T02:17:32.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -17754,7 +17953,7 @@
       "story_id": "9537049c-3793-4820-9b00-dd28c293efb8",
       "headline": "Brock Purdy out of practice Wednesday with ankle injury",
       "first_published_at": "2026-11-25T07:40:37.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "partial",
       "subject": {
@@ -17874,7 +18073,7 @@
       "story_id": "8d5b7238-55c5-47b2-bcca-eef3bad781ce",
       "headline": "Inactives watch: Flowers in, Purdy out, Bowers questionable and more",
       "first_published_at": "2026-11-28T00:16:02.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -17949,7 +18148,7 @@
       "story_id": "81380561-643a-468f-8107-d7b8ca6ed518",
       "headline": "Steelers use inspired defensive performance to overwhelm Broncos after chaotic week",
       "first_published_at": "2026-11-27T23:57:49.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -18026,7 +18225,7 @@
       "story_id": "549456e7-2d64-4fe9-b907-fa3cedfda6ec",
       "headline": "Ohio State-Michigan All-22 Roster: Top Buckeyes And Wolverines Since 2000",
       "first_published_at": "2026-11-27T23:14:32.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -18145,7 +18344,7 @@
       "story_id": "a99754de-fda5-4862-8332-e017b2cfa417",
       "headline": "Pat Freiermuth: Aaron Rodgers said what he said, I'm focused on Denver",
       "first_published_at": "2026-11-25T20:40:57.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "neutral",
       "subject": {
@@ -18222,7 +18421,7 @@
       "story_id": "48445c43-e80a-4f93-91ce-389a02240934",
       "headline": "Sam Darnold officially off injury report, set to start vs. 49ers",
       "first_published_at": "2026-11-27T22:22:44.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -18342,7 +18541,7 @@
       "story_id": "2c8cd653-f2eb-4115-b6ef-ecdba7497b0e",
       "headline": "Luke McCaffrey gives up No. 11 to Brandon Aiyuk",
       "first_published_at": "2026-11-27T21:35:21.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -18462,7 +18661,7 @@
       "story_id": "e082de03-f66f-411c-a885-827e9ee2337f",
       "headline": "Browns sign LS Rex Sunahara to four-year extension",
       "first_published_at": "2026-11-27T21:19:43.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "neutral",
       "subject": {
@@ -18537,7 +18736,7 @@
       "story_id": "f0884d6d-fc27-42f9-a685-081e1f55b76f",
       "headline": "Steelers score first as T.J. Watt recovers Bo Nix fumble in end zone",
       "first_published_at": "2026-11-27T20:26:45.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -18616,7 +18815,7 @@
       "story_id": "f58ff04f-4f3d-4c1d-af03-15ea2e0a9c44",
       "headline": "Follow live: Two defensive scores, Rudolph TD pass have Steelers on top",
       "first_published_at": "2026-11-27T21:16:03.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -18691,7 +18890,7 @@
       "story_id": "a61472e5-7018-4cb9-8773-24b304baba94",
       "headline": "2026 NFL, CFB Odds: Best Bets For Louisville-Kentucky, Falcons-Vikings",
       "first_published_at": "2026-11-27T21:09:03.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -18766,7 +18965,7 @@
       "story_id": "997d8570-70aa-44fd-b014-1cbe82d9312f",
       "headline": "Alex Singleton tackles Jaylen Warren in the end zone for a safety as Steelers lead 14-5",
       "first_published_at": "2026-11-27T21:00:38.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -18845,7 +19044,7 @@
       "story_id": "6715e631-31b0-4c20-99d3-d27b6d7d5d80",
       "headline": "Carson Beck remains out of Cardinals practice",
       "first_published_at": "2026-11-26T20:50:36.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -18961,7 +19160,7 @@
       "story_id": "efd90d5a-5c99-4e82-9e24-894ddcaee26c",
       "headline": "Saints rule TE Johnson out vs. Bengals; TE Fant questionable",
       "first_published_at": "2026-11-27T20:58:46.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -19032,7 +19231,7 @@
       "story_id": "469baee1-9634-4281-99bd-7d7354b935b6",
       "headline": "Report: Mike McCarthy \"has the full support\" of the Steelers organization",
       "first_published_at": "2026-11-25T21:58:50.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -19151,7 +19350,7 @@
       "story_id": "5adeec73-fb67-4fc1-81e7-c0c59854db37",
       "headline": "Mason Rudolph hits DK Metcalf for touchdown pass as Steelers take 14-0 lead over Broncos",
       "first_published_at": "2026-11-27T20:39:27.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -19229,7 +19428,7 @@
       "story_id": "0263ca26-fc9a-468b-b47f-35b85d9f02f7",
       "headline": "Joe Milton has huge game as Eagles shock Cowboys on Thanksgiving",
       "first_published_at": "2026-11-27T02:26:26.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -19349,7 +19548,7 @@
       "story_id": "97a3600c-b53d-43d9-baed-34062c01ad7a",
       "headline": "Kyler Murray off injury report, likely to be No. 2 QB vs. Falcons",
       "first_published_at": "2026-11-27T20:22:24.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -19469,7 +19668,7 @@
       "story_id": "3fac9733-0993-4c48-90b0-36a1c3b87e27",
       "headline": "Vikings rule out Jordan Addison, Christian Darrisaw, Isaiah Rodgers for Week 12",
       "first_published_at": "2026-11-27T20:06:27.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -19548,7 +19747,7 @@
       "story_id": "df204e6c-e295-4d9b-be29-375691f6f287",
       "headline": "Brandon Aiyuk will visit Commanders",
       "first_published_at": "2026-11-24T22:34:26.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 8,
       "enrichment_status": "partial",
       "subject": {
@@ -19669,7 +19868,7 @@
       "story_id": "9c027e7d-91e9-4eb3-a042-91b6bfd4037d",
       "headline": "Commanders CB Amik Robertson to miss second straight game",
       "first_published_at": "2026-11-27T19:16:51.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -19789,7 +19988,7 @@
       "story_id": "e0d6a9dd-1c1d-487d-bc9a-359e38aaf4d1",
       "headline": "Bears TE Loveland (knee) carted to locker room, won't return vs. Lions",
       "first_published_at": "2026-11-26T21:13:00.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -19862,7 +20061,7 @@
       "story_id": "ddb26678-435b-4ec1-afbb-e5bfcc479340",
       "headline": "Falcons rule out WR Jahan Dotson, LG Matthew Bergeron",
       "first_published_at": "2026-11-27T19:04:19.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -19937,7 +20136,7 @@
       "story_id": "5ef57bb2-13c2-4a58-8c44-81a9bb38a523",
       "headline": "LB Cole Holcomb inactive for the Steelers on Friday",
       "first_published_at": "2026-11-27T18:50:02.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -20010,7 +20209,7 @@
       "story_id": "60bcc18c-f09d-424d-aae6-42abe1f56ba5",
       "headline": "Denzel Boston listed as questionable after missing Friday's practice",
       "first_published_at": "2026-11-27T18:38:37.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -20131,7 +20330,7 @@
       "story_id": "6fc9c843-9efb-4582-94a9-f3297bcd90d7",
       "headline": "Broncos, under Bo Nix, are much better at home than on the road",
       "first_published_at": "2026-11-27T18:32:58.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -20209,7 +20408,7 @@
       "story_id": "1fc24ff3-96b2-45f6-b56f-08e520649eb3",
       "headline": "Christian Barmore questionable for Patriots, Alijah Vera-Tucker will travel to L.A.",
       "first_published_at": "2026-11-27T18:29:54.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -20329,7 +20528,7 @@
       "story_id": "c2126de3-c74d-4037-b36c-8376805250f7",
       "headline": "Brian Schottenheimer on failed fourth-down try: \"I trust our quarterback and our offense\"",
       "first_published_at": "2026-11-27T18:13:23.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -20407,7 +20606,7 @@
       "story_id": "0f2070ab-53f2-4562-948a-08d17da39b2f",
       "headline": "Abdul Carter returns to Giants practice on Friday",
       "first_published_at": "2026-11-27T17:55:45.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -20528,7 +20727,7 @@
       "story_id": "c6551900-4e16-4767-9118-8caa9f29c683",
       "headline": "Demario Davis Explains Why Aaron Glenn Is Right Coach For Jets",
       "first_published_at": "2026-11-27T17:55:20.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -20608,7 +20807,7 @@
       "story_id": "94b4e70d-e4fa-46fd-9e74-8931bb438c09",
       "headline": "Carson Beck ruled out for Week 12, Josh Johnson to start",
       "first_published_at": "2026-11-27T17:50:53.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -20727,7 +20926,7 @@
       "story_id": "5fc09888-9246-4f71-b280-2dd8f549d1da",
       "headline": "NFL news roundup: Jaguars WR Parker Washington (shoulder) out vs. Titans",
       "first_published_at": "2026-11-27T03:40:22.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -20843,7 +21042,7 @@
       "story_id": "75e17236-72a7-4081-8d97-b1a24e899154",
       "headline": "Dan Campbell on calling late timeouts: I was hoping for a \"chance for rebuttal\"",
       "first_published_at": "2026-11-27T17:26:35.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -20921,7 +21120,7 @@
       "story_id": "bc3b92e5-f556-4cb7-83cc-fc622f1b18f4",
       "headline": "Davis Allen has a high-ankle sprain, Tyler Higbee has a chest contusion",
       "first_published_at": "2026-11-27T17:02:37.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -21000,7 +21199,7 @@
       "story_id": "200abf28-09e0-4f11-8790-361933754383",
       "headline": "Patrick Mahomes on Harrison Butker: I try to have confidence in everybody, I know he's working at it",
       "first_published_at": "2026-11-27T16:45:59.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -21120,7 +21319,7 @@
       "story_id": "74a878c2-e80e-4215-9e7c-d30a85c109ee",
       "headline": "Friday's game gives Steelers fans a chance to chime in on recent events",
       "first_published_at": "2026-11-27T16:33:23.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -21195,7 +21394,7 @@
       "story_id": "b2e5afe4-f7dc-4e1c-91ed-58354a82b7b3",
       "headline": "Jets rule Omar Cooper out with ankle injury",
       "first_published_at": "2026-11-27T16:20:57.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -21316,7 +21515,7 @@
       "story_id": "e725314f-c9d2-46d0-a3dc-ffbe1b6b4d58",
       "headline": "The \"carnival\" came back to town on Thursday, and Joe Milton III won his \"teddy bear\"",
       "first_published_at": "2026-11-27T16:07:08.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -21394,7 +21593,7 @@
       "story_id": "fac0d8bf-e784-45c8-9e8a-cd7e6d5676b3",
       "headline": "NFLPA names Raiders DE Kwity Paye their Community MVP for Week 12",
       "first_published_at": "2026-11-27T16:06:47.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -21515,7 +21714,7 @@
       "story_id": "d2b60ba9-03e4-4623-a539-ea6cc707b31a",
       "headline": "The Bears hadn't stopped Jahmyr Gibbs all day. Then T.J. Edwards did on fourth down",
       "first_published_at": "2026-11-27T01:46:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -21635,7 +21834,7 @@
       "story_id": "b0841863-0410-4099-95e4-a600ec5aa686",
       "headline": "Bills benefited from extra seconds during Chiefs' final drive",
       "first_published_at": "2026-11-27T15:27:59.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -21710,7 +21909,7 @@
       "story_id": "013f0fac-628a-42c5-a5fc-638072a4bd3d",
       "headline": "Zach Ertz: People don't understand how good DeVonta Smith is",
       "first_published_at": "2026-11-27T15:03:15.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -21829,7 +22028,7 @@
       "story_id": "bddf1bed-f789-4b3d-9467-e465ca121fc6",
       "headline": "Cowboys lose fourth game while scoring 30 points",
       "first_published_at": "2026-11-27T14:29:12.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -21904,7 +22103,7 @@
       "story_id": "bb2b5fa4-23e7-4492-8c2c-2cc046e88d08",
       "headline": "Massive comebacks, walk-off wins and plenty of points: An incredible Thanksgiving",
       "first_published_at": "2026-11-27T13:55:02.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -21979,7 +22178,7 @@
       "story_id": "79b5b2af-b104-4488-b051-37b9f87a51f7",
       "headline": "Caleb Williams on Rome Odunze: When big moments come up, you go to your guys",
       "first_published_at": "2026-11-27T12:59:45.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -22099,7 +22298,7 @@
       "story_id": "6eab8ad4-8ee5-46d0-abdc-f7ee55b88aeb",
       "headline": "The 49ers have exceeded expectations in 2026 -- but can they lock up the NFC West soon?",
       "first_published_at": "2026-11-27T12:40:41.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -22174,7 +22373,7 @@
       "story_id": "720e54d1-6192-403f-9ef9-dbfaf3c36aa8",
       "headline": "Nick Sirianni confronts Cowboys fans after comeback win",
       "first_published_at": "2026-11-27T02:08:51.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -22293,7 +22492,7 @@
       "story_id": "14857a44-42d9-4c97-8e1c-d701af77ca75",
       "headline": "Best buddy reunion: Pat Surtain II, Jaylen Waddle embracing playing together with the Broncos",
       "first_published_at": "2026-11-27T12:37:07.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 10,
       "enrichment_status": "neutral",
       "subject": {
@@ -22373,7 +22572,7 @@
       "story_id": "b5e07e28-6907-45d9-ade6-8672adf29d49",
       "headline": "Jerry Jones: We've had damning setbacks, but we won't make a coaching change",
       "first_published_at": "2026-11-27T12:30:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -22492,7 +22691,7 @@
       "story_id": "eb6ab2a2-2ae9-4924-be30-206afcb1a6b6",
       "headline": "Chiefs' special teams cost them the game vs. the Bills. What should they do now?",
       "first_published_at": "2026-11-27T12:16:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -22567,7 +22766,7 @@
       "story_id": "1d9e474c-c5d4-4661-8ffa-acc621dd9ead",
       "headline": "Contenders or pretenders? Judging the division-leading Bengals, Giants, Jaguars and Panthers",
       "first_published_at": "2026-11-27T11:55:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -22642,7 +22841,7 @@
       "story_id": "0baea7dd-103f-461d-a483-9200ff625919",
       "headline": "The Bills are 10-1, but teammates bailed Josh Allen out. 'I have to be better'",
       "first_published_at": "2026-11-27T11:16:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -22721,7 +22920,7 @@
       "story_id": "18eaf674-c5bd-4d2f-9795-beb08d744aa8",
       "headline": "From practice squad to prime time: A look at Joe Milton's big chance on Thanksgiving",
       "first_published_at": "2026-11-25T13:13:55.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "partial",
       "subject": {
@@ -22841,7 +23040,7 @@
       "story_id": "fa1d8d59-57f8-4b5a-91c2-8e18fc8c8c78",
       "headline": "Steelers left with 'bad taste' after second straight loss: 'We expected to win this game'",
       "first_published_at": "2026-11-23T12:56:45.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -22918,7 +23117,7 @@
       "story_id": "fd592a7e-eadb-4dda-ba29-9105792cdcdb",
       "headline": "Brock Purdy (ankle) ruled out for 49ers' game vs. Seahawks; Mac Jones to start at QB",
       "first_published_at": "2026-11-27T10:21:36.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -22994,7 +23193,7 @@
       "story_id": "d7c21d16-e8e5-4b6e-9a08-3d8d4dac09b2",
       "headline": "Kickers made the difference as Harrison Butker missed, Tyler Bass won the game",
       "first_published_at": "2026-11-27T10:04:03.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23069,7 +23268,7 @@
       "story_id": "d5ca6312-aad2-4f4f-adb1-370416255df7",
       "headline": "Andy Reid: New York overturned Rashee Rice catch, not a call I agree with",
       "first_published_at": "2026-11-27T09:48:00.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23148,7 +23347,7 @@
       "story_id": "2aac859c-e727-4573-872f-e0bd113a3219",
       "headline": "Ravens' Marlon Humphrey to play Sunday after being deactivated in Week 11",
       "first_published_at": "2026-11-27T09:01:06.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23227,7 +23426,7 @@
       "story_id": "3e867252-1803-447a-9b51-ddc766e4eef2",
       "headline": "WR Rice, Chiefs miffed at dropped pass call late in loss to Bills",
       "first_published_at": "2026-11-27T07:41:53.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23304,7 +23503,7 @@
       "story_id": "7ab0c753-a7d7-41bb-9e09-585e972c673c",
       "headline": "Bills win 10th game despite QB Allen's struggles in dreary weather",
       "first_published_at": "2026-11-27T07:41:53.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23381,7 +23580,7 @@
       "story_id": "a59168ba-36bd-4327-82af-8c9a4edec30c",
       "headline": "NFL Week 12 fantasy sleepers: Fernando Mendoza, Dylan Sampson could produce on Sunday night",
       "first_published_at": "2026-11-27T06:41:14.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23458,7 +23657,7 @@
       "story_id": "a1f7138f-6122-4d73-987c-0b6eb60b3ded",
       "headline": "Week 12 Black Friday inactives: Denver Broncos at Pittsburgh Steelers",
       "first_published_at": "2026-11-27T06:38:45.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23533,7 +23732,7 @@
       "story_id": "3e1effb1-88f1-4a30-b432-91500a6f403a",
       "headline": "'Rock star' Joe Milton III leads Eagles to stunning rally over Cowboys, his former team",
       "first_published_at": "2026-11-27T04:09:47.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -23653,7 +23852,7 @@
       "story_id": "e190be11-61c4-495a-ada4-4f3215c1b90f",
       "headline": "Gibbs goes off but 'Iceman' Williams, Bears steal the show in Thanksgiving thriller",
       "first_published_at": "2026-11-26T21:59:55.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23728,7 +23927,7 @@
       "story_id": "4c2113d4-ff53-445e-b958-8e3aa971f1a0",
       "headline": "Bills edge Chiefs with last-second field goal in Thanksgiving thriller",
       "first_published_at": "2026-11-27T04:54:52.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23803,7 +24002,7 @@
       "story_id": "33d3ed02-d4ca-4aae-aa2e-175ebac837b6",
       "headline": "Tyler Bass hits walk-off 57-yard field goal, Bills beat Chiefs 13-10",
       "first_published_at": "2026-11-27T04:51:59.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23881,7 +24080,7 @@
       "story_id": "d50de870-7bec-429e-98d8-06fb216cafc0",
       "headline": "Tom Brady Admits He Wasn't Great Friends With Peyton Manning During Playing Career",
       "first_published_at": "2026-11-27T04:26:42.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -23961,7 +24160,7 @@
       "story_id": "735e22fd-bf03-4ff0-8fde-3a18c58e9d53",
       "headline": "2026 NFL Power Rankings Week 12: Are The Giants Finally A Top-10 Team?",
       "first_published_at": "2026-11-24T04:00:57.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "partial",
       "subject": {
@@ -24080,7 +24279,7 @@
       "story_id": "c779e288-3e5d-4ee6-a4e9-83b27d5168a9",
       "headline": "Emmett Johnson TD gives Chiefs 10-7 lead early in third quarter",
       "first_published_at": "2026-11-27T03:15:43.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24159,7 +24358,7 @@
       "story_id": "d3311346-8e4b-4659-92a9-0e2365c263a9",
       "headline": "Best Thanksgiving NFL games ever? Historic Turkey Day by the numbers",
       "first_published_at": "2026-11-27T02:56:55.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24238,7 +24437,7 @@
       "story_id": "ef721587-5ecf-4ff0-90d0-e9614fc69aba",
       "headline": "James Cook touchdown gives Bills 7-0 lead over Chiefs",
       "first_published_at": "2026-11-27T02:12:32.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24316,7 +24515,7 @@
       "story_id": "006d35cf-ea97-4340-b5c3-559a67c13dc8",
       "headline": "Jeffery Simmons: I didn't simulate snap count on false starts, Lions are \"crying\" about a them problem",
       "first_published_at": "2026-11-27T02:48:15.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24393,7 +24592,7 @@
       "story_id": "9b5a66af-fa34-4e24-bad3-c72d7fda2630",
       "headline": "Caleb Williams-to-Rome Odunze TD pass gives Bears unforgettable Thanksgiving win",
       "first_published_at": "2026-11-27T02:46:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24473,7 +24672,7 @@
       "story_id": "a3723646-75d8-45d7-96f1-b5d4f7471aa5",
       "headline": "The tradition of NFL football on Thanksgiving: What to know about the history and the 2026 schedule",
       "first_published_at": "2026-11-23T12:20:06.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24550,7 +24749,7 @@
       "story_id": "7c32f756-3c3b-40f8-a8af-76df5bef20d2",
       "headline": "There's no way around it: The Lions will feel sting of this loss for a while",
       "first_published_at": "2026-11-27T01:46:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24625,7 +24824,7 @@
       "story_id": "5c057012-9e14-4a64-ac0f-1353cc113318",
       "headline": "Eagles DB DeJean (concussion) exits win early at Cowboys",
       "first_published_at": "2026-11-27T01:45:11.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24696,7 +24895,7 @@
       "story_id": "b2b7f35e-b17f-4925-94ce-4bbc39f69b4e",
       "headline": "Eagles mount furious comeback, beat Cowboys 39-38 in Thanksgiving classic",
       "first_published_at": "2026-11-27T01:34:11.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24771,7 +24970,7 @@
       "story_id": "aed10e11-49b4-455a-aeb9-75bc4ec08be3",
       "headline": "Nick Sirianni often says 'it takes all of us.' NFL's largest Thanksgiving comeback required it",
       "first_published_at": "2026-11-27T01:16:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24849,7 +25048,7 @@
       "story_id": "3fc25df8-93ce-44fe-a3b7-a73c44aaa4e5",
       "headline": "49ers' O-line answers the bell after latest injury shows football can be 'brutal'",
       "first_published_at": "2026-11-27T01:16:05.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -24924,7 +25123,7 @@
       "story_id": "a7cd5b0d-e280-47c3-ab29-9f9e827cc96f",
       "headline": "Eagles make a game of it with blocked punt for touchdown",
       "first_published_at": "2026-11-27T00:36:09.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -24999,7 +25198,7 @@
       "story_id": "be3df4af-4eba-4ad7-9409-d72dd7bce255",
       "headline": "Dalton Kincaid, Christian Benford among five Bills listed as questionable",
       "first_published_at": "2026-11-25T18:46:08.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -25075,7 +25274,7 @@
       "story_id": "d80c1335-6345-411a-8cc6-c6ce76b1760d",
       "headline": "Lions to 'move forward' after latest Thanksgiving heartbreak",
       "first_published_at": "2026-11-26T23:46:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25152,7 +25351,7 @@
       "story_id": "09675fa8-212e-4ab8-9409-61999e4879b4",
       "headline": "QB Rodgers officially a free agent after clearing waivers",
       "first_published_at": "2026-11-26T23:46:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25229,7 +25428,7 @@
       "story_id": "32ecd16b-c54d-4a2f-81d9-feb6390a2d51",
       "headline": "Penalties and forward progress ruling help Cowboys score before halftime",
       "first_published_at": "2026-11-26T23:26:08.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25304,7 +25503,7 @@
       "story_id": "a894603a-c026-4022-9e70-5e795526f8cb",
       "headline": "Cowboys' offense rolling over Eagles' defense in Dallas",
       "first_published_at": "2026-11-26T23:03:04.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25379,7 +25578,7 @@
       "story_id": "ee9f0be2-b73a-434a-b471-7a69979d5202",
       "headline": "Terry Bradshaw Sides With Mike McCarthy In Aaron Rodgers' Dispute",
       "first_published_at": "2026-11-26T22:12:57.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25454,7 +25653,7 @@
       "story_id": "beaae2ae-2079-4ffd-874c-fc1d6c511341",
       "headline": "Cooper DeJean exits with concussion and Cowboys take lead over Eagles",
       "first_published_at": "2026-11-26T22:06:17.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25532,7 +25731,7 @@
       "story_id": "86eeb317-df2e-43af-a624-0f780a457dac",
       "headline": "NFL Thanksgiving Takeaway: Bears And Lions Play Turkey Day Classic",
       "first_published_at": "2026-11-26T21:52:19.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25609,7 +25808,7 @@
       "story_id": "41377258-6562-4793-bf3f-3b5cde1cfce7",
       "headline": "Bears tie Lions 10-10 on Kyle Monangai TD",
       "first_published_at": "2026-11-26T19:10:42.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25683,7 +25882,7 @@
       "story_id": "3e2ce867-cd80-4e33-a1d1-d3d5e2262f64",
       "headline": "Aaron Rodgers clears waivers",
       "first_published_at": "2026-11-26T21:40:37.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25761,7 +25960,7 @@
       "story_id": "a539caf6-7505-46f8-bc7c-eef08631adc1",
       "headline": "Steelers activate Pittman, sign Hurleman, whom Rodgers recently advocated for",
       "first_published_at": "2026-11-26T21:10:02.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 6,
       "enrichment_status": "neutral",
       "subject": {
@@ -25836,7 +26035,7 @@
       "story_id": "abd5c048-ed3e-4d05-b8be-f31d611d4306",
       "headline": "Jahmyr Gibbs up to three touchdowns, Lions up 35-24",
       "first_published_at": "2026-11-26T20:56:18.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25915,7 +26114,7 @@
       "story_id": "9be233e8-2a1d-407f-bd8e-c31cf95d3cac",
       "headline": "Matt LaFleur on Packers' run-game struggles: \"We're trying\"",
       "first_published_at": "2026-11-26T20:46:43.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -25993,7 +26192,7 @@
       "story_id": "458d4d48-1962-45ed-861d-5ac96f2aa0f4",
       "headline": "Week 12 Thanksgiving inactives: Chicago Bears at Detroit Lions; Philadelphia Eagles at Dallas Cowboys; Kansas City Chiefs at Buffalo Bills",
       "first_published_at": "2026-11-26T04:36:21.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
+      "observed_at": "2026-11-30T21:10:19.300Z",
       "production_importance_score": 4,
       "enrichment_status": "neutral",
       "subject": {
@@ -26063,160 +26262,6 @@
       "reason_codes": [
         "player_subject_not_established",
         "no_name_match"
-      ],
-      "error_message": null
-    },
-    {
-      "story_id": "7bfa4e8f-3296-438b-b440-24e6eaa67bb8",
-      "headline": "Jahmyr Gibbs scores again, Lions lead 26-17",
-      "first_published_at": "2026-11-26T20:23:19.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
-      "production_importance_score": 4,
-      "enrichment_status": "neutral",
-      "subject": {
-        "visual_subject": "Jahmyr Gibbs",
-        "visual_subject_type": "player",
-        "subject_match_count": 1,
-        "candidate_count": 1,
-        "player_list_support": false,
-        "player_subject_established": false
-      },
-      "identity": {
-        "player_id": "00-0039139",
-        "display_name": "Jahmyr Gibbs",
-        "confidence": "high",
-        "matched_by": [
-          "visual_subject",
-          "team"
-        ]
-      },
-      "position": null,
-      "baseline_role": null,
-      "fresh_role": null,
-      "effective_role": null,
-      "qb_importance": null,
-      "star": null,
-      "player_context": {
-        "has_player_subject": false,
-        "normalized_position": null,
-        "effective_role": null,
-        "qb_importance": null,
-        "player_id": null,
-        "identity_confidence": null,
-        "star_level": null,
-        "star_matched": false
-      },
-      "editorial_score_preview": {
-        "total_score": 12,
-        "destination": {
-          "feed_fit": "insufficient_magnitude",
-          "story_fit": "insufficient_magnitude",
-          "feed_block_reasons": [
-            "insufficient_magnitude"
-          ],
-          "story_block_reasons": [
-            "insufficient_magnitude"
-          ],
-          "structurally_story_natured": false
-        },
-        "enriched_total": 12,
-        "score_delta": 0,
-        "score_delta_percent": 0,
-        "enriched_destination_preview": {
-          "feed_fit": "insufficient_magnitude",
-          "story_fit": "insufficient_magnitude",
-          "feed_block_reasons": [
-            "insufficient_magnitude"
-          ],
-          "story_block_reasons": [
-            "insufficient_magnitude"
-          ],
-          "structurally_story_natured": false
-        }
-      },
-      "diagnostics": {
-        "subject_match_count": null,
-        "candidate_count": null
-      },
-      "reason_codes": [
-        "player_subject_not_supported_by_players",
-        "players_empty",
-        "unique_name_team_match"
-      ],
-      "error_message": null
-    },
-    {
-      "story_id": "4d3a99e7-f297-4189-9d1a-fa2cc388f390",
-      "headline": "Lions score nine quick points before halftime, lead Bears 19-10",
-      "first_published_at": "2026-11-26T19:38:15.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
-      "production_importance_score": 4,
-      "enrichment_status": "neutral",
-      "subject": {
-        "visual_subject": null,
-        "visual_subject_type": null,
-        "subject_match_count": 0,
-        "candidate_count": 0,
-        "player_list_support": null,
-        "player_subject_established": false
-      },
-      "identity": {
-        "player_id": null,
-        "display_name": null,
-        "confidence": "low",
-        "matched_by": []
-      },
-      "position": null,
-      "baseline_role": null,
-      "fresh_role": null,
-      "effective_role": null,
-      "qb_importance": null,
-      "star": null,
-      "player_context": {
-        "has_player_subject": false,
-        "normalized_position": null,
-        "effective_role": null,
-        "qb_importance": null,
-        "player_id": null,
-        "identity_confidence": null,
-        "star_level": null,
-        "star_matched": false
-      },
-      "editorial_score_preview": {
-        "total_score": 12,
-        "destination": {
-          "feed_fit": "insufficient_magnitude",
-          "story_fit": "insufficient_magnitude",
-          "feed_block_reasons": [
-            "insufficient_magnitude"
-          ],
-          "story_block_reasons": [
-            "insufficient_magnitude"
-          ],
-          "structurally_story_natured": false
-        },
-        "enriched_total": 12,
-        "score_delta": 0,
-        "score_delta_percent": 0,
-        "enriched_destination_preview": {
-          "feed_fit": "insufficient_magnitude",
-          "story_fit": "insufficient_magnitude",
-          "feed_block_reasons": [
-            "insufficient_magnitude"
-          ],
-          "story_block_reasons": [
-            "insufficient_magnitude"
-          ],
-          "structurally_story_natured": false
-        }
-      },
-      "diagnostics": {
-        "subject_match_count": null,
-        "candidate_count": null
-      },
-      "reason_codes": [
-        "player_subject_not_established",
-        "visual_subject_missing"
       ],
       "error_message": null
     }
