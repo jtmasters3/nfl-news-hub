@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50462993/lions-packers-bears-vikings-nfc-north",
-      "source_name": "ESPN",
-      "headline": "NFC North real or not: Bears a solid favorite? Cousins puts Vikings in command?",
-      "published_at": "2026-11-13T13:14:38.000Z",
-      "observed_at": "2026-11-13T15:30:36.057Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50464709/afc-north-steelers-bengals-rodgers-burrow-week-10",
-      "source_name": "ESPN",
-      "headline": "It's a battle for the AFC North: Steelers at Bengals Week 10 primer",
-      "published_at": "2026-11-13T13:14:38.000Z",
-      "observed_at": "2026-11-13T15:30:36.057Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/cowboys-cb-joey-porter-jr-recent-absences-injury-not-contract-related",
       "source_name": "NFL.com",
       "headline": "Cowboys CB Joey Porter Jr.: Recent absences are due to injury, not contract-related",
@@ -41992,6 +41948,50 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "phrase_practice_squad"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/ravens-focused-on-lamar-jackson-s-health-right-now-not-his-contract-gm-eric-decosta-says",
+      "source_name": "NFL.com",
+      "headline": "Ravens focused on Lamar Jackson's health right now, not his contract, GM Eric DeCosta says",
+      "published_at": "2026-11-30T10:01:06.000Z",
+      "observed_at": "2026-11-30T23:20:20.858Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-claim-lb-tatum-bethune-off-waivers",
+      "source_name": "Pro Football Talk",
+      "headline": "Titans claim LB Tatum Bethune off waivers",
+      "published_at": "2026-11-30T23:11:13.000Z",
+      "observed_at": "2026-11-30T23:20:20.858Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF",
+        "TEN"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
