@@ -2,67 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50434740/nfl-trades-protected-draft-picks",
-      "source_name": "ESPN",
-      "headline": "Why NFL trades, unlike NBA ones, don't have protected picks",
-      "published_at": "2026-11-11T18:51:31.000Z",
-      "observed_at": "2026-11-12T22:10:38.013Z",
-      "decision": "reject",
-      "classification": "other_sport",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "trade",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [
-        "league_nba"
-      ],
-      "reason_codes": [
-        "other_sport_marker_no_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/jonathan-taylor-back-to-regular-scheduled-programming-after-remaining-with-colts",
-      "source_name": "NFL.com",
-      "headline": "Jonathan Taylor back to 'regular scheduled programming' after remaining with Colts",
-      "published_at": "2026-11-12T09:46:05.000Z",
-      "observed_at": "2026-11-12T22:10:38.013Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-returns-to-practice-a-j-brown-remains-limited",
-      "source_name": "Pro Football Talk",
-      "headline": "Rhamondre Stevenson returns to practice, A.J. Brown remains limited",
-      "published_at": "2026-11-12T22:01:56.000Z",
-      "observed_at": "2026-11-12T22:10:38.013Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-montgomery-returns-to-texans-practice-woody-marks-marvin-harrison-jr-dont-practice",
       "source_name": "Pro Football Talk",
       "headline": "David Montgomery returns to Texans practice; Woody Marks, Marvin Harrison Jr. don't practice",
@@ -42002,6 +41941,66 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-30",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Monday, Nov. 30",
+      "published_at": "2026-11-30T03:09:18.000Z",
+      "observed_at": "2026-11-30T15:20:19.883Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-13-lines-spreads-results-all-14-games",
+      "source_name": "FOX Sports",
+      "headline": "2026 NFL Odds Week 13: Lines, Spreads, Results For All 14 Games",
+      "published_at": "2026-11-30T15:06:10.000Z",
+      "observed_at": "2026-11-30T15:20:19.883Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/cleveland-browns-deshaun-watson-injury-shedeur-sanders",
+      "source_name": "FOX Sports",
+      "headline": "Browns QB Deshaun Watson Suffers Potential Season-Ending Knee Injury",
+      "published_at": "2026-11-30T15:03:35.000Z",
+      "observed_at": "2026-11-30T15:20:19.883Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
