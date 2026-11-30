@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jared-goff-listed-as-full-participant-at-thursdays-practice",
-      "source_name": "Pro Football Talk",
-      "headline": "Jared Goff listed as full participant at Thursday's practice",
-      "published_at": "2026-11-12T22:52:50.000Z",
-      "observed_at": "2026-11-12T23:00:28.298Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-10-picks-best-bets-every-game-wills-wagers",
       "source_name": "FOX Sports",
       "headline": "2026 NFL Week 10 Picks: Best Bets For Every Game — Will's Wagers",
@@ -42009,6 +41987,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/jamie-foxx-to-host-nfl-honors-live-on-netflix-on-saturday-feb-13",
+      "source_name": "NFL.com",
+      "headline": "Jamie Foxx to host 'NFL Honors' LIVE on Netflix on Saturday, Feb. 13",
+      "published_at": "2026-11-30T03:34:01.000Z",
+      "observed_at": "2026-11-30T15:40:18.422Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
