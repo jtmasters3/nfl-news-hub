@@ -2,46 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/cowboys-playoff-push-packers-jordan-love-mvp-49ers-jaguars-super-bowl",
-      "source_name": "FOX Sports",
-      "headline": "NFL Fact Or Fiction: Jordan Love Will Win MVP? Cowboys Going To The Playoffs?",
-      "published_at": "2026-11-12T16:01:29.000Z",
-      "observed_at": "2026-11-12T16:20:19.691Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "JAX",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-10-2026-nfl-picks",
-      "source_name": "Pro Football Talk",
-      "headline": "PFT's Week 10 2026 NFL picks",
-      "published_at": "2026-11-12T16:15:26.000Z",
-      "observed_at": "2026-11-12T16:20:19.691Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-trades-show-the-confidence-in-our-team-what-we-have-a-chance-to-do",
       "source_name": "Pro Football Talk",
       "headline": "Trevor Lawrence: Trades show the confidence in our team, what we have a chance to do",
@@ -41989,6 +41949,44 @@
       "detected_teams": [
         "SF",
         "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-in-jon-grudens-case-against-nfl-believes-hes-being-gaslit-by-gruden",
+      "source_name": "Pro Football Talk",
+      "headline": "Judge in Jon Gruden's case against NFL believes he's being \"gaslit\" by Gruden",
+      "published_at": "2026-11-30T03:01:18.000Z",
+      "observed_at": "2026-11-30T03:10:17.347Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jerry-jeudy-td-gives-browns-10-3-halftime-lead",
+      "source_name": "Pro Football Talk",
+      "headline": "Sunday Night Football: Jerry Jeudy TD gives Browns 10-3 halftime lead",
+      "published_at": "2026-11-30T02:56:07.000Z",
+      "observed_at": "2026-11-30T03:10:17.347Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
