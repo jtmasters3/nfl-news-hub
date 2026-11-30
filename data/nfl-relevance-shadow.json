@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-have-more-rushing-yards-than-passing-yards-a-rare-feat-in-todays-nfl",
-      "source_name": "Pro Football Talk",
-      "headline": "Buccaneers have more rushing yards than passing yards, a rare feat in today's NFL",
-      "published_at": "2026-11-13T13:25:25.000Z",
-      "observed_at": "2026-11-13T13:30:24.393Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/the-vikings-embarrassed-them-in-week-1-now-green-bay-s-o-line-has-what-it-takes",
       "source_name": "NFL.com",
       "headline": "The Vikings embarrassed them in Week 1. Now, Green Bay's O-line has what it takes",
@@ -41977,6 +41956,29 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-activate-lb-thomas-incoom-ahead-of-monday-nights-game",
+      "source_name": "Pro Football Talk",
+      "headline": "Panthers activate LB Thomas Incoom ahead of Monday night's game",
+      "published_at": "2026-11-30T21:20:22.000Z",
+      "observed_at": "2026-11-30T21:30:22.631Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "TB"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
