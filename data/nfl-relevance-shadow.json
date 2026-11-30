@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/commanders-dan-quinn-on-win-over-giants-we-needed-that",
-      "source_name": "NFL.com",
-      "headline": "Commanders' Dan Quinn on win over Giants: 'We needed that'",
-      "published_at": "2026-11-13T12:40:43.000Z",
-      "observed_at": "2026-11-13T12:50:19.770Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "NYJ",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/fantasy/football/story/_/id/50463616/fantasy-football-start-sit-sleepers-breakouts-week-10",
       "source_name": "ESPN",
       "headline": "Love throws for 5K yards? Mendoza shines in Vegas? Don't be surprised!",
@@ -41983,6 +41960,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-has-every-intention-of-calling-the-super-bowl",
+      "source_name": "Pro Football Talk",
+      "headline": "Troy Aikman has \"every intention\" of calling the Super Bowl",
+      "published_at": "2026-11-30T20:36:49.000Z",
+      "observed_at": "2026-11-30T20:40:19.002Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
