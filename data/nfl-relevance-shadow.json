@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-10-picks-best-bets-every-game-wills-wagers",
-      "source_name": "FOX Sports",
-      "headline": "2026 NFL Week 10 Picks: Best Bets For Every Game — Will's Wagers",
-      "published_at": "2026-11-12T23:06:34.000Z",
-      "observed_at": "2026-11-12T23:20:20.393Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/knoxville-chattanooga-fox-affiliates-pass-on-titans-game-for-now",
       "source_name": "Pro Football Talk",
       "headline": "Knoxville, Chattanooga Fox affiliates pass on Titans game, for now",
@@ -42004,6 +41987,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-panthers-bucs-lakers-rockets-more-nov-30",
+      "source_name": "FOX Sports",
+      "headline": "How To Bet Today's Best Games: Panthers-Bucs, Lakers-Rockets, More — Nov. 30",
+      "published_at": "2026-11-30T15:39:16.000Z",
+      "observed_at": "2026-11-30T15:50:19.322Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "TB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
