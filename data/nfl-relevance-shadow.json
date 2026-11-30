@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-sign-ol-cordell-volson-to-their-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Seahawks sign OL Cordell Volson to their practice squad",
-      "published_at": "2026-11-12T17:43:04.000Z",
-      "observed_at": "2026-11-12T17:50:18.040Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-chiefs-49ers-showed-interest-in-trading-for-garrett-wilson",
       "source_name": "Pro Football Talk",
       "headline": "Report: Chiefs, 49ers showed interest in trading for Garrett Wilson",
@@ -41999,6 +41976,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-on-deshaun-watson-injury-it-does-not-look-good",
+      "source_name": "Pro Football Talk",
+      "headline": "Todd Monken on Deshaun Watson injury: It does not look good",
+      "published_at": "2026-11-30T04:57:21.000Z",
+      "observed_at": "2026-11-30T05:00:25.817Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
