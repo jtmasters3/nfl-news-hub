@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-injuries-like-lamar-jacksons-typically-take-6-10-weeks-to-heal",
-      "source_name": "Pro Football Talk",
-      "headline": "Jesse Minter: Injuries like Lamar Jackson's typically take 6-10 weeks to heal",
-      "published_at": "2026-11-13T14:43:50.000Z",
-      "observed_at": "2026-11-13T14:50:17.686Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abc-announces-sam-hartman-is-the-bachelor",
-      "source_name": "Pro Football Talk",
-      "headline": "ABC announces Sam Hartman is The Bachelor",
-      "published_at": "2026-11-13T14:55:36.000Z",
-      "observed_at": "2026-11-13T15:00:26.651Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-have-no-comment-as-to-jim-harbaughs-complaints-about-daiyan-henley-trade",
       "source_name": "Pro Football Talk",
       "headline": "Broncos have no comment as to Jim Harbaugh's complaints about Daiyan Henley trade",
@@ -41992,6 +41954,46 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-waive-wr-jauan-jennings",
+      "source_name": "Pro Football Talk",
+      "headline": "Vikings waive WR Jauan Jennings",
+      "published_at": "2026-11-30T22:38:34.000Z",
+      "observed_at": "2026-11-30T22:40:20.788Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tua-tagovailoa-clears-waivers-becomes-a-free-agent",
+      "source_name": "Pro Football Talk",
+      "headline": "Tua Tagovailoa clears waivers, becomes a free agent",
+      "published_at": "2026-11-30T22:30:57.000Z",
+      "observed_at": "2026-11-30T22:40:20.788Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
