@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/college-football/sammys-sportsbook-whispers-ucla-bruins-hit-lottery-favorable-schedule",
-      "source_name": "FOX Sports",
-      "headline": "Sammy’s Sportsbook Whispers: UCLA Is Enjoying 'The Big Ten Schedule Lottery'",
-      "published_at": "2026-11-12T18:26:35.000Z",
-      "observed_at": "2026-11-12T18:40:22.978Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [
-        "conference_big_ten"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/denzel-boston-remains-out-of-thursdays-practice-with-toe-injury",
       "source_name": "Pro Football Talk",
       "headline": "Denzel Boston remains out of Thursday's practice with toe injury",
@@ -41986,6 +41963,27 @@
       "detected_teams": [
         "SF",
         "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/overreaction-monday-steelers-aaron-rodgers-49ers-kyle-shanahan-seahawks-sam-darnold-drew-lock",
+      "source_name": "FOX Sports",
+      "headline": "Overreaction Monday: Are The Steelers Better Off Without Aaron Rodgers?",
+      "published_at": "2026-11-30T05:40:32.000Z",
+      "observed_at": "2026-11-30T06:10:17.992Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
