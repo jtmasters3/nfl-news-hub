@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-cam-skattebo-was-not-supposed-to-push-on-jameis-winston-sneak",
-      "source_name": "Pro Football Talk",
-      "headline": "John Harbaugh: Cam Skattebo was not supposed to push on Jameis Winston sneak",
-      "published_at": "2026-11-13T22:16:00.000Z",
-      "observed_at": "2026-11-13T22:30:25.031Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "WAS"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-cbs-joey-porter-jr-daron-bland-are-questionable",
-      "source_name": "Pro Football Talk",
-      "headline": "Cowboys CBs Joey Porter Jr., DaRon Bland are questionable",
-      "published_at": "2026-11-13T22:30:04.000Z",
-      "observed_at": "2026-11-13T22:40:17.806Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/sean-mcvay-myles-garrett-trent-mcduffie-injury-update-rams-cardinals",
       "source_name": "FOX Sports",
       "headline": "Sean McVay Gives Injury Updates On Rams Stars Myles Garrett, Trent McDuffie",
@@ -41996,6 +41953,42 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/pressure-is-hounding-sam-darnold-in-the-pocket-now-it-s-mounting-off-the-field-too",
+      "source_name": "NFL.com",
+      "headline": "Pressure is hounding Sam Darnold in the pocket. Now it's mounting off the field, too",
+      "published_at": "2026-12-01T01:46:06.000Z",
+      "observed_at": "2026-12-01T15:20:20.819Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/twelve-nfl-teams-could-feature-new-starting-qb-2027",
+      "source_name": "FOX Sports",
+      "headline": "Twelve NFL Teams Most Likely To Feature A New Starting QB In 2027",
+      "published_at": "2026-12-01T15:07:33.000Z",
+      "observed_at": "2026-12-01T15:20:20.819Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
