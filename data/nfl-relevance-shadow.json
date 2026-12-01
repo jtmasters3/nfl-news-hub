@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/philip-rivers-hired-nc-state-head-coach",
-      "source_name": "NFL.com",
-      "headline": "Philip Rivers hired as N.C. State head coach",
-      "published_at": "2026-11-13T06:02:20.000Z",
-      "observed_at": "2026-11-13T18:10:18.183Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/a-j-brown-may-be-back-for-the-patriots-as-pressure-ramps-up-in-season-s-second-half",
-      "source_name": "NFL.com",
-      "headline": "A.J. Brown may be back for the Patriots as pressure ramps up in season's second half",
-      "published_at": "2026-11-13T05:46:06.000Z",
-      "observed_at": "2026-11-13T18:20:20.779Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/baltimore-ravens-jesse-minter-lamar-jackson-injury",
       "source_name": "FOX Sports",
       "headline": "Ravens Reveal Lamar Jackson’s Broken And Dislocated Thumb, Recovery Timetable",
@@ -41988,6 +41950,49 @@
         "TB"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-panthers-run-past-bucs-in-first-half-lead-17-7-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Monday Night Football: Panthers run past Bucs in first half, lead 17-7 at halftime",
+      "published_at": "2026-12-01T02:54:16.000Z",
+      "observed_at": "2026-12-01T03:00:27.146Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "TB"
+      ],
+      "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/missing-text-messages-from-troy-vincent-jonathan-beane-becomes-an-issue-in-the-brian-flores-case",
+      "source_name": "Pro Football Talk",
+      "headline": "Missing text messages from Troy Vincent, Jonathan Beane becomes an issue in the Brian Flores case",
+      "published_at": "2026-12-01T02:51:56.000Z",
+      "observed_at": "2026-12-01T03:00:27.146Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
