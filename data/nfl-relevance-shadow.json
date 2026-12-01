@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-can-join-peyton-manning-as-only-qbs-with-4-total-tds-in-5-straight-games",
-      "source_name": "Pro Football Talk",
-      "headline": "Joe Burrow can join Peyton Manning as only QBs with 4 total TDs in 5 straight games",
-      "published_at": "2026-11-14T10:01:51.000Z",
-      "observed_at": "2026-11-14T10:10:17.455Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-sent-jordyn-tyson-to-renowned-hamstring-specialist-at-university-of-wisconsin",
       "source_name": "Pro Football Talk",
       "headline": "Saints sent Jordyn Tyson to renowned hamstring specialist at University of Wisconsin",
@@ -42018,6 +42001,28 @@
       "nfl_evidence": [
         "phrase_nfl_draft",
         "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-at-his-best-sam-darnold-is-a-pretty-dang-good-qb-who-led-us-to-a-championship",
+      "source_name": "Pro Football Talk",
+      "headline": "Mike Macdonald: At his best, Sam Darnold is a pretty dang good QB who led us to a championship",
+      "published_at": "2026-12-01T16:35:43.000Z",
+      "observed_at": "2026-12-01T16:40:19.884Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "SEA"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
