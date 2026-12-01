@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-activate-wr-xavier-legette-from-ir",
-      "source_name": "Pro Football Talk",
-      "headline": "Panthers activate WR Xavier Legette from IR",
-      "published_at": "2026-11-14T19:12:55.000Z",
-      "observed_at": "2026-11-14T19:20:28.914Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "NO"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-activate-arden-key-place-mo-alie-cox-and-akeem-davis-gaither-on-ir",
-      "source_name": "Pro Football Talk",
-      "headline": "Colts activate Arden Key, place Mo Alie-Cox and Akeem Davis-Gaither on IR",
-      "published_at": "2026-11-14T19:04:42.000Z",
-      "observed_at": "2026-11-14T19:20:28.914Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "MIA"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-tells-senator-that-jalen-hurts-review-will-include-mutually-agreed-upon-independent-medical-experts",
-      "source_name": "Pro Football Talk",
-      "headline": "NFL tells Senator that Jalen Hurts review will include \"mutually agreed-upon independent medical experts\"",
-      "published_at": "2026-11-14T19:28:40.000Z",
-      "observed_at": "2026-11-14T19:40:17.732Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-reunites-with-jordan-rodgers",
       "source_name": "Pro Football Talk",
       "headline": "Aaron Rodgers reunites with Jordan Rodgers",
@@ -42016,6 +41951,70 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/week-13-nfl-mvp-tracker-jahmyr-gibbs-fred-warner-among-non-qbs-worthy-of-award",
+      "source_name": "NFL.com",
+      "headline": "Week 13 NFL MVP tracker: Jahmyr Gibbs, Fred Warner among non-QBs worthy of award",
+      "published_at": "2026-12-01T09:22:16.000Z",
+      "observed_at": "2026-12-01T21:30:23.612Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-wake-forest-over-miami-jaguars-bears",
+      "source_name": "FOX Sports",
+      "headline": "Favorite 'Dogs: Back Wake Forest Over Miami, Jaguars At Bears",
+      "published_at": "2026-12-01T21:27:38.000Z",
+      "observed_at": "2026-12-01T21:30:23.612Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "JAX",
+        "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-waive-dl-andrew-billings-wr-devin-duvernay",
+      "source_name": "Pro Football Talk",
+      "headline": "Cardinals waive DL Andrew Billings, WR Devin Duvernay",
+      "published_at": "2026-12-01T21:16:47.000Z",
+      "observed_at": "2026-12-01T21:30:23.612Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ARI"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:free_agency"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
