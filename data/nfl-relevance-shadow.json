@@ -2,46 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-i-dont-think-were-far-away-from-18-regular-season-games",
-      "source_name": "Pro Football Talk",
-      "headline": "Jerry Jones: \"I don't think we're far away\" from 18 regular-season games",
-      "published_at": "2026-11-14T15:07:13.000Z",
-      "observed_at": "2026-11-14T15:10:19.438Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50479874/sources-vikings-first-called-kirk-cousins-mnf",
-      "source_name": "ESPN",
-      "headline": "Sources: Vikings made initial Cousins trade call before MNF meltdown",
-      "published_at": "2026-11-14T15:19:36.000Z",
-      "observed_at": "2026-11-14T15:30:32.612Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "LV",
-        "MIN"
-      ],
-      "detected_category": "trade",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50479995/nfl-reassigns-backup-refs-work-games-closer-home",
       "source_name": "ESPN",
       "headline": "NFL reassigns backup referees to work games within driving distance",
@@ -42014,6 +41974,49 @@
         "MIN"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/its-currently-impossible-to-police-the-things-players-say-to-each-other-during-games",
+      "source_name": "Pro Football Talk",
+      "headline": "It's currently impossible to police the things players say to each other during games",
+      "published_at": "2026-12-01T18:42:03.000Z",
+      "observed_at": "2026-12-01T18:50:21.796Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF",
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-will-activate-rb-jonathon-brooks-from-injured-reserve-this-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Panthers will activate RB Jonathon Brooks from injured reserve this week",
+      "published_at": "2026-12-01T18:40:47.000Z",
+      "observed_at": "2026-12-01T18:50:21.796Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
