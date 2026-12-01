@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/college-football/how-sudden-faa-air-travel-ground-stop-impact-college-football-nfl-weekend",
-      "source_name": "FOX Sports",
-      "headline": "How The FAA Ground Stop Is Affecting CFB, NFL This Weekend",
-      "published_at": "2026-11-14T02:39:57.000Z",
-      "observed_at": "2026-11-14T03:00:26.905Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/at-least-50-different-quarterbacks-will-have-started-games-through-week-10",
-      "source_name": "Pro Football Talk",
-      "headline": "At least 50 different quarterbacks will have started games through Week 10",
-      "published_at": "2026-11-14T03:00:34.000Z",
-      "observed_at": "2026-11-14T03:10:17.983Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-can-join-peyton-manning-as-only-qbs-with-4-total-tds-in-5-straight-games",
       "source_name": "Pro Football Talk",
       "headline": "Joe Burrow can join Peyton Manning as only QBs with 4 total TDs in 5 straight games",
@@ -42014,6 +41976,48 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
+      "source_name": "ESPN",
+      "headline": "Sources: Giants waiving safety Pinnock after he was healthy scratch Sunday",
+      "published_at": "2026-12-01T16:02:45.000Z",
+      "observed_at": "2026-12-01T16:30:33.725Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND",
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorbsy-has-accepted-an-invitation-to-the-senior-bowl",
+      "source_name": "Pro Football Talk",
+      "headline": "Brendan Sorbsy has accepted an invitation to the Senior Bowl",
+      "published_at": "2026-12-01T16:23:30.000Z",
+      "observed_at": "2026-12-01T16:30:33.725Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
