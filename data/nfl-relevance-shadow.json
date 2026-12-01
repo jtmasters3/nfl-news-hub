@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/for-week-9-jalen-pitre-was-fined-twice-for-illegal-use-of-helmet",
-      "source_name": "Pro Football Talk",
-      "headline": "For Week 9, Jalen Pitre was fined twice for illegal use of helmet",
-      "published_at": "2026-11-15T00:20:00.000Z",
-      "observed_at": "2026-11-15T00:30:32.010Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-saints-game-wont-have-a-replay-assistant-due-to-ground-stop",
       "source_name": "Pro Football Talk",
       "headline": "Panthers-Saints game won't have a replay assistant, due to ground stop",
@@ -42005,6 +41988,27 @@
       "confidence": "high",
       "detected_teams": [
         "SEA"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/steelers-dt-derrick-harmon-lands-on-injured-reserve-for-second-time-this-season",
+      "source_name": "NFL.com",
+      "headline": "Steelers DT Derrick Harmon lands on injured reserve for second time this season",
+      "published_at": "2026-12-01T06:01:06.000Z",
+      "observed_at": "2026-12-01T23:00:32.124Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
