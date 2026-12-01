@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50481864/rb-montgomery-de-hunter-texans-ruled-vs-browns",
-      "source_name": "ESPN",
-      "headline": "DE Hunter, LB Al-Shaair among Texans starters out vs. Browns",
-      "published_at": "2026-11-14T20:31:53.000Z",
-      "observed_at": "2026-11-14T20:50:21.975Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/lions-gm-brad-holmes-explains-team-s-trade-deadline-decision-making",
-      "source_name": "NFL.com",
-      "headline": "Lions GM Brad Holmes explains team's trade deadline decision-making",
-      "published_at": "2026-11-14T07:31:03.000Z",
-      "observed_at": "2026-11-14T21:00:23.747Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "trade",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/saints-activate-rb-travis-etienne-from-injured-reserve-ahead-of-sunday-s-game-vs-panthers",
-      "source_name": "NFL.com",
-      "headline": "Saints activate RB Travis Etienne from injured reserve ahead of Sunday's game vs. Panthers",
-      "published_at": "2026-11-14T09:35:38.000Z",
-      "observed_at": "2026-11-14T21:40:17.561Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "NO"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/new-england-patriots-place-rb-treveyon-henderson-injured-reserve",
       "source_name": "FOX Sports",
       "headline": "New England Patriots Place RB TreVeyon Henderson On Injured Reserve",
@@ -42028,6 +41963,67 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_weak_uncontradicted_transaction_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-agent-lb-bobby-wagner-visiting-lions",
+      "source_name": "Pro Football Talk",
+      "headline": "Free agent LB Bobby Wagner visiting Lions",
+      "published_at": "2026-12-01T22:03:42.000Z",
+      "observed_at": "2026-12-01T22:10:21.296Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/espn-president-jimmy-pitaro-expects-joe-buck-and-troy-aikman-to-continue-through-the-super-bowl",
+      "source_name": "Pro Football Talk",
+      "headline": "ESPN president Jimmy Pitaro expects Joe Buck and Troy Aikman to \"continue through the Super Bowl\"",
+      "published_at": "2026-12-01T21:56:49.000Z",
+      "observed_at": "2026-12-01T22:10:21.296Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-qb-jake-haener-to-their-active-roster",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants sign QB Jake Haener to their active roster",
+      "published_at": "2026-12-01T21:56:34.000Z",
+      "observed_at": "2026-12-01T22:10:21.296Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
