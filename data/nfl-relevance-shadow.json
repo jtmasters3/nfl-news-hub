@@ -2,93 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-anderson-to-play-against-browns",
-      "source_name": "Pro Football Talk",
-      "headline": "Will Anderson to play against Browns",
-      "published_at": "2026-11-15T16:34:21.000Z",
-      "observed_at": "2026-11-15T16:50:20.467Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/buccaneers-qb-baker-mayfield-injury-week-11",
-      "source_name": "NFL.com",
-      "headline": "NFL Network: Buccaneers QB Baker Mayfield dealing with lower leg injury ahead of Week 11",
-      "published_at": "2026-11-15T04:46:22.000Z",
-      "observed_at": "2026-11-15T17:00:26.271Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TB"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-addison-is-out-for-vikings-in-green-bay",
-      "source_name": "Pro Football Talk",
-      "headline": "Jordan Addison is out for Vikings in Green Bay",
-      "published_at": "2026-11-15T16:49:53.000Z",
-      "observed_at": "2026-11-15T17:00:26.271Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/lions-aidan-hutchinson-knee-injury-patriots",
-      "source_name": "NFL.com",
-      "headline": "Lions DE Aidan Hutchinson suffers knee injury on post-sack celebration vs. Patriots",
-      "published_at": "2026-11-15T05:00:21.000Z",
-      "observed_at": "2026-11-15T17:10:25.570Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "NE"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/vikings-discussed-extension-kirk-cousins-before-raiders-trade",
       "source_name": "FOX Sports",
       "headline": "Vikings Reportedly Discussed Extension With Kirk Cousins Before Raiders Trade",
@@ -41990,6 +41903,88 @@
       "detected_teams": [
         "BUF",
         "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-2",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Wednesday, Dec. 2",
+      "published_at": "2026-12-02T05:12:07.000Z",
+      "observed_at": "2026-12-02T17:20:21.412Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-cb-dax-hill-is-the-afc-defensive-player-of-the-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Bengals CB Dax Hill is the AFC defensive player of the week",
+      "published_at": "2026-12-02T17:10:16.000Z",
+      "observed_at": "2026-12-02T17:20:21.412Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "NO"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-tyrel-dodson-named-nfc-defensive-player-of-the-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Panthers Tyrel Dodson named NFC defensive player of the week",
+      "published_at": "2026-12-02T17:09:51.000Z",
+      "observed_at": "2026-12-02T17:20:21.412Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "TB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rhamondre-stevenson-named-the-afc-offensive-player-of-the-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Rhamondre Stevenson named the AFC offensive player of the week",
+      "published_at": "2026-12-02T17:07:20.000Z",
+      "observed_at": "2026-12-02T17:20:21.412Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
