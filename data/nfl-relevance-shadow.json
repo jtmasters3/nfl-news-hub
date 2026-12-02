@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/saints-vs-panthers-prediction-odds-pick-nfl-week-10",
-      "source_name": "FOX Sports",
-      "headline": "Saints vs. Panthers Prediction, Odds, Pick For NFL Week 10",
-      "published_at": "2026-11-15T06:00:51.000Z",
-      "observed_at": "2026-11-15T06:20:33.383Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "NO"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/packers-vs-vikings-prediction-odds-pick-nfl-week-10",
       "source_name": "FOX Sports",
       "headline": "Packers vs. Vikings Prediction, Odds, Pick For NFL Week 10",
@@ -42027,6 +42005,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-state-fires-jim-mora-for-cause",
+      "source_name": "Pro Football Talk",
+      "headline": "Colorado State fires Jim Mora for cause",
+      "published_at": "2026-12-02T00:48:20.000Z",
+      "observed_at": "2026-12-02T01:00:31.653Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
