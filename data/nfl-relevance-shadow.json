@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/game/_/gameId/401873053/patriots-lions",
-      "source_name": "ESPN",
-      "headline": "Follow live: Lions, Patriots face off in Munich",
-      "published_at": "2026-11-15T14:31:36.000Z",
-      "observed_at": "2026-11-15T14:40:28.329Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50489998/week-10-highlights-sunday-best-plays-touchdowns-2026",
       "source_name": "ESPN",
       "headline": "Best plays of NFL Week 10: Check out Sunday's exciting highlights",
@@ -41981,6 +41959,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/one-week-later-its-more-clear-than-ever-that-the-aaron-rodgers-mike-mccarthy-reunion-was-destined-to-fail",
+      "source_name": "Pro Football Talk",
+      "headline": "One week later, it's more clear than ever that the Aaron Rodgers-Mike McCarthy reunion was destined to fail",
+      "published_at": "2026-12-02T15:42:53.000Z",
+      "observed_at": "2026-12-02T15:50:23.874Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
