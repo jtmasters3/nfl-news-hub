@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/browns-vs-texans-prediction-odds-pick-nfl-week-10",
-      "source_name": "FOX Sports",
-      "headline": "Browns vs. Texans Prediction, Odds, Pick For NFL Week 10",
-      "published_at": "2026-11-15T06:00:37.000Z",
-      "observed_at": "2026-11-15T06:20:33.383Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/titans-vs-jaguars-prediction-odds-pick-nfl-week-10",
       "source_name": "FOX Sports",
       "headline": "Titans vs. Jaguars Prediction, Odds, Pick For NFL Week 10",
@@ -42022,6 +42000,25 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/long-expected-mlb-lockout-is-coming-tonight",
+      "source_name": "Pro Football Talk",
+      "headline": "Long-expected MLB lockout is coming tonight",
+      "published_at": "2026-12-02T02:07:30.000Z",
+      "observed_at": "2026-12-02T02:20:19.037Z",
+      "decision": "reject",
+      "classification": "other_sport",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "league_mlb"
+      ],
+      "reason_codes": [
+        "other_sport_marker_no_nfl_evidence"
       ]
     }
   ]
