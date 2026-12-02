@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/2026-nfl-season-week-10-what-we-learned-from-sunday-s-games",
-      "source_name": "NFL.com",
-      "headline": "2026 NFL season, Week 10: What We Learned from Sunday's games",
-      "published_at": "2026-11-15T06:04:10.000Z",
-      "observed_at": "2026-11-15T18:10:32.339Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-moves-past-peyton-manning-for-most-tds-in-first-10-seasons",
       "source_name": "Pro Football Talk",
       "headline": "Patrick Mahomes moves past Peyton Manning for most TDs in first 10 seasons",
@@ -41991,6 +41974,27 @@
         "nfl_team_detected",
         "phrase_waived_by",
         "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-s-deshon-elliott-headed-to-ir-likely-out-for-season",
+      "source_name": "Pro Football Talk",
+      "headline": "Steelers S DeShon Elliott headed to IR, likely out for season",
+      "published_at": "2026-12-02T17:54:15.000Z",
+      "observed_at": "2026-12-02T18:00:27.243Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
