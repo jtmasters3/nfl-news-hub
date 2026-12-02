@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/drake-maye-out-for-game-with-ankle-injury-after-getting-sacked-by-aidan-hutchinson",
-      "source_name": "Pro Football Talk",
-      "headline": "Drake Maye out for game with ankle injury after getting sacked by Aidan Hutchinson",
-      "published_at": "2026-11-15T15:45:47.000Z",
-      "observed_at": "2026-11-15T16:00:31.679Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-uncertain-for-week-11-due-to-lower-leg-injury",
       "source_name": "Pro Football Talk",
       "headline": "Report: Baker Mayfield uncertain for Week 11 due to lower-leg injury",
@@ -41987,6 +41970,27 @@
         "WAS"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watsons-knee-damage-less-severe-than-anticipated-after-first-surgery",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Deshaun Watson's knee damage less severe than anticipated after first surgery",
+      "published_at": "2026-12-02T16:49:04.000Z",
+      "observed_at": "2026-12-02T17:00:31.078Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
