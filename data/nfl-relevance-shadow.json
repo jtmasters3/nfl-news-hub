@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-get-another-fourth-quarter-comeback-defeat-texans-27-24",
-      "source_name": "Pro Football Talk",
-      "headline": "Browns get another fourth-quarter comeback, defeat Texans 27-24",
-      "published_at": "2026-11-15T21:28:02.000Z",
-      "observed_at": "2026-11-15T21:40:21.302Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-pull-out-20-17-win-in-new-orleans-take-lead-in-nfc-south",
       "source_name": "Pro Football Talk",
       "headline": "Panthers pull out 20-17 win in New Orleans, take lead in NFC South",
@@ -41971,6 +41949,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-win-totals-over-unders-all-32-squads",
+      "source_name": "FOX Sports",
+      "headline": "2026 NFL Win Totals: Over/Unders For All 32 Teams After Week 12",
+      "published_at": "2026-12-02T22:23:30.000Z",
+      "observed_at": "2026-12-02T22:30:23.446Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
