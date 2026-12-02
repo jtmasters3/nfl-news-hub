@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/three-referees-will-be-working-in-other-roles-on-sunday-due-to-the-ground-stop",
-      "source_name": "Pro Football Talk",
-      "headline": "Three referees will be working in other roles on Sunday, due to the ground stop",
-      "published_at": "2026-11-15T04:50:40.000Z",
-      "observed_at": "2026-11-15T05:00:30.201Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/saints-vs-panthers-prediction-odds-pick-nfl-week-10",
       "source_name": "FOX Sports",
       "headline": "Saints vs. Panthers Prediction, Odds, Pick For NFL Week 10",
@@ -42015,6 +41998,27 @@
       "detected_teams": [
         "GB",
         "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nick-wright-believes-aaron-rodgers-quit-steelers-after-failed-coup-attempt",
+      "source_name": "FOX Sports",
+      "headline": "Nick Wright Believes Aaron Rodgers ‘Quit’ On Steelers After Failed Coup Attempt",
+      "published_at": "2026-12-02T00:41:16.000Z",
+      "observed_at": "2026-12-02T00:50:18.743Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
