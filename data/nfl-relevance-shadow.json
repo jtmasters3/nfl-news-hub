@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50497412/nfl-referee-ref-crew-two-games",
-      "source_name": "ESPN",
-      "headline": "Two games, 14 hours, 242 plays: Inside NFL referees' unprecedented same-day doubleheader",
-      "published_at": "2026-11-16T13:13:39.000Z",
-      "observed_at": "2026-11-16T13:20:26.597Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-now-has-two-games-with-a-catch-and-an-interception-deion-sanders-had-nine",
       "source_name": "Pro Football Talk",
       "headline": "Travis Hunter now has two games with a catch and an interception. Deion Sanders had nine.",
@@ -41919,6 +41902,28 @@
         "LAR"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-lions-still-control-our-destiny-even-after-loss-to-bears",
+      "source_name": "Pro Football Talk",
+      "headline": "Dan Campbell: Lions still control our destiny even after loss to Bears",
+      "published_at": "2026-12-03T18:22:10.000Z",
+      "observed_at": "2026-12-03T18:30:26.038Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "DET"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
