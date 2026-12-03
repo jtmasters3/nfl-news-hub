@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-vikings-slide-since-last-sunday-night",
-      "source_name": "FOX Sports",
-      "headline": "Monday Morning NFL Top 10 Rankings: Seahawks, Bengals Emerge; Movement In The Top 5",
-      "published_at": "2026-11-16T13:51:45.000Z",
-      "observed_at": "2026-11-16T14:00:44.206Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/drake-maye-remained-in-germany-as-ankle-injury-continues-to-be-evaluated",
-      "source_name": "Pro Football Talk",
-      "headline": "Drake Maye remained in Germany as ankle injury continues to be evaluated",
-      "published_at": "2026-11-16T13:59:05.000Z",
-      "observed_at": "2026-11-16T14:00:44.206Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/drake-maye-could-miss-rest-season-ankle-injury-according-report",
       "source_name": "FOX Sports",
       "headline": "Drake Maye Could Miss Rest Of The Season With Ankle Injury, According To Report",
@@ -41934,6 +41895,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Thursday, Dec. 3",
+      "published_at": "2026-12-03T07:12:50.000Z",
+      "observed_at": "2026-12-03T19:20:19.323Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-returns-to-practice-on-thursday",
+      "source_name": "Pro Football Talk",
+      "headline": "Tee Higgins returns to practice on Thursday",
+      "published_at": "2026-12-03T19:06:00.000Z",
+      "observed_at": "2026-12-03T19:20:19.323Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "CLE"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
