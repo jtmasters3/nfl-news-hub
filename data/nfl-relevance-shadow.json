@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-16",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Latest league updates from Monday, Nov. 16",
-      "published_at": "2026-11-16T04:32:57.000Z",
-      "observed_at": "2026-11-16T16:40:31.382Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-waive-zane-gonzalez-after-three-missed-kicks-on-sunday",
-      "source_name": "Pro Football Talk",
-      "headline": "Dolphins waive Zane Gonzalez after three missed kicks on Sunday",
-      "published_at": "2026-11-16T16:32:34.000Z",
-      "observed_at": "2026-11-16T16:40:31.382Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50502391/dolphins-cut-kicker-zane-gonzalez-day-costly-misses",
       "source_name": "ESPN",
       "headline": "Dolphins cut kicker Gonzalez a day after costly misses in loss to Colts",
@@ -41936,6 +41898,47 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season",
+      "source_name": "NFL.com",
+      "headline": "Saints owner Gayle Benson says Kellen Moore, Mickey Loomis will stay for rest of 2026 season",
+      "published_at": "2026-12-03T09:19:50.000Z",
+      "observed_at": "2026-12-03T21:30:24.786Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NO"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-clears-waivers-making-him-free-to-sign-with-any-team",
+      "source_name": "Pro Football Talk",
+      "headline": "J.K. Dobbins clears waivers, making him free to sign with any team",
+      "published_at": "2026-12-03T21:23:19.000Z",
+      "observed_at": "2026-12-03T21:30:24.786Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "phrase_signs_with",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_weak_uncontradicted_transaction_evidence"
       ]
     }
   ]
