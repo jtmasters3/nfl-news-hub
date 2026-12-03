@@ -2,40 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50500480/fantasy-football-waivers-free-agent-pickups-nfl-week-11",
-      "source_name": "ESPN",
-      "headline": "Free agents: Replacing Drake Maye? Trust in Tyson?",
-      "published_at": "2026-11-16T16:28:41.000Z",
-      "observed_at": "2026-11-16T16:40:31.382Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/espn/betting/story/_/id/50501650/2026-nfl-week-11-schedule-odds-point-spreads-totals",
-      "source_name": "ESPN",
-      "headline": "Week 11 odds for every game: Five teams double-digit favorites",
-      "published_at": "2026-11-16T15:48:25.000Z",
-      "observed_at": "2026-11-16T16:40:31.382Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-nov-16",
       "source_name": "NFL.com",
       "headline": "NFL news roundup: Latest league updates from Monday, Nov. 16",
@@ -41929,6 +41895,47 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eight-years-after-105-point-game-chiefs-rams-reunite-in-l-a",
+      "source_name": "Pro Football Talk",
+      "headline": "Eight years after 105-point game, Chiefs-Rams reunite in L.A.",
+      "published_at": "2026-12-03T21:05:34.000Z",
+      "observed_at": "2026-12-03T21:20:24.144Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sec-wont-be-kicking-out-lsu-after-all",
+      "source_name": "Pro Football Talk",
+      "headline": "SEC won't be kicking out LSU, after all",
+      "published_at": "2026-12-03T21:13:37.000Z",
+      "observed_at": "2026-12-03T21:20:24.144Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "conference_sec"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
       ]
     }
   ]
