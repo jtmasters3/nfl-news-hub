@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-joe-burrow-torching-steelers-bengals-lead-24-3-at-halftime",
-      "source_name": "Pro Football Talk",
-      "headline": "Sunday Night Football: Joe Burrow torching Steelers, Bengals lead 24-3 at halftime",
-      "published_at": "2026-11-16T03:03:42.000Z",
-      "observed_at": "2026-11-16T03:20:21.020Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "PIT"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-49ers-fans-were-more-present-than-ours",
       "source_name": "Pro Football Talk",
       "headline": "Dak Prescott: 49ers fans \"were more present than ours\"",
@@ -41916,6 +41894,27 @@
       "confidence": "high",
       "detected_teams": [
         "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/steelers-back-plan-to-stay-at-acrisure-stadium-through-new-lease-proposal",
+      "source_name": "NFL.com",
+      "headline": "Steelers back plan to stay at Acrisure Stadium through new lease proposal",
+      "published_at": "2026-12-03T01:26:05.000Z",
+      "observed_at": "2026-12-03T13:30:24.725Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
