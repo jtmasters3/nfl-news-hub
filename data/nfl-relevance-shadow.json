@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuels-70-yard-td-run-gives-49ers-31-19-lead",
-      "source_name": "Pro Football Talk",
-      "headline": "Deebo Samuel's 70-yard TD run gives 49ers 31-19 lead",
-      "published_at": "2026-11-15T23:36:03.000Z",
-      "observed_at": "2026-11-15T23:50:18.637Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50495965/kirk-cousins-emotional-getting-win-return-vikings",
       "source_name": "ESPN",
       "headline": "Cousins emotional after win in Vikings return, reflects on 'tough three years'",
@@ -41977,6 +41956,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-13-betting-report-were-happy-turn-page",
+      "source_name": "FOX Sports",
+      "headline": "NFL Week 13 Betting Report: 'We're Happy To Turn The Page'",
+      "published_at": "2026-12-03T00:06:30.000Z",
+      "observed_at": "2026-12-03T00:20:32.499Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
