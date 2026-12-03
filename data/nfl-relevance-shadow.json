@@ -2,69 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-now-has-two-games-with-a-catch-and-an-interception-deion-sanders-had-nine",
-      "source_name": "Pro Football Talk",
-      "headline": "Travis Hunter now has two games with a catch and an interception. Deion Sanders had nine.",
-      "published_at": "2026-11-16T13:28:14.000Z",
-      "observed_at": "2026-11-16T13:30:22.286Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/the-night-joe-burrow-s-mvp-case-became-undeniable",
-      "source_name": "NFL.com",
-      "headline": "The night Joe Burrow's MVP case became undeniable",
-      "published_at": "2026-11-16T11:16:06.000Z",
-      "observed_at": "2026-11-16T13:50:22.946Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50491459/week-10-playoff-bubble-cowboys-raiders-texans-patriots",
-      "source_name": "ESPN",
-      "headline": "Concerns for four NFL teams on the playoff bubble: Barnwell on the Cowboys, Patriots, Raiders, Texans",
-      "published_at": "2026-11-16T13:37:27.000Z",
-      "observed_at": "2026-11-16T14:00:44.206Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "HOU",
-        "LV",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50501232/raiders-te-brock-bowers-avoids-major-ankle-injury-source-says",
       "source_name": "ESPN",
       "headline": "Raiders TE Bowers avoided major ankle injury, source says",
@@ -41930,6 +41867,66 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2027-nfl-draft-top-10-senior-bowl-prospects-following-2026-college-football-regular-season",
+      "source_name": "NFL.com",
+      "headline": "2027 NFL Draft: Top 10 Senior Bowl prospects following 2026 college football regular season",
+      "published_at": "2026-12-03T06:30:00.000Z",
+      "observed_at": "2026-12-03T18:40:22.297Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-hope-to-have-wr-dezhaun-stribling-back-at-practice-in-mid-december",
+      "source_name": "Pro Football Talk",
+      "headline": "49ers hope to have WR De'Zhaun Stribling back at practice in mid-December",
+      "published_at": "2026-12-03T18:30:58.000Z",
+      "observed_at": "2026-12-03T18:40:22.297Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks",
+      "source_name": "Pro Football Talk",
+      "headline": "PFT's Week 13 2026 NFL picks",
+      "published_at": "2026-12-03T18:25:35.000Z",
+      "observed_at": "2026-12-03T18:40:22.297Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
