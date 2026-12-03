@@ -2,66 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/jaxon-smith-njigba-s-144-yard-third-quarter-boosts-seahawks-past-raiders",
-      "source_name": "NFL.com",
-      "headline": "Jaxon Smith-Njigba's 144-yard third quarter boosts Seahawks past Raiders",
-      "published_at": "2026-11-16T12:24:56.000Z",
-      "observed_at": "2026-11-16T12:30:20.880Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LV",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-team-doctor-ok-after-getting-hit-in-the-face-by-a-fernando-mendoza-pass",
-      "source_name": "Pro Football Talk",
-      "headline": "Seahawks' team doctor OK after getting hit in the face by a Fernando Mendoza pass",
-      "published_at": "2026-11-16T12:30:13.000Z",
-      "observed_at": "2026-11-16T12:40:19.857Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/uk-and-ireland-week-11-broadcast-games",
-      "source_name": "NFL.com",
-      "headline": "UK and Ireland Week 11 Broadcast Games",
-      "published_at": "2026-11-16T12:40:08.000Z",
-      "observed_at": "2026-11-16T12:50:22.617Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50500352/patriots-qb-drake-maye-leg-miss-extended-sources-say",
       "source_name": "ESPN",
       "headline": "Sources: Patriots QB Maye expected to miss extended time with lower leg injury",
@@ -41931,6 +41871,65 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/lions-rb-jahmyr-gibbs-hears-mvp-chatter-says-anybody-should-be-able-to-win",
+      "source_name": "NFL.com",
+      "headline": "Lions RB Jahmyr Gibbs hears MVP chatter, says 'anybody should be able to win' award",
+      "published_at": "2026-12-03T05:20:46.000Z",
+      "observed_at": "2026-12-03T17:30:27.288Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-karlaftis-named-afc-defensive-player-of-the-month",
+      "source_name": "Pro Football Talk",
+      "headline": "George Karlaftis named AFC defensive player of the month",
+      "published_at": "2026-12-03T17:18:07.000Z",
+      "observed_at": "2026-12-03T17:30:27.288Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-price-named-the-nfc-special-teams-player-of-the-month",
+      "source_name": "Pro Football Talk",
+      "headline": "Myles Price named the NFC special teams player of the month",
+      "published_at": "2026-12-03T17:18:04.000Z",
+      "observed_at": "2026-12-03T17:30:27.288Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
