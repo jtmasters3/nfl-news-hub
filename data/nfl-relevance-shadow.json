@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/how-brock-purdy-49ers-quarterback-and-aspiring-fullback-fueled-a-historic-day-in-dallas",
-      "source_name": "NFL.com",
-      "headline": "How Brock Purdy -- 49ers quarterback and aspiring fullback -- fueled a historic day in Dallas",
-      "published_at": "2026-11-16T05:16:05.000Z",
-      "observed_at": "2026-11-16T14:00:44.206Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/why-fernando-mendoza-s-daunting-test-vs-seahawks-in-first-start-was-best-for-him",
-      "source_name": "NFL.com",
-      "headline": "Why Fernando Mendoza's daunting test vs. Seahawks in first start was best for him",
-      "published_at": "2026-11-16T01:16:08.000Z",
-      "observed_at": "2026-11-16T14:00:44.206Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-vikings-slide-since-last-sunday-night",
       "source_name": "FOX Sports",
       "headline": "Monday Morning NFL Top 10 Rankings: Seahawks, Bengals Emerge; Movement In The Top 5",
@@ -41938,6 +41895,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-unveils-official-lineup-of-super-bowl-lxi-events-across-los-angeles",
+      "source_name": "NFL.com",
+      "headline": "NFL unveils official lineup of Super Bowl LXI events across Los Angeles",
+      "published_at": "2026-12-03T07:01:34.000Z",
+      "observed_at": "2026-12-03T19:10:34.770Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-tucker-makes-his-return-to-the-nfl-tonight",
+      "source_name": "Pro Football Talk",
+      "headline": "Justin Tucker makes his return to the NFL tonight",
+      "published_at": "2026-12-03T18:59:32.000Z",
+      "observed_at": "2026-12-03T19:10:34.770Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
