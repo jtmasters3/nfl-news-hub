@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50496605/carolina-panthers-penalties-close-win-week-10-saints",
-      "source_name": "ESPN",
-      "headline": "Panthers 'talking about' penalties after nearly squandering win vs. Saints",
-      "published_at": "2026-11-16T01:13:32.000Z",
-      "observed_at": "2026-11-16T01:30:30.359Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "NO"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50497055/nfl-week-10-trolls",
       "source_name": "ESPN",
       "headline": "'Brought the star power': 49ers' petty posts aimed at Cowboys tops NFL Week 10 trolls",
@@ -41951,6 +41929,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-mvp-joe-burrow-brock-purdy-jahmyr-gibbs-josh-allen",
+      "source_name": "FOX Sports",
+      "headline": "Should Jahmyr Gibbs Win MVP? Our NFL Awards Picks Through Season's First 12 Weeks",
+      "published_at": "2026-12-03T06:27:03.000Z",
+      "observed_at": "2026-12-03T06:30:28.499Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
