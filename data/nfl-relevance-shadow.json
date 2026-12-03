@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-thats-clearly-not-to-the-standard-of-the-pittsburgh-steelers",
-      "source_name": "Pro Football Talk",
-      "headline": "Mike McCarthy: \"That's clearly not to the standard of the Pittsburgh Steelers\"",
-      "published_at": "2026-11-16T09:06:29.000Z",
-      "observed_at": "2026-11-16T09:20:32.659Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-in-hall-of-fame-company-with-a-long-list-of-statistical-achievements",
       "source_name": "Pro Football Talk",
       "headline": "Jahmyr Gibbs in Hall of Fame company with a long list of statistical achievements",
@@ -41932,6 +41910,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/next-woman-up-jessica-gaffney-player-personnel-coordinator-for-the-dallas-cowboys",
+      "source_name": "NFL.com",
+      "headline": "Next Woman Up: Jessica Gaffney, Player Personnel Coordinator for the Dallas Cowboys",
+      "published_at": "2026-12-03T03:17:00.000Z",
+      "observed_at": "2026-12-03T15:30:24.695Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
