@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-aidan-hutchinson-is-out-for-the-season-with-torn-acl-likely-additional-damage",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: Aidan Hutchinson is out for the season with torn ACL, likely additional damage",
-      "published_at": "2026-11-16T14:55:29.000Z",
-      "observed_at": "2026-11-16T15:00:44.727Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-becomes-the-mvp-favorite",
-      "source_name": "Pro Football Talk",
-      "headline": "Joe Burrow becomes the MVP favorite",
-      "published_at": "2026-11-16T14:52:20.000Z",
-      "observed_at": "2026-11-16T15:00:44.727Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-getting-tests-on-ankle-will-start-in-week-11-if-healthy",
       "source_name": "Pro Football Talk",
       "headline": "Geno Smith getting tests on ankle, will start in Week 11 if healthy",
@@ -41931,6 +41893,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-expect-quenton-nelson-to-practice-this-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Seahawks expect Quenton Nelson to practice this week",
+      "published_at": "2026-12-03T20:35:06.000Z",
+      "observed_at": "2026-12-03T20:40:20.346Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND",
+        "SEA"
+      ],
+      "detected_category": "trade",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jason-kelce-is-boycotting-the-thanksgiving-eve-label-for-the-new-wednesday-night-nfl-window",
+      "source_name": "Pro Football Talk",
+      "headline": "Jason Kelce is boycotting the \"Thanksgiving Eve\" label for the new Wednesday night NFL window",
+      "published_at": "2026-12-03T20:34:11.000Z",
+      "observed_at": "2026-12-03T20:40:20.346Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
