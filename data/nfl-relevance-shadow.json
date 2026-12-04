@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-claim-de-tyrus-wheat-off-of-waivers",
-      "source_name": "Pro Football Talk",
-      "headline": "Lions claim DE Tyrus Wheat off of waivers",
-      "published_at": "2026-11-16T22:32:09.000Z",
-      "observed_at": "2026-11-16T22:40:18.323Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-sign-wr-xavier-gipson-db-tavierre-thomas-to-their-active-roster",
       "source_name": "Pro Football Talk",
       "headline": "Giants sign WR Xavier Gipson, DB Tavierre Thomas to their active roster",
@@ -41934,6 +41913,29 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/justin-tucker-chiefs-debut-rams-respectable-job",
+      "source_name": "NFL.com",
+      "headline": "Justin Tucker kicks three FGs in Chiefs debut, first game in 23 months: 'He did a respectable job'",
+      "published_at": "2026-12-04T01:20:11.000Z",
+      "observed_at": "2026-12-04T13:30:23.955Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "LAC",
+        "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
