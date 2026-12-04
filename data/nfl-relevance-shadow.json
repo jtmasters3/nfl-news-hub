@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-11",
-      "source_name": "FOX Sports",
-      "headline": "2026 NFL Power Rankings Week 11: We Know Which 10 (Or So) Teams Are Contenders",
-      "published_at": "2026-11-17T04:33:28.000Z",
-      "observed_at": "2026-11-17T04:50:15.784Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/vikings-offense-cowboys-terrible-defense-49ers-unstoppable",
       "source_name": "FOX Sports",
       "headline": "NFL Best & Worst: Kirk Cousins Shines In Vikings Return; Dallas D Crumbles",
@@ -41930,6 +41913,28 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "phrase_nflpa"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-without-malik-nabers-abdul-carter-cam-skattebo-at-fridays-practice",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants without Malik Nabers, Abdul Carter, Cam Skattebo at Friday's practice",
+      "published_at": "2026-12-04T17:18:07.000Z",
+      "observed_at": "2026-12-04T17:30:29.120Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
