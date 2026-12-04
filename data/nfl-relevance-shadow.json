@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/through-10-weeks-the-afc-playoff-field-is-basically-set",
-      "source_name": "Pro Football Talk",
-      "headline": "Through 10 weeks, the AFC playoff field is basically set",
-      "published_at": "2026-11-17T14:55:00.000Z",
-      "observed_at": "2026-11-17T15:00:26.196Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-on-emmett-johnson-my-hat-goes-off-to-him",
       "source_name": "Pro Football Talk",
       "headline": "Andy Reid on Emmett Johnson: My hat goes off to him",
@@ -41940,6 +41923,28 @@
         "MIN"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/falcons-qb-michael-penix-jr-back-undergoing-mri-questionable-to-play-sunday-vs-lions",
+      "source_name": "NFL.com",
+      "headline": "Falcons QB Michael Penix Jr. (back) undergoing MRI, questionable to play Sunday vs. Lions",
+      "published_at": "2026-12-04T07:30:27.000Z",
+      "observed_at": "2026-12-04T19:40:21.764Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "DET"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
