@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/las-nfl-experiences-continuan-recorriendo-espana",
-      "source_name": "NFL.com",
-      "headline": "¡Las NFL Experiences continúan recorriendo España!",
-      "published_at": "2026-11-13T10:21:30.000Z",
-      "observed_at": "2026-11-17T10:00:25.713Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-and-chiefs-both-favored-by-16-5-on-sunday-biggest-point-spreads-of-the-season",
-      "source_name": "Pro Football Talk",
-      "headline": "Bills and Chiefs both favored by 16.5 on Sunday, biggest point spreads of the season",
-      "published_at": "2026-11-17T10:15:51.000Z",
-      "observed_at": "2026-11-17T10:20:18.115Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-hamilton-ravens-are-disgracing-their-standards",
       "source_name": "Pro Football Talk",
       "headline": "Kyle Hamilton: Ravens are \"disgracing\" their \"standards\"",
@@ -41935,6 +41896,50 @@
       "detected_teams": [
         "CAR",
         "MIN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-well-decide-saturday-if-brandon-aiyuk-will-play-vs-titans",
+      "source_name": "Pro Football Talk",
+      "headline": "Dan Quinn: We'll decide Saturday if Brandon Aiyuk will play vs. Titans",
+      "published_at": "2026-12-04T18:22:11.000Z",
+      "observed_at": "2026-12-04T18:30:22.728Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TEN",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-rule-out-christian-barmore-carlton-davis",
+      "source_name": "Pro Football Talk",
+      "headline": "Patriots rule out Christian Barmore, Carlton Davis",
+      "published_at": "2026-12-04T18:21:52.000Z",
+      "observed_at": "2026-12-04T18:30:22.728Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "NE"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
