@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-chargers-run-past-ravens-23-20-for-first-win-of-2026",
-      "source_name": "Pro Football Talk",
-      "headline": "Monday Night Football: Chargers run past Ravens 23-20 for first win of 2026",
-      "published_at": "2026-11-17T04:33:22.000Z",
-      "observed_at": "2026-11-17T04:40:19.763Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL",
-        "LAC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-11",
       "source_name": "FOX Sports",
       "headline": "2026 NFL Power Rankings Week 11: We Know Which 10 (Or So) Teams Are Contenders",
@@ -41929,6 +41907,28 @@
       "detected_teams": [],
       "detected_category": "league_news",
       "nfl_evidence": [
+        "phrase_nflpa"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/jalen-hurts-nfl-nflpa-launch-joint-independent-review-blood-clot-diagnosis",
+      "source_name": "NFL.com",
+      "headline": "NFL, NFLPA launch joint independent review of Jalen Hurts' blood clot diagnosis",
+      "published_at": "2026-12-04T05:17:21.000Z",
+      "observed_at": "2026-12-04T17:20:19.795Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected",
         "phrase_nflpa"
       ],
       "non_nfl_evidence": [],
