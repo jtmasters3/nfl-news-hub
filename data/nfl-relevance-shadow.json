@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-runs-for-22-yard-td-giving-chargers-a-7-0-lead",
-      "source_name": "Pro Football Talk",
-      "headline": "Justin Herbert runs for 22-yard TD, giving Chargers a 7-0 lead",
-      "published_at": "2026-11-17T01:33:45.000Z",
-      "observed_at": "2026-11-17T01:40:19.966Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-mexico-city-game-como-llegar",
-      "source_name": "NFL.com",
-      "headline": "NFL Mexico City Game - Cómo llegar",
-      "published_at": "2026-11-17T01:45:32.000Z",
-      "observed_at": "2026-11-17T01:50:26.161Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-estimate-david-montgomery-as-a-full-participant-but-woody-marks-doesnt-practice",
       "source_name": "Pro Football Talk",
       "headline": "Texans estimate David Montgomery as a full participant, but Woody Marks doesn't practice",
@@ -41928,6 +41890,49 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/jamarr-chase-bounce-back-game-bengals-browns-standard",
+      "source_name": "NFL.com",
+      "headline": "Ja'Marr Chase looking for bounce-back game vs. Browns after 1-catch outing not up to 'standard'",
+      "published_at": "2026-12-04T02:56:10.000Z",
+      "observed_at": "2026-12-04T15:00:33.574Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/seahawks-banged-up-o-line-knows-it-needs-to-improve-and-quickly",
+      "source_name": "NFL.com",
+      "headline": "Seahawks' banged-up O-line knows it needs to improve -- and quickly",
+      "published_at": "2026-12-04T01:16:05.000Z",
+      "observed_at": "2026-12-04T15:00:33.574Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
