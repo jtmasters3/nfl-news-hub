@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-honors-moves-from-thursday-back-to-saturday",
-      "source_name": "Pro Football Talk",
-      "headline": "NFL Honors moves from Thursday back to Saturday",
-      "published_at": "2026-11-17T03:27:50.000Z",
-      "observed_at": "2026-11-17T03:40:29.719Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/big-bets-report-fernando-mendozas-1st-nfl-td-helps-bettor-win-58k",
       "source_name": "FOX Sports",
       "headline": "Big Bets Report: Fernando Mendoza's 1st NFL TD Helps Bettor Win $58k",
@@ -41924,6 +41907,28 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-add-p-bryce-baringer-to-practice-squad-due-to-jordan-stout-injury",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants add P Bryce Baringer to practice squad due to Jordan Stout injury",
+      "published_at": "2026-12-04T16:15:49.000Z",
+      "observed_at": "2026-12-04T16:30:44.834Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
