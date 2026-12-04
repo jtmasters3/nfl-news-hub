@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/week-12-schedule-change",
-      "source_name": "NFL.com",
-      "headline": "Week 12 schedule change",
-      "published_at": "2026-11-17T07:18:00.000Z",
-      "observed_at": "2026-11-17T19:30:22.910Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/lions-injuries-dan-campbell-quote-aidan-hutchinson-update",
-      "source_name": "FOX Sports",
-      "headline": "Dan Campbell Drops Cold Line On Lions' Mounting Injuries",
-      "published_at": "2026-11-17T19:26:49.000Z",
-      "observed_at": "2026-11-17T19:30:22.910Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-players-will-get-their-mandatory-four-days-off-after-week-12-game",
       "source_name": "Pro Football Talk",
       "headline": "Packers players will get their mandatory four days off after Week 12 game",
@@ -41975,6 +41937,49 @@
         "PIT"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/rams-de-myles-garrett-week-to-week-with-hamstring-strain-after-loss-to-chiefs",
+      "source_name": "NFL.com",
+      "headline": "Rams DE Myles Garrett week to week with hamstring strain after loss to Chiefs",
+      "published_at": "2026-12-04T10:49:02.000Z",
+      "observed_at": "2026-12-04T23:00:27.093Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "LAR"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-week-to-week-with-hamstring-strain",
+      "source_name": "Pro Football Talk",
+      "headline": "Myles Garrett week-to-week with a hamstring strain",
+      "published_at": "2026-12-04T22:56:52.000Z",
+      "observed_at": "2026-12-04T23:00:27.093Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
