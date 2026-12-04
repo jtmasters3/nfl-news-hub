@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/chargers-ravens-on-monday-night-football-what-we-learned-from-los-angeles-23-20-win-over-baltimore",
-      "source_name": "NFL.com",
-      "headline": "Chargers-Ravens on 'Monday Night Football': What We Learned from Los Angeles' 23-20 win over Baltimore",
-      "published_at": "2026-11-17T04:24:45.000Z",
-      "observed_at": "2026-11-17T04:30:27.884Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL",
-        "LAC",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-chargers-run-past-ravens-23-20-for-first-win-of-2026",
       "source_name": "Pro Football Talk",
       "headline": "Monday Night Football: Chargers run past Ravens 23-20 for first win of 2026",
@@ -41934,6 +41911,25 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-nflpa-launch-joint-investigation-regarding-jalen-hurtss-medical-diagnosis",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL, NFLPA launch joint investigation regarding Jalen Hurts's medical diagnosis",
+      "published_at": "2026-12-04T17:01:53.000Z",
+      "observed_at": "2026-12-04T17:10:18.265Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "phrase_nflpa"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
