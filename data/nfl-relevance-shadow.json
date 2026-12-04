@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stephen-jones-were-playing-unacceptable-football-our-fans-deserve-better",
-      "source_name": "Pro Football Talk",
-      "headline": "Stephen Jones: We're playing \"unacceptable\" football, our fans deserve better",
-      "published_at": "2026-11-16T19:54:14.000Z",
-      "observed_at": "2026-11-16T20:00:26.165Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quenton-nelson-is-not-healthy-enough-to-practice-yet-seahawks-are-unsure-when-he-will-be",
-      "source_name": "Pro Football Talk",
-      "headline": "Quenton Nelson is not healthy enough to practice yet, Seahawks are unsure when he will be",
-      "published_at": "2026-11-16T19:47:09.000Z",
-      "observed_at": "2026-11-16T20:00:26.165Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "trade",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-sign-cb-marco-wilson-to-the-active-roster",
       "source_name": "Pro Football Talk",
       "headline": "Panthers sign CB Marco Wilson to the active roster",
@@ -41935,6 +41892,44 @@
       "confidence": "high",
       "detected_teams": [
         "ARI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/tom-bradys-toughest-nfl-playoff-teams-chiefs-lions-vikings",
+      "source_name": "FOX Sports",
+      "headline": "Tom Brady's Scariest NFL Playoff Teams: Which Non-Top 5 Teams To Be Wary Of",
+      "published_at": "2026-12-04T01:41:42.000Z",
+      "observed_at": "2026-12-04T01:50:18.064Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-illinois-stadium-bill-passed-bears-keep-door-open-to-indiana",
+      "source_name": "Pro Football Talk",
+      "headline": "With Illinois stadium bill passed, Bears keep door open to Indiana",
+      "published_at": "2026-12-04T01:47:19.000Z",
+      "observed_at": "2026-12-04T01:50:18.064Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
