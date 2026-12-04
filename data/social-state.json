@@ -1024614,7 +1024614,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-01T22:20:48.027Z",
-      "updated_at": "2026-12-02T03:50:31.197Z",
+      "updated_at": "2026-12-04T00:01:08.238Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1024631,7 +1024631,8 @@
         ],
         "players": [
           "Sam Darnold",
-          "Drew Lock"
+          "Drew Lock",
+          "Mike Macdonald"
         ],
         "description": "If the Seahawks are going to bench Sam Darnold, Drew Lock won't be able to take over — at least for the next four weeks.",
         "is_rumor": false
@@ -1051921,7 +1051922,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-03T22:50:30.983Z",
-      "updated_at": "2026-12-03T23:00:26.954Z",
+      "updated_at": "2026-12-04T00:00:35.721Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1052069,13 +1052070,13 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "feed",
-        "slot_id": "feed:2026-12-03T18:00:00-05:00",
-        "selected_at": "2026-12-03T23:00:26.954Z",
-        "window_start": "2026-12-03T21:00:00.000Z",
-        "window_end": "2026-12-03T23:00:00.000Z",
+        "destination": "story",
+        "slot_id": "story:2026-12-03T19:00:00-05:00",
+        "selected_at": "2026-12-04T00:00:35.721Z",
+        "window_start": "2026-12-03T23:00:00.000Z",
+        "window_end": "2026-12-04T00:00:00.000Z",
         "score": 6,
-        "reason": "importance_score_rank"
+        "reason": "fallback_recent_pool_importance_score_rank"
       }
     },
     "80d96794-b709-421f-a1b1-6d56b35d7c56": {
@@ -1067806,6 +1067807,15 @@
       "status": "selected",
       "story_id": "4d46ed83-5b16-46e1-9d0d-ee6e8566bc56",
       "processed_at": "2026-12-03T23:00:26.954Z"
+    },
+    "story:2026-12-03T19:00:00-05:00": {
+      "destination": "story",
+      "slot_time": "2026-12-04T00:00:00.000Z",
+      "window_start": "2026-12-03T23:00:00.000Z",
+      "window_end": "2026-12-04T00:00:00.000Z",
+      "status": "selected",
+      "story_id": "21503445-4482-49de-a544-fd6a709b94cb",
+      "processed_at": "2026-12-04T00:00:35.721Z"
     }
   }
 }
