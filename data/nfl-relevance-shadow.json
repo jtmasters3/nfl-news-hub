@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/for-the-seahawks-this-year-drew-locks-numbers-blow-sam-darnolds-away",
-      "source_name": "Pro Football Talk",
-      "headline": "For the Seahawks this year, Drew Lock's numbers blow Sam Darnold's away",
-      "published_at": "2026-11-17T20:39:00.000Z",
-      "observed_at": "2026-11-17T20:50:28.577Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-sign-ol-nick-leverett-to-active-roster",
       "source_name": "Pro Football Talk",
       "headline": "Cowboys sign OL Nick Leverett to active roster",
@@ -41987,6 +41964,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/brock-purdy-not-traveling-with-49ers-questionable-to-play-sunday-vs-giants",
+      "source_name": "NFL.com",
+      "headline": "QB Brock Purdy (personal) not traveling with 49ers, questionable to play Sunday vs Giants",
+      "published_at": "2026-12-05T12:24:33.000Z",
+      "observed_at": "2026-12-05T00:30:22.633Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
