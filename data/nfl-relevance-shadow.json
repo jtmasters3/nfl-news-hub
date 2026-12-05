@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-tennessee-upset-lsu-vikings-over-49ers",
-      "source_name": "FOX Sports",
-      "headline": "Favorite 'Dogs: Back Tennessee To 'Upset' LSU; Vikings Over 49ers",
-      "published_at": "2026-11-17T22:26:03.000Z",
-      "observed_at": "2026-11-17T22:30:35.269Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "SF",
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/herd-hierarchy-vikings-finally-emerge-chiefs-climb-who-earned-top-spot",
       "source_name": "FOX Sports",
       "headline": "Herd Hierarchy: Vikings Finally Emerge, Chiefs Climb, Who Earned The Top Spot?",
@@ -41967,6 +41944,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/bill-belichick-nfl-coaching-rumors-north-carolina",
+      "source_name": "FOX Sports",
+      "headline": "Bill Belichick Reportedly Drawing NFL Interest; What Teams Could Hire UNC Coach?",
+      "published_at": "2026-12-05T16:16:24.000Z",
+      "observed_at": "2026-12-05T16:30:26.610Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
