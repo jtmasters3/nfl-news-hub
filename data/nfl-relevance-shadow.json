@@ -2,40 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-mexico-city-game-barrio-nfl-x8518",
-      "source_name": "NFL.com",
-      "headline": "NFL Mexico City Game - Barrio NFL",
-      "published_at": "2026-11-18T01:01:58.000Z",
-      "observed_at": "2026-11-18T01:10:17.641Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-mexico-city-game-getting-there",
-      "source_name": "NFL.com",
-      "headline": "NFL Mexico City Game - Getting there",
-      "published_at": "2026-11-18T01:19:12.000Z",
-      "observed_at": "2026-11-18T01:30:23.140Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/qb-notebook-week-10-joe-burrow-josh-allen-mvp",
       "source_name": "FOX Sports",
       "headline": "Joe Burrow Plays Like The NBA's Frontrunner For MVP, But Another QB Is NFL's MVP",
@@ -41990,6 +41956,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/the-titans-cut-treylon-burks-his-stint-as-a-commander-it-s-actually-been-life-changing",
+      "source_name": "NFL.com",
+      "headline": "The Titans cut Treylon Burks. His stint as a Commander? 'It's actually been life-changing'",
+      "published_at": "2026-12-05T11:16:05.000Z",
+      "observed_at": "2026-12-05T19:30:27.112Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TEN"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/celebrating-jahmyr-gibbs-the-rb-s-rise-to-stardom-and-layers-of-support-along-the-way",
+      "source_name": "NFL.com",
+      "headline": "Celebrating Jahmyr Gibbs: The RB's rise to stardom and layers of support along the way",
+      "published_at": "2026-12-05T10:46:05.000Z",
+      "observed_at": "2026-12-05T19:30:27.112Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
