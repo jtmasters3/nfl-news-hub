@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-sign-rb-jaydon-blue-to-the-active-roster",
-      "source_name": "Pro Football Talk",
-      "headline": "Eagles sign RB Jaydon Blue to the active roster",
-      "published_at": "2026-11-17T21:39:52.000Z",
-      "observed_at": "2026-11-17T21:50:17.030Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50513896/source-dolphins-jordan-phillips-miss-rest-season",
       "source_name": "ESPN",
       "headline": "Source: Phillips latest Dolphins DT to suffer season-ending injury",
@@ -41977,6 +41955,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/changes-to-congress-could-push-college-sports-toward-collective-bargaining",
+      "source_name": "Pro Football Talk",
+      "headline": "Changes to Congress could push college sports toward collective bargaining",
+      "published_at": "2026-12-05T14:19:25.000Z",
+      "observed_at": "2026-12-05T14:30:20.405Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
