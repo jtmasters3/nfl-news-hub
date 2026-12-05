@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50502440/san-francisco-49ers-mike-evans-achilles-tendinitis-injury-recovery",
-      "source_name": "ESPN",
-      "headline": "What is Achilles tendinitis? Explaining 49ers WR Mike Evans' injury outlook",
-      "published_at": "2026-11-17T23:29:26.000Z",
-      "observed_at": "2026-11-18T00:50:28.245Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-mexico-city-game-barrio-nfl",
-      "source_name": "NFL.com",
-      "headline": "NFL Mexico City Game - Barrio NFL",
-      "published_at": "2026-11-18T12:57:25.000Z",
-      "observed_at": "2026-11-18T01:10:17.641Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-mexico-city-game-barrio-nfl-x8518",
       "source_name": "NFL.com",
       "headline": "NFL Mexico City Game - Barrio NFL",
@@ -41982,6 +41944,48 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/how-micah-parsons-cranked-up-the-urgency-for-the-stumbling-packers-we-can-be-so-great",
+      "source_name": "NFL.com",
+      "headline": "How Micah Parsons cranked up the urgency for the stumbling Packers: 'We can be so great'",
+      "published_at": "2026-12-05T12:16:04.000Z",
+      "observed_at": "2026-12-05T19:10:22.902Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/jamar-cain-was-the-broncos-glue-his-lessons-are-helping-them-move-forward",
+      "source_name": "NFL.com",
+      "headline": "Jamar Cain was the Broncos' 'glue.' His lessons are helping them move forward",
+      "published_at": "2026-12-05T10:16:05.000Z",
+      "observed_at": "2026-12-05T19:10:22.902Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
