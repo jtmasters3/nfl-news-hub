@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/herd-hierarchy-vikings-finally-emerge-chiefs-climb-who-earned-top-spot",
-      "source_name": "FOX Sports",
-      "headline": "Herd Hierarchy: Vikings Finally Emerge, Chiefs Climb, Who Earned The Top Spot?",
-      "published_at": "2026-11-17T22:24:43.000Z",
-      "observed_at": "2026-11-17T22:30:35.269Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sauce-gardner-charvarius-ward-listed-as-out-of-colts-practice-tuesday",
-      "source_name": "Pro Football Talk",
-      "headline": "Sauce Gardner, Charvarius Ward listed as out of Colts practice Tuesday",
-      "published_at": "2026-11-17T22:47:02.000Z",
-      "observed_at": "2026-11-17T22:50:29.230Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-cb-kamari-lassiter-downgraded-to-a-non-participant-tuesday",
       "source_name": "Pro Football Talk",
       "headline": "Texans CB Kamari Lassiter downgraded to a non-participant Tuesday",
@@ -41959,6 +41916,49 @@
         "CAR"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-network-jaguars-s-jessie-bates-agree-to-three-year-66-million-contract-extension",
+      "source_name": "NFL.com",
+      "headline": "NFL Network: Jaguars, S Jessie Bates agree to three-year, $66 million contract extension",
+      "published_at": "2026-12-05T05:41:48.000Z",
+      "observed_at": "2026-12-05T17:50:19.690Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-will-not-make-commanders-debut-this-weekend",
+      "source_name": "Pro Football Talk",
+      "headline": "Brandon Aiyuk will not make Commanders debut this weekend",
+      "published_at": "2026-12-05T17:43:29.000Z",
+      "observed_at": "2026-12-05T17:50:19.690Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "WAS"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
