@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-mexico-city-game-club-activations",
-      "source_name": "NFL.com",
-      "headline": "NFL Mexico City Game - Club Activations",
-      "published_at": "2026-11-17T11:49:05.000Z",
-      "observed_at": "2026-11-18T00:00:23.709Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/nick-wright-says-chargers-should-hard-reset-whole-thing-after-first-win",
-      "source_name": "FOX Sports",
-      "headline": "Nick Wright Says Chargers Should ‘Hard Reset The Whole Thing’ After First Win",
-      "published_at": "2026-11-17T23:43:52.000Z",
-      "observed_at": "2026-11-18T00:00:23.709Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-worked-out-k-matt-prater-on-tuesday",
       "source_name": "Pro Football Talk",
       "headline": "Chiefs worked out K Matt Prater on Tuesday",
@@ -41960,6 +41921,45 @@
       "detected_teams": [
         "LAC",
         "TB"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-5",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Saturday, Dec. 5",
+      "published_at": "2026-12-05T05:58:53.000Z",
+      "observed_at": "2026-12-05T18:10:18.877Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-christian-watson-clears-concussion-protocol-set-to-play-vs-saints",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Christian Watson clears concussion protocol, set to play vs. Saints",
+      "published_at": "2026-12-05T18:03:37.000Z",
+      "observed_at": "2026-12-05T18:10:18.877Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB",
+        "NO"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
