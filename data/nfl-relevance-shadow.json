@@ -2,40 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-head-coach-hot-seat-rankings-nick-sirianni-eagles-brian-schottenheimer-cowboys",
-      "source_name": "FOX Sports",
-      "headline": "NFL Head Coach Hot Seat Rankings: Who Is The Most In Danger Ahead Of Thanksgiving?",
-      "published_at": "2026-11-19T05:42:21.000Z",
-      "observed_at": "2026-11-19T06:00:32.209Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-can-become-the-first-qb-ever-with-4-touchdowns-in-6-consecutive-games",
-      "source_name": "Pro Football Talk",
-      "headline": "Joe Burrow can become the first QB ever with 4+ touchdowns in 6 consecutive games",
-      "published_at": "2026-11-19T08:48:47.000Z",
-      "observed_at": "2026-11-19T09:00:27.942Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-price-nfls-top-punt-returner-shows-he-can-make-an-impact-on-vikings-offense-too",
       "source_name": "Pro Football Talk",
       "headline": "Myles Price, NFL's top punt returner, shows he can make an impact on Vikings' offense, too",
@@ -42033,6 +41999,50 @@
         "TB"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/lions-rb-jahmyr-gibbs-carted-off-lower-leg-injury-against-falcons",
+      "source_name": "FOX Sports",
+      "headline": "Lions RB Jahmyr Gibbs Carted Off With Ankle Injury Against Falcons",
+      "published_at": "2026-12-06T20:50:54.000Z",
+      "observed_at": "2026-12-06T21:20:19.166Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "DET"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-throws-three-interceptions-caleb-williams-three-tds-bears-beat-jaguars",
+      "source_name": "Pro Football Talk",
+      "headline": "Trevor Lawrence throws three interceptions, Caleb Williams three TDs, Bears beat Jaguars",
+      "published_at": "2026-12-06T21:12:33.000Z",
+      "observed_at": "2026-12-06T21:20:19.166Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "JAX"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
