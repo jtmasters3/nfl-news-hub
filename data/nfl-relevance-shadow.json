@@ -2,110 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-week-11-injury-report-2026-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 11 injury report: Player statuses for all 13 games",
-      "published_at": "2026-11-18T08:50:04.000Z",
-      "observed_at": "2026-11-18T21:00:25.102Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-montgomery-has-no-injury-designation-for-thursday-woody-marks-ruled-out",
-      "source_name": "Pro Football Talk",
-      "headline": "David Montgomery has no injury designation for Thursday; Woody Marks ruled out",
-      "published_at": "2026-11-18T20:54:47.000Z",
-      "observed_at": "2026-11-18T21:00:25.102Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "IND"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/kansas-city-chiefs-kenneth-walker-injury-emmett-johnson",
-      "source_name": "FOX Sports",
-      "headline": "Kenneth Walker III Misses Chiefs Practice With Groin Injury, Sunday In Question",
-      "published_at": "2026-11-18T21:05:18.000Z",
-      "observed_at": "2026-11-18T21:10:19.704Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-max-llewellyn-from-practice-squad-sign-jack-browning-to-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Dolphins sign Max Llewellyn from practice squad, sign Jack Browning to practice squad",
-      "published_at": "2026-11-18T21:02:07.000Z",
-      "observed_at": "2026-11-18T21:10:19.704Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIA"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/d-j-reed-returns-to-lions-practice",
-      "source_name": "Pro Football Talk",
-      "headline": "D.J. Reed returns to Lions practice",
-      "published_at": "2026-11-18T21:15:38.000Z",
-      "observed_at": "2026-11-18T21:20:19.874Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/mlb/story/_/id/50523800/jets-qb-geno-smith-ankle-intends-play-vs-chargers",
       "source_name": "ESPN",
       "headline": "Jets QB Smith (ankle) intends to play vs. Chargers: 'That's the plan'",
@@ -42033,6 +41929,114 @@
         "DET"
       ],
       "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-scores-rushing-td-as-jaguars-lead-6-0-in-the-rain-in-chicago",
+      "source_name": "Pro Football Talk",
+      "headline": "Trevor Lawrence scores rushing TD as Jaguars lead 6-0 in the rain in Chicago",
+      "published_at": "2026-12-06T18:37:39.000Z",
+      "observed_at": "2026-12-06T18:40:18.763Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "JAX"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-fumble-away-interception-giants-lead-10-6",
+      "source_name": "Pro Football Talk",
+      "headline": "49ers fumble away interception, Giants lead 10-6",
+      "published_at": "2026-12-06T18:37:09.000Z",
+      "observed_at": "2026-12-06T18:40:18.763Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/penei-sewell-carted-to-locker-room-with-knee-injury-questionable-to-return",
+      "source_name": "Pro Football Talk",
+      "headline": "Penei Sewell carted to locker room with knee injury, questionable to return",
+      "published_at": "2026-12-06T18:34:29.000Z",
+      "observed_at": "2026-12-06T18:40:18.763Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-lead-7-0-after-saints-fumble",
+      "source_name": "Pro Football Talk",
+      "headline": "Packers lead 7-0 after Saints fumble",
+      "published_at": "2026-12-06T18:32:23.000Z",
+      "observed_at": "2026-12-06T18:40:18.763Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB",
+        "NO"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-tosses-66-yard-td-to-kc-concepcion-browns-lead-14-7",
+      "source_name": "Pro Football Talk",
+      "headline": "Shedeur Sanders tosses 66-yard TD to KC Concepcion, Browns lead 14-7",
+      "published_at": "2026-12-06T18:27:36.000Z",
+      "observed_at": "2026-12-06T18:40:18.763Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
