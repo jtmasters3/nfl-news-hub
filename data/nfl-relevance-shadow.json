@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sauce-gardner-questionable-charvarius-ward-ruled-out-for-thursday-vs-texans",
-      "source_name": "Pro Football Talk",
-      "headline": "Sauce Gardner questionable, Charvarius Ward ruled out for Thursday vs. Texans",
-      "published_at": "2026-11-18T19:17:37.000Z",
-      "observed_at": "2026-11-18T19:30:23.357Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50523261/titans-wr-wandale-robinson-season-ankle-injury",
-      "source_name": "ESPN",
-      "headline": "Titans WR Robinson out for season with ankle injury",
-      "published_at": "2026-11-18T19:35:24.000Z",
-      "observed_at": "2026-11-18T19:40:24.944Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-baker-mayfields-made-progress-decision-on-playing-to-come-on-friday",
       "source_name": "Pro Football Talk",
       "headline": "Todd Bowles: Baker Mayfield's made progress, decision on playing to come on Friday",
@@ -42026,6 +41983,48 @@
       "detected_teams": [
         "LAC",
         "TB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/college-football-playoff-2026-georgia-utah-notre-dame-wake-forest",
+      "source_name": "NFL.com",
+      "headline": "Georgia takes top spot in College Football Playoff; Utah, Notre Dame, Wake also receive byes",
+      "published_at": "2026-12-06T05:45:07.000Z",
+      "observed_at": "2026-12-06T17:50:18.738Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-can-match-all-time-streak-of-allowing-35-or-more-points-in-a-game",
+      "source_name": "Pro Football Talk",
+      "headline": "Titans can match all-time streak of allowing 35 or more points in a game",
+      "published_at": "2026-12-06T17:37:46.000Z",
+      "observed_at": "2026-12-06T17:50:18.738Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TEN"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
