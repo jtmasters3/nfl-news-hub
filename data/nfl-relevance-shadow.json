@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/when-brian-flores-defenses-face-kyle-shanahan-offenses-flores-is-5-0",
-      "source_name": "Pro Football Talk",
-      "headline": "When Brian Flores defenses face Kyle Shanahan offenses, Flores is 5-0",
-      "published_at": "2026-11-18T13:44:31.000Z",
-      "observed_at": "2026-11-18T13:50:32.526Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-to-sign-ot-fred-johnson-to-their-practice-squad",
       "source_name": "Pro Football Talk",
       "headline": "Chiefs to sign OT Fred Johnson to their practice squad",
@@ -41999,6 +41982,29 @@
       "detected_teams": [
         "CIN",
         "NO"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/brock-purdy-rejoins-49ers-removed-from-injury-report-again-ahead-of-sunday-s-game-vs-giants",
+      "source_name": "NFL.com",
+      "headline": "Brock Purdy rejoins 49ers, removed from injury report again ahead of Sunday's game vs. Giants",
+      "published_at": "2026-12-06T12:14:26.000Z",
+      "observed_at": "2026-12-06T00:20:19.154Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "NYJ",
+        "SF"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
