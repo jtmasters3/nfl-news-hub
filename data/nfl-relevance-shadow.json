@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-early-reviews-for-the-madden-movie-arent-good",
-      "source_name": "Pro Football Talk",
-      "headline": "The early reviews for the Madden movie aren't good",
-      "published_at": "2026-11-18T18:07:43.000Z",
-      "observed_at": "2026-11-18T18:20:18.804Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/geno-smith-injury-update-jets-quarterbacks-aaron-glenn-presser",
       "source_name": "FOX Sports",
       "headline": "Jets QB Geno Smith Limited With Ankle Injury; Will He Play vs. Chargers?",
@@ -42024,6 +42007,28 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49er-and-giants-meet-for-only-fourth-time-with-both-teams-four-games-over-500",
+      "source_name": "Pro Football Talk",
+      "headline": "49er and Giants meet for only fourth time with both teams four games over .500",
+      "published_at": "2026-12-06T16:14:15.000Z",
+      "observed_at": "2026-12-06T16:20:17.162Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
