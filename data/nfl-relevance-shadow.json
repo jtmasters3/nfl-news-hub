@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-qb-rankings-index-week-11-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "NFL QB rankings, Week 11: Kirk Cousins climbs; Josh Allen slips from top three",
-      "published_at": "2026-11-18T05:53:00.000Z",
-      "observed_at": "2026-11-18T18:00:27.888Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-getting-flexed-into-sunday-night-is-really-cool-for-our-players",
-      "source_name": "Pro Football Talk",
-      "headline": "Todd Monken: Getting flexed into Sunday night is really cool for our players",
-      "published_at": "2026-11-18T17:52:28.000Z",
-      "observed_at": "2026-11-18T18:00:27.888Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wandale-robinson-out-for-season-with-ankle-injury",
       "source_name": "Pro Football Talk",
       "headline": "Wan'Dale Robinson out for season with ankle injury",
@@ -42027,6 +41988,44 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-is-expected-to-play-for-falcons-on-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "Michael Penix is expected to play for Falcons on Sunday",
+      "published_at": "2026-12-06T14:53:44.000Z",
+      "observed_at": "2026-12-06T15:00:32.262Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfls-aggressive-response-to-injured-tyler-shough-taking-a-knee-invites-plenty-of-questions",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL's aggressive response to injured Tyler Shough taking a knee invites plenty of questions",
+      "published_at": "2026-12-06T14:52:39.000Z",
+      "observed_at": "2026-12-06T15:00:32.262Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
