@@ -2,48 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wandale-robinson-out-for-season-with-ankle-injury",
-      "source_name": "Pro Football Talk",
-      "headline": "Wan'Dale Robinson out for season with ankle injury",
-      "published_at": "2026-11-18T17:59:11.000Z",
-      "observed_at": "2026-11-18T18:10:17.909Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/steelers-g-mason-mccormick-avoids-fracture-could-return-playoffs",
-      "source_name": "FOX Sports",
-      "headline": "Steelers G Mason McCormick Avoids Fracture, Could Return For Playoff Run",
-      "published_at": "2026-11-18T18:00:15.000Z",
-      "observed_at": "2026-11-18T18:20:18.804Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-early-reviews-for-the-madden-movie-arent-good",
       "source_name": "Pro Football Talk",
       "headline": "The early reviews for the Madden movie aren't good",
@@ -42026,6 +41984,46 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/deshaun-watson-multiple-surgeries-browns-to-release-qb-march",
+      "source_name": "NFL.com",
+      "headline": "NFL Network: Deshaun Watson out until late 2027 after surgeries; Browns to release QB in March",
+      "published_at": "2026-12-06T03:52:58.000Z",
+      "observed_at": "2026-12-06T16:00:26.287Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michigan-job-becomes-vacant-again-with-the-firing-of-kyle-whittingham",
+      "source_name": "Pro Football Talk",
+      "headline": "Michigan job becomes vacant again, with the firing of Kyle Whittingham",
+      "published_at": "2026-12-06T15:47:26.000Z",
+      "observed_at": "2026-12-06T16:00:26.287Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
       ]
     }
   ]
