@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaelan-phillips-wins-first-nfc-defensive-player-of-the-week-award",
-      "source_name": "Pro Football Talk",
-      "headline": "Jaelan Phillips wins first NFC defensive player of the week award",
-      "published_at": "2026-11-18T17:14:04.000Z",
-      "observed_at": "2026-11-18T17:30:30.695Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "NO"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/no-practice-for-baker-mayfield-on-wednesday",
-      "source_name": "Pro Football Talk",
-      "headline": "No practice for Baker Mayfield on Wednesday",
-      "published_at": "2026-11-18T17:30:40.000Z",
-      "observed_at": "2026-11-18T17:40:18.403Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-qb-rankings-index-week-11-2026-nfl-season",
       "source_name": "NFL.com",
       "headline": "NFL QB rankings, Week 11: Kirk Cousins climbs; Josh Allen slips from top three",
@@ -42032,6 +41988,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-sunday-playbook-super-bowl-caliber-clash-battle-of-ohio-and-mission-virtually-impossible",
+      "source_name": "NFL.com",
+      "headline": "NFL Sunday Playbook: Super Bowl-caliber clash, Battle of Ohio and mission virtually impossible",
+      "published_at": "2026-12-06T10:16:04.000Z",
+      "observed_at": "2026-12-06T14:50:17.843Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-bears-will-be-playing-in-the-rain-in-chicago",
+      "source_name": "Pro Football Talk",
+      "headline": "Jaguars, Bears will be playing in the rain in Chicago",
+      "published_at": "2026-12-06T14:41:03.000Z",
+      "observed_at": "2026-12-06T14:50:17.843Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "JAX"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
