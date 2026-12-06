@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50521968/how-many-starting-quarterbacks-32-teams-talent-barnwell",
-      "source_name": "ESPN",
-      "headline": "Barnwell debunks a myth: Yes, there are at least 32 starter-level QBs in the NFL at any given time",
-      "published_at": "2026-11-19T13:08:52.000Z",
-      "observed_at": "2026-11-19T13:20:28.806Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50502967/texans-playoff-hopes-kamari-lassiter-cj-stroud",
       "source_name": "ESPN",
       "headline": "Are the Texans' playoff hopes still alive? How Houston has banded together through tough losses",
@@ -42048,6 +42031,28 @@
       "detected_teams": [
         "GB",
         "NO"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-batter-joe-burrow-beat-bengals-27-10",
+      "source_name": "Pro Football Talk",
+      "headline": "Browns batter Joe Burrow, beat Bengals 27-10",
+      "published_at": "2026-12-06T21:34:37.000Z",
+      "observed_at": "2026-12-06T21:40:17.925Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "CLE"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
