@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-cb-justin-walley-named-the-afc-defensive-player-of-the-week",
-      "source_name": "Pro Football Talk",
-      "headline": "Colts CB Justin Walley named the AFC defensive player of the week",
-      "published_at": "2026-11-18T17:15:10.000Z",
-      "observed_at": "2026-11-18T17:30:30.695Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaelan-phillips-wins-first-nfc-defensive-player-of-the-week-award",
       "source_name": "Pro Football Talk",
       "headline": "Jaelan Phillips wins first NFC defensive player of the week award",
@@ -42033,6 +42011,23 @@
       "confidence": "low",
       "detected_teams": [],
       "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/week-13-injuries-sunday-pregame-2026-nfl-season",
+      "source_name": "NFL.com",
+      "headline": "NFL Week 13 injuries to monitor for Sunday's games",
+      "published_at": "2026-12-06T02:33:00.000Z",
+      "observed_at": "2026-12-06T14:40:18.001Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
       "nfl_evidence": [],
       "non_nfl_evidence": [],
       "reason_codes": [
