@@ -2,72 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/colts-waive-daniel-jones-name-anthony-richardson-new-starting-quarterback",
-      "source_name": "NFL.com",
-      "headline": "Colts waive Daniel Jones, name Anthony Richardson new starting quarterback",
-      "published_at": "2026-11-20T06:17:59.000Z",
-      "observed_at": "2026-11-20T18:30:23.115Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-benford-and-dorian-williams-ruled-out-dalton-kincaid-doubtful-for-bills",
-      "source_name": "Pro Football Talk",
-      "headline": "Christian Benford and Dorian Williams ruled out, Dalton Kincaid doubtful for Bills",
-      "published_at": "2026-11-20T18:24:08.000Z",
-      "observed_at": "2026-11-20T18:30:23.115Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/cardinals-preparing-to-start-josh-johnson-chiefs-carson-beck",
-      "source_name": "NFL.com",
-      "headline": "Cardinals preparing to start Josh Johnson vs. Chiefs, their fourth starting QB in four weeks",
-      "published_at": "2026-11-20T06:38:22.000Z",
-      "observed_at": "2026-11-20T18:50:23.419Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI",
-        "KC"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rule-out-nnamdi-madubuike-jaylinn-hawkins",
       "source_name": "Pro Football Talk",
       "headline": "Ravens rule out Nnamdi Madubuike, Jaylinn Hawkins",
@@ -42163,6 +42097,72 @@
         "CHI"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2027-nfl-draft-underclassmen-tracker-which-college-football-players-intend-to-enter",
+      "source_name": "NFL.com",
+      "headline": "2027 NFL Draft underclassmen tracker: Which college football players intend to enter?",
+      "published_at": "2026-12-07T11:05:00.000Z",
+      "observed_at": "2026-12-07T23:20:17.845Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-to-be-without-malik-mustapha-cj-west-for-multiple-weeks",
+      "source_name": "Pro Football Talk",
+      "headline": "49ers to be without Malik Mustapha, CJ West for multiple weeks",
+      "published_at": "2026-12-07T23:13:40.000Z",
+      "observed_at": "2026-12-07T23:20:17.845Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "SF"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-explains-his-play-call-that-got-jordan-love-sacked-with-31-seconds-left",
+      "source_name": "Pro Football Talk",
+      "headline": "Matt LaFleur explains his play call that got Jordan Love sacked with 31 seconds left",
+      "published_at": "2026-12-07T23:07:07.000Z",
+      "observed_at": "2026-12-07T23:20:17.845Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB",
+        "NO"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
