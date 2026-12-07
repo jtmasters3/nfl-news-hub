@@ -2,70 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/puka-nacuas-suspension-arises-from-diversion-program",
-      "source_name": "Pro Football Talk",
-      "headline": "Puka Nacua's suspension arises from diversion program",
-      "published_at": "2026-11-20T03:20:53.000Z",
-      "observed_at": "2026-11-20T03:30:31.133Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rookie-te-marlin-klein-scores-first-career-td-texans-lead-26-3",
-      "source_name": "Pro Football Talk",
-      "headline": "Rookie TE Marlin Klein scores first career TD, Texans lead 26-3",
-      "published_at": "2026-11-20T03:32:23.000Z",
-      "observed_at": "2026-11-20T03:40:18.310Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-explored-all-options-before-deciding-to-stay-in-minnesota-this-week",
-      "source_name": "Pro Football Talk",
-      "headline": "Vikings explored all options before deciding to stay in Minnesota this week",
-      "published_at": "2026-11-20T03:48:51.000Z",
-      "observed_at": "2026-11-20T04:00:24.325Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/colts-texans-on-thursday-night-football-what-we-learned-from-houston-s-26-3-win",
       "source_name": "NFL.com",
       "headline": "Colts-Texans on 'Thursday Night Football': What We Learned from Houston's 26-3 win",
@@ -42122,6 +42058,62 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50712092/texans-preach-accountability-late-game-defeat-steelers-sinks-playoff-hopes",
+      "source_name": "ESPN",
+      "headline": "Ryans doesn't regret Anderson coverage call as loss sinks Texans' playoff hopes",
+      "published_at": "2026-12-07T15:04:24.000Z",
+      "observed_at": "2026-12-07T16:20:31.712Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "PIT"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50709186/nfl-week-14-betting-odds-props-early-picks-predictions",
+      "source_name": "ESPN",
+      "headline": "Early bets for NFL Week 14: Two road teams to grab before the spread moves",
+      "published_at": "2026-12-07T15:01:11.000Z",
+      "observed_at": "2026-12-07T16:20:31.712Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
+      "source_name": "ESPN",
+      "headline": "Week 14 odds for every game",
+      "published_at": "2026-12-07T15:01:11.000Z",
+      "observed_at": "2026-12-07T16:20:31.712Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
