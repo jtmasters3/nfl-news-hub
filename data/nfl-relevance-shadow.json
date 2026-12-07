@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/he-grew-up-among-raider-haters-why-klint-kubiak-is-now-trying-to-save-the-silver-and-black",
-      "source_name": "NFL.com",
-      "headline": "He grew up among 'Raider Haters.' Why Klint Kubiak is now trying to save the Silver and Black",
-      "published_at": "2026-11-20T10:46:06.000Z",
-      "observed_at": "2026-11-20T14:00:26.435Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/what-would-a-chargers-tank-even-look-like-it-s-impossible-to-tank-in-football",
-      "source_name": "NFL.com",
-      "headline": "What would a Chargers tank even look like? 'It's impossible to tank in football'",
-      "published_at": "2026-11-20T01:16:06.000Z",
-      "observed_at": "2026-11-20T14:00:26.435Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-week-11-best-bets-expert-picks-bucs-live-touchdown-underdogs",
       "source_name": "FOX Sports",
       "headline": "2026 NFL Week 11 Best Bets, Expert Picks: Bucs Are Live As Touchdown Underdogs",
@@ -42134,6 +42096,49 @@
         "DET"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/penix-will-miss-at-least-1-game-with-shoulder-injury-as-dalton-is-expected-to-take-over-for-falcons",
+      "source_name": "FOX Sports",
+      "headline": "Falcons' Michael Penix Jr. Expected To Miss Week 14 With Shoulder Injury",
+      "published_at": "2026-12-07T19:30:13.000Z",
+      "observed_at": "2026-12-07T19:50:20.635Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "CLE"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-return-to-dolphins-practice-this-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Malik Willis to return to Dolphins practice this week",
+      "published_at": "2026-12-07T19:41:48.000Z",
+      "observed_at": "2026-12-07T19:50:20.635Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
