@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50532686/studies-blood-test-potential-detect-cte-living",
-      "source_name": "ESPN",
-      "headline": "New blood test has potential to detect CTE in the living, studies find",
-      "published_at": "2026-11-19T20:43:31.000Z",
-      "observed_at": "2026-11-19T20:50:25.228Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50532748/vikings-cousins-channeling-dantonio-maxim-amid-whirlwind-month",
       "source_name": "ESPN",
       "headline": "Vikings' Cousins channeling Dantonio's 'slow down' maxim amid whirlwind month",
@@ -42098,6 +42081,27 @@
         "WAS"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-on-connecting-with-young-players-my-middle-name-is-fun",
+      "source_name": "Pro Football Talk",
+      "headline": "Todd Monken on connecting with young players: \"My middle name is Fun\"",
+      "published_at": "2026-12-07T03:40:46.000Z",
+      "observed_at": "2026-12-07T03:50:18.824Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
