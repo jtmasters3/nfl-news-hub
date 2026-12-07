@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-officially-listed-as-limited-in-return-to-practice",
-      "source_name": "Pro Football Talk",
-      "headline": "Baker Mayfield officially listed as limited in return to practice",
-      "published_at": "2026-11-19T21:57:56.000Z",
-      "observed_at": "2026-11-19T22:00:25.753Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TB"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-on-injury-report-fully-participates-in-practice-despite-illness",
       "source_name": "Pro Football Talk",
       "headline": "Joe Burrow on injury report, fully participates in practice despite illness",
@@ -42111,6 +42090,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/neil-reynolds-week-13-wrap-up-2026",
+      "source_name": "NFL.com",
+      "headline": "Neil Reynolds' Week 13 Wrap Up",
+      "published_at": "2026-12-06T12:56:00.000Z",
+      "observed_at": "2026-12-07T12:20:20.496Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
