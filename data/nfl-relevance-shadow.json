@@ -2,66 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/colts-texans-on-thursday-night-football-what-we-learned-from-houston-s-26-3-win",
-      "source_name": "NFL.com",
-      "headline": "Colts-Texans on 'Thursday Night Football': What We Learned from Houston's 26-3 win",
-      "published_at": "2026-11-20T04:06:44.000Z",
-      "observed_at": "2026-11-20T04:10:17.457Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeffery-simmons-says-knee-injury-wont-keep-him-from-playing",
-      "source_name": "Pro Football Talk",
-      "headline": "Jeffery Simmons says knee injury won't keep him from playing",
-      "published_at": "2026-11-20T04:05:56.000Z",
-      "observed_at": "2026-11-20T04:10:17.457Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jack-ham-will-return-to-penn-state-radio-booth-following-medical-emergency",
-      "source_name": "Pro Football Talk",
-      "headline": "Jack Ham will return to Penn State radio booth following medical emergency",
-      "published_at": "2026-11-20T03:55:24.000Z",
-      "observed_at": "2026-11-20T04:10:17.457Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-beat-up-on-colts-26-3",
       "source_name": "Pro Football Talk",
       "headline": "Thursday Night Football: Texans beat up on Colts, 26-3",
@@ -42114,6 +42054,73 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-14-wr-pat-bryant-qb-shedeur-sanders-among-top-targets",
+      "source_name": "NFL.com",
+      "headline": "2026 NFL fantasy football waiver wire, Week 14: WR Pat Bryant, QB Shedeur Sanders among top targets",
+      "published_at": "2026-12-07T04:25:43.000Z",
+      "observed_at": "2026-12-07T16:40:17.821Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "fantasy",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-favored-by-17-5-over-dolphins-biggest-nfl-point-spread-in-two-years",
+      "source_name": "Pro Football Talk",
+      "headline": "Bears favored by 17.5 over Dolphins, biggest NFL point spread in two years",
+      "published_at": "2026-12-07T16:37:15.000Z",
+      "observed_at": "2026-12-07T16:40:17.821Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-ryan-coleman-williams-will-not-play-alabamas-bowl-game-will-train-for-nfl-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Ryan Coleman-Williams will not play Alabama's bowl game, will train for NFL draft",
+      "published_at": "2026-12-07T16:30:50.000Z",
+      "observed_at": "2026-12-07T16:40:17.821Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
