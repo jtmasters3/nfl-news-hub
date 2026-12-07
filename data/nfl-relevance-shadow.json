@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50536083/texans-lose-chris-braswell-serious-looking-knee-injury",
-      "source_name": "ESPN",
-      "headline": "Braswell, in debut for Texans, carted off with knee injury on opening kickoff",
-      "published_at": "2026-11-20T07:24:03.000Z",
-      "observed_at": "2026-11-20T12:10:29.591Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "IND"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-to-retire-andre-reeds-no-83-in-2027",
       "source_name": "Pro Football Talk",
       "headline": "Bills to retire Andre Reed's No. 83 in 2027",
@@ -42120,6 +42098,28 @@
         "LAR"
       ],
       "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/los-angeles-chargers-mike-mcdaniel-fired",
+      "source_name": "FOX Sports",
+      "headline": "Chargers Reportedly Fire Offensive Coordinator Mike McDaniel",
+      "published_at": "2026-12-07T17:35:29.000Z",
+      "observed_at": "2026-12-07T17:50:20.797Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "LAR"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
