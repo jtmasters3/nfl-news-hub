@@ -2,67 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-texans-beat-up-on-colts-26-3",
-      "source_name": "Pro Football Talk",
-      "headline": "Thursday Night Football: Texans beat up on Colts, 26-3",
-      "published_at": "2026-11-20T04:13:10.000Z",
-      "observed_at": "2026-11-20T04:20:21.847Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50536733/texans-colts-thursday-night-football-cj-stroud-defense",
-      "source_name": "ESPN",
-      "headline": "Stroud, defense star as Texans beat Colts to keep playoff hopes alive",
-      "published_at": "2026-11-20T04:31:34.000Z",
-      "observed_at": "2026-11-20T05:00:33.885Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shane-steichen-on-daniel-jones-being-the-starter-well-evaluate-everything",
-      "source_name": "Pro Football Talk",
-      "headline": "Shane Steichen on Daniel Jones remaining the starter: \"We'll evaluate everything\"",
-      "published_at": "2026-11-20T05:10:26.000Z",
-      "observed_at": "2026-11-20T05:20:16.979Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-montgomery-credits-the-offensive-line-after-his-first-big-game-as-a-texan",
       "source_name": "Pro Football Talk",
       "headline": "David Montgomery credits the offensive line after his first big game as a Texan",
@@ -42119,6 +42058,73 @@
       "non_nfl_evidence": [
         "college_football_phrase"
       ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/mike-mcdaniel-chargers-fire-offensive-coordinator",
+      "source_name": "NFL.com",
+      "headline": "Chargers fire offensive coordinator Mike McDaniel after L.A. eliminated from playoff contention",
+      "published_at": "2026-12-07T05:10:40.000Z",
+      "observed_at": "2026-12-07T17:20:16.941Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "LAR",
+        "TB"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/key-play-in-texans-steelers-had-three-missed-fouls",
+      "source_name": "Pro Football Talk",
+      "headline": "Key play in Texans-Steelers had three missed fouls",
+      "published_at": "2026-12-07T17:12:17.000Z",
+      "observed_at": "2026-12-07T17:20:16.941Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "PIT"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-fire-offensive-coordinator-mike-mcdaniel",
+      "source_name": "Pro Football Talk",
+      "headline": "Chargers fire offensive coordinator Mike McDaniel",
+      "published_at": "2026-12-07T17:08:40.000Z",
+      "observed_at": "2026-12-07T17:20:16.941Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "LAR"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
       ]
