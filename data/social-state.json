@@ -1072905,7 +1072905,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-06T13:00:37.176Z",
-      "updated_at": "2026-12-06T18:10:27.653Z",
+      "updated_at": "2026-12-07T01:00:28.025Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1073057,6 +1073057,15 @@
         "message": null,
         "at": null,
         "retry_count": 0
+      },
+      "selection": {
+        "destination": "story",
+        "slot_id": "story:2026-12-06T20:00:00-05:00",
+        "selected_at": "2026-12-07T01:00:28.025Z",
+        "window_start": "2026-12-07T00:00:00.000Z",
+        "window_end": "2026-12-07T01:00:00.000Z",
+        "score": 6,
+        "reason": "final_fallback_recent_pool_importance_score_rank"
       }
     },
     "d95fd729-8d64-42c5-a0d7-bbb17a2c9cfe": {
@@ -1084937,7 +1084946,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-07T00:10:31.295Z",
-      "updated_at": "2026-12-07T00:20:36.537Z",
+      "updated_at": "2026-12-07T01:00:28.025Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1085088,6 +1085097,15 @@
         "message": null,
         "at": null,
         "retry_count": 0
+      },
+      "selection": {
+        "destination": "feed",
+        "slot_id": "feed:2026-12-06T20:00:00-05:00",
+        "selected_at": "2026-12-07T01:00:28.025Z",
+        "window_start": "2026-12-06T23:00:00.000Z",
+        "window_end": "2026-12-07T01:00:00.000Z",
+        "score": 4,
+        "reason": "importance_score_rank"
       }
     },
     "5b6b76d7-6bfd-46e7-8ab9-5332460b217c": {
@@ -1101820,6 +1101838,24 @@
       "status": "selected",
       "story_id": "6d12cd6a-ae6b-44b1-9d9a-1ba22df3de98",
       "processed_at": "2026-12-07T00:00:25.961Z"
+    },
+    "feed:2026-12-06T20:00:00-05:00": {
+      "destination": "feed",
+      "slot_time": "2026-12-07T01:00:00.000Z",
+      "window_start": "2026-12-06T23:00:00.000Z",
+      "window_end": "2026-12-07T01:00:00.000Z",
+      "status": "selected",
+      "story_id": "5e0e9d5f-bf9e-474a-8be3-1f4c26a8f793",
+      "processed_at": "2026-12-07T01:00:28.025Z"
+    },
+    "story:2026-12-06T20:00:00-05:00": {
+      "destination": "story",
+      "slot_time": "2026-12-07T01:00:00.000Z",
+      "window_start": "2026-12-07T00:00:00.000Z",
+      "window_end": "2026-12-07T01:00:00.000Z",
+      "status": "selected",
+      "story_id": "2ee4d5be-af66-481e-bd04-836df5026087",
+      "processed_at": "2026-12-07T01:00:28.025Z"
     }
   }
 }
