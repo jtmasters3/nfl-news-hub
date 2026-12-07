@@ -2,48 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-hope-to-have-kobie-turner-back-for-week-12",
-      "source_name": "Pro Football Talk",
-      "headline": "Rams hope to have Kobie Turner back for Week 12",
-      "published_at": "2026-11-20T17:33:28.000Z",
-      "observed_at": "2026-11-20T17:50:18.225Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-tay-martins-special-teams-tape-was-so-good-i-was-shocked-we-got-him",
-      "source_name": "Pro Football Talk",
-      "headline": "Dan Campbell: Tay Martin's special teams tape was so good, I was shocked we got him",
-      "published_at": "2026-11-20T17:52:58.000Z",
-      "observed_at": "2026-11-20T18:00:29.451Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-dealing-with-back-spasms-josh-johnson-in-line-to-start-vs-chiefs",
       "source_name": "Pro Football Talk",
       "headline": "Carson Beck dealing with back spasms, Josh Johnson in line to start vs. Chiefs",
@@ -42169,6 +42127,46 @@
       "non_nfl_evidence": [
         "college_football_phrase"
       ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jontay-porter-says-he-bet-500-million-on-sports-nba-was-aware-of-his-gambling",
+      "source_name": "Pro Football Talk",
+      "headline": "Jontay Porter says he bet $500 million on sports, NBA was aware of his gambling",
+      "published_at": "2026-12-07T22:14:02.000Z",
+      "observed_at": "2026-12-07T22:20:19.990Z",
+      "decision": "reject",
+      "classification": "other_sport",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "league_nba"
+      ],
+      "reason_codes": [
+        "other_sport_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-brandon-allen",
+      "source_name": "Pro Football Talk",
+      "headline": "Patriots add QB Brandon Allen",
+      "published_at": "2026-12-07T22:10:51.000Z",
+      "observed_at": "2026-12-07T22:20:19.990Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
       ]
