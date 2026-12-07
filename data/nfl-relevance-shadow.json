@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daron-bland-remained-out-of-practice-thursday-but-joey-porter-jr-again-was-a-full-participant",
-      "source_name": "Pro Football Talk",
-      "headline": "DaRon Bland remained out of practice Thursday, but Joey Porter Jr. again was a full participant",
-      "published_at": "2026-11-19T22:05:54.000Z",
-      "observed_at": "2026-11-19T22:10:20.679Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saints-working-through-some-things-with-justin-reid-after-he-requests-release",
       "source_name": "Pro Football Talk",
       "headline": "Saints \"working through some things\" with Justin Reid after he requests release",
@@ -42103,6 +42082,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/texans-demeco-ryans-will-anderson-drop-into-coverage-steelers",
+      "source_name": "NFL.com",
+      "headline": "Texans coach explains call to drop Will Anderson into coverage on key play in loss to Steelers",
+      "published_at": "2026-12-07T01:22:39.000Z",
+      "observed_at": "2026-12-07T13:30:24.191Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "PIT"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
