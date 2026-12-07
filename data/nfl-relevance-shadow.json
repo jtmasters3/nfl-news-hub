@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50535018/colts-texans-highlights-best-plays-moments-touchdowns",
-      "source_name": "ESPN",
-      "headline": "Follow live: Texans' D forces safety on Daniel Jones as Colts look for answers",
-      "published_at": "2026-11-20T03:15:53.000Z",
-      "observed_at": "2026-11-20T03:30:31.133Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50535411/bears-jeffery-simmons-says-knee-fine-expects-play-vs-saints",
-      "source_name": "ESPN",
-      "headline": "99 problems? Bears DT Simmons says knee injury 'ain't one,' expects to play",
-      "published_at": "2026-11-19T23:55:03.000Z",
-      "observed_at": "2026-11-20T03:30:31.133Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "NO"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50535323/washington-commanders-beer-spear",
-      "source_name": "ESPN",
-      "headline": "Behold the Beer Spear: Commanders unveil limited-edition vessel tied to new alternates",
-      "published_at": "2026-11-20T01:25:49.000Z",
-      "observed_at": "2026-11-20T03:30:31.133Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/puka-nacuas-suspension-arises-from-diversion-program",
       "source_name": "Pro Football Talk",
       "headline": "Puka Nacua's suspension arises from diversion program",
@@ -42114,6 +42049,73 @@
         "LAC"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-7",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Jaguars signing RB J.K. Dobbins after Broncos release",
+      "published_at": "2026-12-07T03:58:59.000Z",
+      "observed_at": "2026-12-07T16:10:21.591Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN",
+        "JAX"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-agrees-to-sign-with-jaguars",
+      "source_name": "Pro Football Talk",
+      "headline": "J.K. Dobbins agrees to sign with Jaguars",
+      "published_at": "2026-12-07T16:02:24.000Z",
+      "observed_at": "2026-12-07T16:10:21.591Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_signs_with",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tony-pollards-37-carries-were-two-short-of-earl-campbells-franchise-record",
+      "source_name": "Pro Football Talk",
+      "headline": "Tony Pollard's 37 carries were two short of Earl Campbell's franchise record",
+      "published_at": "2026-12-07T15:58:56.000Z",
+      "observed_at": "2026-12-07T16:10:21.591Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TEN"
+      ],
+      "detected_category": "trade",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
