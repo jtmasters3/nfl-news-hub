@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/puka-nacua-will-undergo-knee-surgery-and-likely-miss-the-rest-of-the-season",
-      "source_name": "Pro Football Talk",
-      "headline": "Puka Nacua will undergo knee surgery and likely miss the rest of the season",
-      "published_at": "2026-11-20T17:24:22.000Z",
-      "observed_at": "2026-11-20T17:30:21.629Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-hope-to-have-kobie-turner-back-for-week-12",
       "source_name": "Pro Football Talk",
       "headline": "Rams hope to have Kobie Turner back for Week 12",
@@ -42164,6 +42147,28 @@
         "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/missouri-qb-austin-simmons-will-enter-the-2027-nfl-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Missouri QB Austin Simmons will enter the 2027 NFL draft",
+      "published_at": "2026-12-07T22:01:31.000Z",
+      "observed_at": "2026-12-07T22:10:22.195Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
       "reason_codes": [
         "kept_strong_nfl_evidence"
       ]
