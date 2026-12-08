@@ -2,51 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-rule-out-kenneth-walker-trey-smith-jaylon-moore",
-      "source_name": "Pro Football Talk",
-      "headline": "Chiefs rule out Kenneth Walker, Trey Smith, Jaylon Moore",
-      "published_at": "2026-11-20T20:16:44.000Z",
-      "observed_at": "2026-11-20T20:30:24.031Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/buccaneers-baker-mayfield-questionable-to-play-vs-lions",
-      "source_name": "NFL.com",
-      "headline": "Buccaneers' Baker Mayfield (foot/thumb) questionable to play Sunday vs. Lions",
-      "published_at": "2026-11-20T08:37:24.000Z",
-      "observed_at": "2026-11-20T20:40:19.233Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TB"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_udfa",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-mvp-super-bowl-predictions-joe-burrow-josh-allen",
       "source_name": "FOX Sports",
       "headline": "Who's The NFL's MVP So Far? Who'll Win The Super Bowl? League Execs Pick Their Faves",
@@ -42163,6 +42118,47 @@
       "confidence": "high",
       "detected_teams": [
         "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-heisman-finalists-are-named-including-jeremiah-smith",
+      "source_name": "Pro Football Talk",
+      "headline": "Four Heisman finalists are named, including Jeremiah Smith",
+      "published_at": "2026-12-08T02:05:06.000Z",
+      "observed_at": "2026-12-08T02:10:22.429Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-lead-cowboys-14-10-after-the-first-quarter",
+      "source_name": "Pro Football Talk",
+      "headline": "Seahawks lead Cowboys 14-10 after the first quarter",
+      "published_at": "2026-12-08T01:56:42.000Z",
+      "observed_at": "2026-12-08T02:10:22.429Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "SEA"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
