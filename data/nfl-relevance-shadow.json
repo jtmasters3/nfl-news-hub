@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-mvp-super-bowl-predictions-joe-burrow-josh-allen",
-      "source_name": "FOX Sports",
-      "headline": "Who's The NFL's MVP So Far? Who'll Win The Super Bowl? League Execs Pick Their Faves",
-      "published_at": "2026-11-20T20:27:52.000Z",
-      "observed_at": "2026-11-20T20:50:17.826Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfb-odds-best-bets-wake-forest-georgia-tech-jaguars-giants",
       "source_name": "FOX Sports",
       "headline": "2026 NFL, CFB Odds: Best Bets For BYU-Kansas, Jaguars-Giants",
@@ -42161,6 +42144,27 @@
         "SEA"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-scores-his-second-td-for-21-10-seattle-lead",
+      "source_name": "Pro Football Talk",
+      "headline": "Zach Charbonnet scores his second TD for 21-10 Seattle lead",
+      "published_at": "2026-12-08T02:11:33.000Z",
+      "observed_at": "2026-12-08T02:20:20.362Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SEA"
+      ],
+      "detected_category": "live_game_state",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
