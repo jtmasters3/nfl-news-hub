@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-nov-21",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Latest league updates from Saturday, Nov. 21",
-      "published_at": "2026-11-21T05:52:29.000Z",
-      "observed_at": "2026-11-21T18:10:16.631Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50545137/steelers-receiver-corps-boost-wilson-pittman-week-11",
       "source_name": "ESPN",
       "headline": "How Steelers' wide receiver corps gets big boost in Week 11",
@@ -42147,6 +42130,27 @@
         "CLE"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/the-chargers-bet-big-on-mike-mcdaniel-how-did-it-go-so-wrong",
+      "source_name": "NFL.com",
+      "headline": "The Chargers bet big on Mike McDaniel. How did it go so wrong?",
+      "published_at": "2026-12-08T12:16:06.000Z",
+      "observed_at": "2026-12-08T18:30:25.037Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
