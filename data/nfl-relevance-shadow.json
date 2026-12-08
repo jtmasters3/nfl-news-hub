@@ -2,66 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/espn/betting/story/_/id/50534274/week-11-nfl-odds-touchdown-props-best-bets-sunday-games",
-      "source_name": "ESPN",
-      "headline": "NFL Week 11 best bets for Sunday's games",
-      "published_at": "2026-11-20T18:30:15.000Z",
-      "observed_at": "2026-11-20T22:10:30.904Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/las-vegas-raiders-denver-broncos-injury-update",
-      "source_name": "FOX Sports",
-      "headline": "Raiders List TE Brock Bowers And K Matt Gay As Questionable Against The Broncos",
-      "published_at": "2026-11-20T21:39:16.000Z",
-      "observed_at": "2026-11-20T22:10:30.904Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/s-talanoa-hufanga-wr-jaylen-waddle-cb-riley-moss-set-to-return-sunday",
-      "source_name": "Pro Football Talk",
-      "headline": "S Talanoa Hufanga, WR Jaylen Waddle, CB Riley Moss set to return Sunday",
-      "published_at": "2026-11-20T22:03:13.000Z",
-      "observed_at": "2026-11-20T22:10:30.904Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-officially-place-daniel-jones-on-waivers",
       "source_name": "Pro Football Talk",
       "headline": "Colts officially place Daniel Jones on waivers",
@@ -42145,6 +42085,65 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-everybody-felt-quenton-nelsons-presence-in-his-return-to-lineup",
+      "source_name": "Pro Football Talk",
+      "headline": "Mike Macdonald: \"Everybody felt\" Quenton Nelson's presence in his return to lineup",
+      "published_at": "2026-12-08T11:41:45.000Z",
+      "observed_at": "2026-12-08T11:50:19.307Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-harbaugh-calls-firing-mike-mcdaniel-a-very-hard-thing-to-do",
+      "source_name": "Pro Football Talk",
+      "headline": "Jim Harbaugh calls firing Mike McDaniel \"a very hard thing to do\"",
+      "published_at": "2026-12-08T11:37:52.000Z",
+      "observed_at": "2026-12-08T11:50:19.307Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-on-troy-aikmans-future-he-will-be-a-commentator",
+      "source_name": "Pro Football Talk",
+      "headline": "Jerry Jones on Troy Aikman's future: \"He will be a commentator\"",
+      "published_at": "2026-12-08T11:36:02.000Z",
+      "observed_at": "2026-12-08T11:50:19.307Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
