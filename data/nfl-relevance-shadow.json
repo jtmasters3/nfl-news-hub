@@ -2,62 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tom-brady-after-selling-birmingham-city-stake-buys-piece-of-chelsea",
-      "source_name": "Pro Football Talk",
-      "headline": "Tom Brady, after selling Birmingham City stake, buys piece of Chelsea",
-      "published_at": "2026-11-21T14:30:15.000Z",
-      "observed_at": "2026-11-21T14:40:17.903Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-on-fans-death-after-fight-at-49ers-cowboys-game-we-had-no-record-of-an-incident",
-      "source_name": "Pro Football Talk",
-      "headline": "Jerry Jones on fan's death after fight at 49ers-Cowboys game: \"We had no record of an incident\"",
-      "published_at": "2026-11-21T14:52:21.000Z",
-      "observed_at": "2026-11-21T15:00:34.290Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-first-21-chapters-of-quarterback-of-the-future-are-available",
-      "source_name": "Pro Football Talk",
-      "headline": "The first 21 chapters of Quarterback of the Future are available",
-      "published_at": "2026-11-21T15:23:01.000Z",
-      "observed_at": "2026-11-21T15:30:22.213Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50549761/mark-davis-upset-father-portrayal-movie-madden",
       "source_name": "ESPN",
       "headline": "Raiders owner Davis upset by 'Madden' version of his father: 'Totally unfair'",
@@ -42139,6 +42083,69 @@
       "confidence": "high",
       "detected_teams": [
         "CIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-8",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Vikings LB Andrew Van Ginkel to undergo season-ending shoulder surgery",
+      "published_at": "2026-12-08T04:13:44.000Z",
+      "observed_at": "2026-12-08T16:20:27.149Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-andrew-van-ginkel-to-have-season-ending-shoulder-surgery",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Andrew Van Ginkel to have season-ending shoulder surgery",
+      "published_at": "2026-12-08T16:15:01.000Z",
+      "observed_at": "2026-12-08T16:20:27.149Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/new-lawsuit-against-unc-alleges-racial-discrimination-by-former-g-m-michael-lombardi",
+      "source_name": "Pro Football Talk",
+      "headline": "New lawsuit against UNC alleges racial discrimination by former G.M. Michael Lombardi",
+      "published_at": "2026-12-08T16:12:27.000Z",
+      "observed_at": "2026-12-08T16:20:27.149Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
