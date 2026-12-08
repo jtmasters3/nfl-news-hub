@@ -2,92 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/kyle-shanahan-confident-in-49ers-cbs-bouncing-back-vs-vikings-i-know-they-ll-be-better",
-      "source_name": "NFL.com",
-      "headline": "Kyle Shanahan confident in 49ers CBs bouncing back vs. Vikings: I 'know they'll be better'",
-      "published_at": "2026-11-21T06:10:30.000Z",
-      "observed_at": "2026-11-21T18:20:25.142Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/titans-de-jaylen-harrell-hospitalized-after-being-involved-in-serious-car-crash-on-friday",
-      "source_name": "NFL.com",
-      "headline": "Titans DE Jaylen Harrell hospitalized after being involved in 'serious' car crash on Friday",
-      "published_at": "2026-11-21T06:38:13.000Z",
-      "observed_at": "2026-11-21T18:50:18.860Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50551434/titans-dl-jaylen-harrell-hospitalized-car-accident-tampa",
-      "source_name": "ESPN",
-      "headline": "Titans DL Harrell hospitalized after car accident in Tampa",
-      "published_at": "2026-11-21T18:15:44.000Z",
-      "observed_at": "2026-11-21T19:20:22.489Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/niners-wr-mike-evans-achilles-expected-to-play-sunday-vs-vikings",
-      "source_name": "NFL.com",
-      "headline": "Niners WR Mike Evans (Achilles) expected to play Sunday vs. Vikings",
-      "published_at": "2026-11-21T07:12:31.000Z",
-      "observed_at": "2026-11-21T19:20:22.489Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-wr-mike-evans-is-set-for-his-return-on-sunday",
       "source_name": "Pro Football Talk",
       "headline": "49ers WR Mike Evans is \"set for his return\" on Sunday",
@@ -42153,6 +42067,84 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
+      "source_name": "ESPN",
+      "headline": "Vikings' defense takes hit as sack leader Van Ginkel out for season, sources say",
+      "published_at": "2026-12-08T17:07:10.000Z",
+      "observed_at": "2026-12-08T19:20:33.783Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50723014/pro-football-hall-fame-trims-2027-player-nominees-25",
+      "source_name": "ESPN",
+      "headline": "Big Ben, Peterson, Gronk, AB, Sherman advance in Pro Football HOF voting",
+      "published_at": "2026-12-08T17:07:10.000Z",
+      "observed_at": "2026-12-08T19:20:33.783Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-unc-g-m-michael-lombardi-calls-claim-of-racial-discrimination-preposterous-and-completely-false",
+      "source_name": "Pro Football Talk",
+      "headline": "Former UNC G.M. Michael Lombardi calls claim of racial discrimination \"preposterous and completely false\"",
+      "published_at": "2026-12-08T19:10:00.000Z",
+      "observed_at": "2026-12-08T19:20:33.783Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-activate-david-onyemata",
+      "source_name": "Pro Football Talk",
+      "headline": "Jets activate David Onyemata",
+      "published_at": "2026-12-08T19:09:32.000Z",
+      "observed_at": "2026-12-08T19:20:33.783Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN",
+        "NYJ"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
