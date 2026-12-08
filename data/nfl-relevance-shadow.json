@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-had-a-full-practice-has-no-injury-designation",
-      "source_name": "Pro Football Talk",
-      "headline": "Geno Smith had a full practice Friday, has no injury designation",
-      "published_at": "2026-11-20T20:53:22.000Z",
-      "observed_at": "2026-11-20T21:00:27.032Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYJ"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-are-colts-next-opponent-and-john-harbaugh-is-taken-aback-by-daniel-jones-news",
       "source_name": "Pro Football Talk",
       "headline": "Giants are Colts' next opponent, and John Harbaugh is taken aback by Daniel Jones news",
@@ -42171,6 +42150,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/mariah-carey-lainey-wilson-and-john-legend-to-perform-ahead-of-super-bowl-lxi-kickoff",
+      "source_name": "NFL.com",
+      "headline": "Mariah Carey, Lainey Wilson and John Legend to perform ahead of Super Bowl LXI kickoff",
+      "published_at": "2026-12-08T03:04:53.000Z",
+      "observed_at": "2026-12-08T03:20:19.453Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
