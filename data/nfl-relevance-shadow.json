@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-wr-mike-evans-is-set-for-his-return-on-sunday",
-      "source_name": "Pro Football Talk",
-      "headline": "49ers WR Mike Evans is \"set for his return\" on Sunday",
-      "published_at": "2026-11-21T19:09:49.000Z",
-      "observed_at": "2026-11-21T19:20:22.489Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-downgrade-carson-beck-out-out-josh-johnson-will-start",
       "source_name": "Pro Football Talk",
       "headline": "Cardinals downgrade Carson Beck to out; Josh Johnson will start",
@@ -42145,6 +42124,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/qb-stock-market-week-14-patrick-mahomes-knows-less-more-josh-allen-doesnt",
+      "source_name": "FOX Sports",
+      "headline": "QB Stock Market Week 14: Patrick Mahomes Knows Less Is More. Josh Allen Doesn't",
+      "published_at": "2026-12-08T19:58:37.000Z",
+      "observed_at": "2026-12-08T20:00:28.592Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
