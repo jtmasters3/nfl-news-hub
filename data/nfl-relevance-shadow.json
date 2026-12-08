@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-rule-out-lb-daiyan-henley-list-wr-ladd-mcconkey-as-questionable",
-      "source_name": "Pro Football Talk",
-      "headline": "Chargers rule out LB Daiyan Henley, list WR Ladd McConkey as questionable",
-      "published_at": "2026-11-20T21:48:59.000Z",
-      "observed_at": "2026-11-20T22:00:24.914Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "NYJ"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50542578/patriots-qb-drake-maye-fractured-fibula-sources-say",
-      "source_name": "ESPN",
-      "headline": "Sources: Pats QB Maye has fractured fibula, return this season uncertain",
-      "published_at": "2026-11-20T21:54:02.000Z",
-      "observed_at": "2026-11-20T22:10:30.904Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50543014/chiefs-expect-kenneth-walker-iii-vs-cardinals",
-      "source_name": "ESPN",
-      "headline": "Chiefs again without RB Walker against Cardinals",
-      "published_at": "2026-11-20T21:54:02.000Z",
-      "observed_at": "2026-11-20T22:10:30.904Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI",
-        "KC"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50543025/justin-reid-posts-saints-farewell-team-works-release",
       "source_name": "ESPN",
       "headline": "Reid offers Saints farewell: 'Things don't always go the way you planned'",
@@ -42149,6 +42084,68 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50719173/cowboys-seahawks-mnf-week-13-sam-darnold-defense",
+      "source_name": "ESPN",
+      "headline": "Seahawks' offense bounces back and defense comes up big against Cowboys on MNF",
+      "published_at": "2026-12-08T04:35:23.000Z",
+      "observed_at": "2026-12-08T04:50:28.974Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50718972/super-bowl-lxi-adds-mariah-carey-john-legend-lainey-wilson",
+      "source_name": "ESPN",
+      "headline": "Mariah Carey tabbed to sing national anthem at Super Bowl LXI",
+      "published_at": "2026-12-08T04:30:12.000Z",
+      "observed_at": "2026-12-08T04:50:28.974Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
+      "source_name": "ESPN",
+      "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
+      "published_at": "2026-12-08T03:21:27.000Z",
+      "observed_at": "2026-12-08T04:50:28.974Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nflpa",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
