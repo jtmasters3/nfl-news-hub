@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/daniel-jones-next-team-odds-where-will-former-colts-qb-land",
-      "source_name": "FOX Sports",
-      "headline": "Daniel Jones Next Team Odds: Patriots Favored To Sign Former Colts QB",
-      "published_at": "2026-11-20T19:44:07.000Z",
-      "observed_at": "2026-11-20T20:00:27.490Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "NE"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/patriots-drake-maye-aj-brown-injury-updates",
       "source_name": "FOX Sports",
       "headline": "Patriots Reportedly Get Inauspicious Injury Updates On Drake Maye, A.J. Brown",
@@ -42168,6 +42145,29 @@
         "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/devon-dampier-gio-lopez-darian-mensah-and-jeremiah-smith-announced-as-heisman-trophy-finalists",
+      "source_name": "NFL.com",
+      "headline": "Devon Dampier, Gio Lopez, Darian Mensah and Jeremiah Smith announced as Heisman Trophy finalists",
+      "published_at": "2026-12-08T01:04:24.000Z",
+      "observed_at": "2026-12-08T01:10:29.214Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
       "reason_codes": [
         "kept_strong_nfl_evidence"
       ]
