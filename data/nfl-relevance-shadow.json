@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50530832/fantasy-football-injuries-nfl-week-11-inactive-active",
-      "source_name": "ESPN",
-      "headline": "Inactives watch: Kenneth Walker III out again, Brock Bowers questionable",
-      "published_at": "2026-11-20T23:49:32.000Z",
-      "observed_at": "2026-11-21T00:30:28.771Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nicolas-cage-on-his-john-madden-misfire-im-not-frank-caliendo",
       "source_name": "Pro Football Talk",
       "headline": "Nicolas Cage on his John Madden misfire: \"I'm not Frank Caliendo\"",
@@ -42134,6 +42117,29 @@
         "SEA"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-activating-isiah-pacheco-this-week-tied-to-jahmyr-gibbs-availability",
+      "source_name": "Pro Football Talk",
+      "headline": "Dan Campbell: Activating Isiah Pacheco this week tied to Jahmyr Gibbs availability",
+      "published_at": "2026-12-08T13:54:57.000Z",
+      "observed_at": "2026-12-08T14:10:19.254Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "DET",
+        "TEN"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
