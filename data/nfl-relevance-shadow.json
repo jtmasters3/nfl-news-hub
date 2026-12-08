@@ -2,40 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-continues-its-historic-dominance",
-      "source_name": "Pro Football Talk",
-      "headline": "NFC North continues its historic dominance",
-      "published_at": "2026-11-22T02:01:16.000Z",
-      "observed_at": "2026-11-22T02:10:16.966Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/knee-surgery-complicates-puka-nacuas-future",
-      "source_name": "Pro Football Talk",
-      "headline": "Knee surgery complicates Puka Nacua's future",
-      "published_at": "2026-11-22T02:37:08.000Z",
-      "observed_at": "2026-11-22T02:40:25.719Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/loss-to-cincinnati-eliminates-deion-sanders-colorado-from-bowl-eligibility",
       "source_name": "Pro Football Talk",
       "headline": "Loss to Cincinnati eliminates Deion Sanders, Colorado from bowl eligibility",
@@ -42125,6 +42091,49 @@
         "DET"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/window-led-by-bills-patriots-averaged-25-695-million-viewers-for-cbs",
+      "source_name": "Pro Football Talk",
+      "headline": "Window led by Bills-Patriots averaged 25.695 million viewers for CBS",
+      "published_at": "2026-12-08T22:02:59.000Z",
+      "observed_at": "2026-12-08T22:10:18.310Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-put-malik-mustapha-on-ir-sign-dl-mckinnley-jackson",
+      "source_name": "Pro Football Talk",
+      "headline": "49ers put Malik Mustapha on IR, sign DL McKinnley Jackson",
+      "published_at": "2026-12-08T22:00:37.000Z",
+      "observed_at": "2026-12-08T22:10:18.310Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
