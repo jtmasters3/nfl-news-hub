@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-lead-chargers-17-10-at-halftime",
-      "source_name": "Pro Football Talk",
-      "headline": "Jets lead Chargers 17-10 at halftime",
-      "published_at": "2026-11-22T22:24:27.000Z",
-      "observed_at": "2026-11-22T22:30:27.898Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "NYJ"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/all-six-thanksgiving-teams-won-on-sunday",
-      "source_name": "Pro Football Talk",
-      "headline": "All six Thanksgiving teams won on Sunday",
-      "published_at": "2026-11-22T22:20:39.000Z",
-      "observed_at": "2026-11-22T22:30:27.898Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/officials-give-jameis-winston-a-td-replays-appear-to-show-he-was-down-before-scoring",
       "source_name": "Pro Football Talk",
       "headline": "Officials give Jameis Winston a TD, replays appear to show he was down before scoring",
@@ -42046,6 +42007,49 @@
         "DEN"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/bears-release-of-cornerback-tyrique-stevenson-in-the-best-interest-of-everybody",
+      "source_name": "NFL.com",
+      "headline": "Bears' release of cornerback Tyrique Stevenson 'in the best interest of everybody'",
+      "published_at": "2026-12-09T07:46:05.000Z",
+      "observed_at": "2026-12-09T20:30:24.431Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-barmore-carlton-davis-questionable-for-patriots-vikings",
+      "source_name": "Pro Football Talk",
+      "headline": "Christian Barmore, Carlton Davis questionable for Patriots-Vikings",
+      "published_at": "2026-12-09T20:23:32.000Z",
+      "observed_at": "2026-12-09T20:30:24.431Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NE"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
