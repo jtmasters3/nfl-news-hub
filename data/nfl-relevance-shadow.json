@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-cardinals-vs-chiefs-tv-channel-live-stream-time-nov-22-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Cardinals vs. Chiefs: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-22T13:06:10.000Z",
-      "observed_at": "2026-11-22T13:40:17.770Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-dolphins-vs-bills-tv-channel-live-stream-time-nov-22-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Dolphins vs. Bills: TV Channel, Live Stream, Time",
@@ -42114,6 +42092,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/haloti-ngatas-son-sam-pledges-his-oregon-nil-money-to-help-children-who-lost-a-parent",
+      "source_name": "Pro Football Talk",
+      "headline": "Haloti Ngata's son, Sam, pledges his Oregon NIL money to help children who lost a parent",
+      "published_at": "2026-12-09T10:12:46.000Z",
+      "observed_at": "2026-12-09T10:20:27.197Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
