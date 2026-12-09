@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-raiders-vs-broncos-tv-channel-live-stream-time-nov-22-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Raiders vs. Broncos: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-22T13:07:23.000Z",
-      "observed_at": "2026-11-22T13:40:17.770Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-jaguars-vs-giants-tv-channel-live-stream-time-nov-22-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Jaguars vs. Giants: TV Channel, Live Stream, Time",
@@ -42121,6 +42099,28 @@
       "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50727080/seahawks-signing-veteran-joe-mixon-practice-squad",
+      "source_name": "ESPN",
+      "headline": "Source: Seahawks adding RB Mixon to practice squad with Price lost for season",
+      "published_at": "2026-12-09T01:33:06.000Z",
+      "observed_at": "2026-12-09T02:10:29.545Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SEA"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
