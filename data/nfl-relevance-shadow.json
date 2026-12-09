@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50535179/nfl-week-11-fashionable-arrivals",
-      "source_name": "ESPN",
-      "headline": "Sweater weather sets the tone for NFL Week 11 arrivals",
-      "published_at": "2026-11-22T17:14:31.000Z",
-      "observed_at": "2026-11-22T17:20:32.660Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-rejected-a-trade-offer-from-the-ravens-for-daniel-jones",
       "source_name": "Pro Football Talk",
       "headline": "Colts rejected a trade offer from the Ravens for Daniel Jones",
@@ -42097,6 +42080,27 @@
         "SEA"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-heads-to-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Michael Penix Jr. heads to injured reserve",
+      "published_at": "2026-12-09T16:36:41.000Z",
+      "observed_at": "2026-12-09T16:40:19.215Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
