@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/tom-jackson-dies-age-75-broncos-star-orange-crush-espn",
-      "source_name": "NFL.com",
-      "headline": "Tom Jackson, former Broncos legend and ESPN broadcaster, dies at age 75",
-      "published_at": "2026-11-22T03:58:50.000Z",
-      "observed_at": "2026-11-22T16:10:18.950Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/what-to-watch-for-on-nfl-sunday-cowboys-desperation-and-49ers-vikings-nfc-showdown",
-      "source_name": "NFL.com",
-      "headline": "What to watch for on NFL Sunday: Cowboys' desperation and 49ers-Vikings' NFC showdown",
-      "published_at": "2026-11-22T10:16:04.000Z",
-      "observed_at": "2026-11-22T16:30:24.477Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "MIN",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-is-officially-active-against-the-lions",
-      "source_name": "Pro Football Talk",
-      "headline": "Baker Mayfield is officially active against the Lions",
-      "published_at": "2026-11-22T16:35:20.000Z",
-      "observed_at": "2026-11-22T16:40:21.046Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-week-11-inactives-players-ruled-out-sunday-2026-season",
       "source_name": "NFL.com",
       "headline": "NFL Week 11 inactives: Players ruled out for Sunday's 11 games",
@@ -42108,6 +42043,66 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/vikings-vs-patriots-three-must-know-storylines-for-thursday-s-week-14-prime-time-game",
+      "source_name": "NFL.com",
+      "headline": "Vikings vs. Patriots: Three must-know storylines for Thursday's Week 14 prime-time game",
+      "published_at": "2026-12-09T03:34:32.000Z",
+      "observed_at": "2026-12-09T15:40:21.822Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/seattle-seahawks-joe-mixon-signing-practice-squad",
+      "source_name": "FOX Sports",
+      "headline": "Seahawks Reportedly Sign RB Joe Mixon Following Jadarian Price's Knee Injury",
+      "published_at": "2026-12-09T15:32:34.000Z",
+      "observed_at": "2026-12-09T15:40:21.822Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SEA"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-espn-looking-at-more-than-a-few-names-to-replace-troy-aikman-wholl-get-the-job",
+      "source_name": "Pro Football Talk",
+      "headline": "With ESPN looking at \"more than a few names\" to replace Troy Aikman, who'll get the job?",
+      "published_at": "2026-12-09T15:30:21.000Z",
+      "observed_at": "2026-12-09T15:40:21.822Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
