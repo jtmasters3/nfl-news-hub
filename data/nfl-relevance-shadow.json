@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-try-for-first-win-in-philadelphia-since-lbj-was-president",
-      "source_name": "Pro Football Talk",
-      "headline": "Steelers try for first win in Philadelphia since LBJ was president",
-      "published_at": "2026-11-22T13:01:32.000Z",
-      "observed_at": "2026-11-22T13:10:18.054Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-vikings-vs-49ers-tv-channel-live-stream-time-nov-22-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Vikings vs. 49ers: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-22T13:07:36.000Z",
-      "observed_at": "2026-11-22T13:40:17.770Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-raiders-vs-broncos-tv-channel-live-stream-time-nov-22-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Raiders vs. Broncos: TV Channel, Live Stream, Time",
@@ -42123,6 +42079,44 @@
       "confidence": "high",
       "detected_teams": [
         "NE"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-13-qb-notebook-caleb-williams-bo-nix-shedeur-sanders-joe-burrow",
+      "source_name": "FOX Sports",
+      "headline": "What Caleb Williams Must Do Next In His Ascension To Becoming An Elite QB",
+      "published_at": "2026-12-09T01:40:25.000Z",
+      "observed_at": "2026-12-09T02:00:25.893Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watsons-knee-injury-puts-him-in-line-for-his-full-salary-from-the-browns-in-2027",
+      "source_name": "Pro Football Talk",
+      "headline": "Deshaun Watson's knee injury puts him in line for his full salary from the Browns in 2027",
+      "published_at": "2026-12-09T01:48:52.000Z",
+      "observed_at": "2026-12-09T02:00:25.893Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
