@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-jets-vs-chargers-tv-channel-live-stream-time-nov-22-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Jets vs. Chargers: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-22T13:06:54.000Z",
-      "observed_at": "2026-11-22T13:40:17.770Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "NYJ"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-steelers-vs-eagles-tv-channel-live-stream-time-nov-22-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Steelers vs. Eagles: TV Channel, Live Stream, Time",
@@ -42111,6 +42089,23 @@
       "headline": "Burke Magnus: ESPN is looking at \"more than a few names\" to replace Troy Aikman",
       "published_at": "2026-12-09T04:19:17.000Z",
       "observed_at": "2026-12-09T04:30:23.089Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-offensive-player-of-the-year",
+      "source_name": "FOX Sports",
+      "headline": "2026-27 NFL OPOY Odds: Jahmyr Gibbs Favored Over Jaxon Smith-Njigba",
+      "published_at": "2026-12-08T20:01:03.000Z",
+      "observed_at": "2026-12-09T08:30:28.369Z",
       "decision": "keep",
       "classification": "ambiguous",
       "confidence": "low",
