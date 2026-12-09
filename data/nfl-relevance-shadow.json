@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50551004/sources-colts-shutting-alec-pierce-rest-season",
-      "source_name": "ESPN",
-      "headline": "Sources: Colts shut down Pierce for season, plan for WR's healthy return in 2027",
-      "published_at": "2026-11-22T12:32:32.000Z",
-      "observed_at": "2026-11-22T12:40:24.411Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50550285/sources-buccaneers-qb-baker-mayfield-plantar-fasciitis",
       "source_name": "ESPN",
       "headline": "Sources: Mayfield dealing with plantar fasciitis, determined to keep playing",
@@ -42137,6 +42116,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-head-coach-hot-seat-rankings-brian-schottenheimer-cowboys-nick-sirianni-eagles-mike-mccarthy-steelers",
+      "source_name": "FOX Sports",
+      "headline": "NFL Head Coach Hot Seat Rankings: Is Brian Schottenheimer The Most In Trouble?",
+      "published_at": "2026-12-09T01:01:38.000Z",
+      "observed_at": "2026-12-09T01:10:19.160Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
