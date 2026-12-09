@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/how-jeffery-simmons-has-put-his-signature-all-over-the-bears-defensive-surge",
-      "source_name": "NFL.com",
-      "headline": "How Jeffery Simmons has put his signature all over the Bears' defensive surge",
-      "published_at": "2026-11-23T12:46:06.000Z",
-      "observed_at": "2026-11-23T01:10:27.275Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/cowboys-have-their-formula-for-success-now-can-they-actually-repeat-it",
       "source_name": "NFL.com",
       "headline": "Cowboys have their formula for success. Now can they actually repeat it?",
@@ -42004,6 +41983,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-tyreek-hill-suspension-details-dolphins-chiefs",
+      "source_name": "FOX Sports",
+      "headline": "What We Know About Star WR Tyreek Hill's NFL Suspension",
+      "published_at": "2026-12-09T23:28:59.000Z",
+      "observed_at": "2026-12-09T23:30:23.190Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "suspension",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
