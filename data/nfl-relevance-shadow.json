@@ -2,88 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-daniel-jones-is-likely-to-wait-to-sign-with-the-right-team-at-the-right-time",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: Daniel Jones is likely to wait to sign with the \"right team at the right time\"",
-      "published_at": "2026-11-22T13:58:16.000Z",
-      "observed_at": "2026-11-22T14:10:19.426Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "medium",
-      "detected_teams": [],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "phrase_signs_with",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_weak_uncontradicted_transaction_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/buccaneers-baker-mayfield-will-play-vs-lions",
-      "source_name": "NFL.com",
-      "headline": "NFL Network: Buccaneers' Baker Mayfield (foot/thumb) will play Sunday vs. Lions",
-      "published_at": "2026-11-22T02:11:59.000Z",
-      "observed_at": "2026-11-22T14:20:28.053Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TB"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/week-11-injuries-sunday-pregame-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 11 injuries to monitor for Sunday's games",
-      "published_at": "2026-11-22T02:19:49.000Z",
-      "observed_at": "2026-11-22T14:30:21.446Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-baker-mayfield-dealing-with-plantar-fasciitis",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: Baker Mayfield dealing with plantar fasciitis",
-      "published_at": "2026-11-22T14:36:08.000Z",
-      "observed_at": "2026-11-22T14:40:18.111Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TB"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-is-the-saints-leading-rusher-with-187-yards-this-season",
       "source_name": "Pro Football Talk",
       "headline": "Tyler Shough is the Saints' leading rusher, with 187 yards this season",
@@ -42102,6 +42020,82 @@
         "NYJ"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/caleb-williams-has-an-injured-finger-on-his-throwing-hand-how-concerning-is-it",
+      "source_name": "NFL.com",
+      "headline": "Caleb Williams has an injured finger on his throwing hand. How concerning is it?",
+      "published_at": "2026-12-09T12:46:06.000Z",
+      "observed_at": "2026-12-09T14:00:27.687Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/andrew-van-ginkel-is-a-defensive-unicorn-how-will-the-vikings-replace-him",
+      "source_name": "NFL.com",
+      "headline": "Andrew Van Ginkel is a defensive unicorn. How will the Vikings replace him?",
+      "published_at": "2026-12-09T11:16:06.000Z",
+      "observed_at": "2026-12-09T14:00:27.687Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/the-legend-of-chuba-hubbard-early-mornings-late-nights-and-an-air-mattress-just-in-case",
+      "source_name": "NFL.com",
+      "headline": "The legend of Chuba Hubbard: Early mornings, late nights and an air mattress -- just in case",
+      "published_at": "2026-12-09T11:01:06.000Z",
+      "observed_at": "2026-12-09T14:00:27.687Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/aaron-glenn-has-a-chance-to-return-as-jets-head-coach-his-7-step-survival-guide",
+      "source_name": "NFL.com",
+      "headline": "Aaron Glenn has a chance to return as Jets head coach. His 7-step survival guide",
+      "published_at": "2026-12-09T10:46:07.000Z",
+      "observed_at": "2026-12-09T14:00:27.687Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYJ"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
