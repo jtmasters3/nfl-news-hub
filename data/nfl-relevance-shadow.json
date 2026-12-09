@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/daniel-jones-to-wait-before-joining-new-team-after-surprising-colts-release",
-      "source_name": "NFL.com",
-      "headline": "NFL Network: Daniel Jones to wait before joining new team after surprising Colts release",
-      "published_at": "2026-11-22T03:34:52.000Z",
-      "observed_at": "2026-11-22T15:40:25.238Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-tv-legend-tom-jackson-dies-at-75",
       "source_name": "Pro Football Talk",
       "headline": "Broncos, TV legend Tom Jackson dies at 75",
@@ -42108,6 +42087,29 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/tommy-devito-patriots-rocky-home-underdogs-point-spreads-vikings",
+      "source_name": "NFL.com",
+      "headline": "Tommy DeVito, Patriots look to channel 'Rocky' as home underdogs again: 'Point spreads mean nothing'",
+      "published_at": "2026-12-09T02:30:52.000Z",
+      "observed_at": "2026-12-09T14:50:26.064Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "MIN",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
