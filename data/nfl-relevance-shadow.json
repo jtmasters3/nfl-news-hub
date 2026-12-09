@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-bass-misses-first-field-goal-of-season-bills-lead-20-9",
-      "source_name": "Pro Football Talk",
-      "headline": "Tyler Bass misses first field goal of season, Bills lead 20-9",
-      "published_at": "2026-11-22T20:13:01.000Z",
-      "observed_at": "2026-11-22T20:20:18.792Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-ejected-after-two-personal-fouls-and-two-receiving-yards",
-      "source_name": "Pro Football Talk",
-      "headline": "DK Metcalf ejected after two personal fouls and two receiving yards",
-      "published_at": "2026-11-22T20:19:55.000Z",
-      "observed_at": "2026-11-22T20:30:23.698Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-put-51-on-the-board-vs-titans",
       "source_name": "Pro Football Talk",
       "headline": "Cowboys put 51 on the board vs. Titans",
@@ -42074,6 +42030,42 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/las-nfl-experiences-recorren-espana",
+      "source_name": "NFL.com",
+      "headline": "Las NFL Experiences recorren España",
+      "published_at": "2026-12-09T06:41:16.000Z",
+      "observed_at": "2026-12-09T18:50:21.985Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/investigation-of-espns-matt-miller-continues",
+      "source_name": "Pro Football Talk",
+      "headline": "Investigation of ESPN's Matt Miller continues",
+      "published_at": "2026-12-09T18:45:54.000Z",
+      "observed_at": "2026-12-09T18:50:21.985Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
