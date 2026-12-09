@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-mike-evans-active-dre-greenlaw-inactive-for-49ers-vikings",
-      "source_name": "Pro Football Talk",
-      "headline": "Sunday Night Football: Mike Evans active, Dre Greenlaw inactive for 49ers-Vikings",
-      "published_at": "2026-11-23T00:06:54.000Z",
-      "observed_at": "2026-11-23T00:20:18.230Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-herbert-is-in-concussion-protocol",
-      "source_name": "Pro Football Talk",
-      "headline": "Justin Herbert is in concussion protocol",
-      "published_at": "2026-11-23T00:40:25.000Z",
-      "observed_at": "2026-11-23T00:50:21.323Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "NYJ"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-earn-their-most-impressive-win-of-the-season-with-upset-of-jaguars",
       "source_name": "Pro Football Talk",
       "headline": "Giants earn their most impressive win of the season with upset of Jaguars",
@@ -42019,6 +41975,47 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/shedeur-sanders-browns-future-bills-frauds-packers-run-game",
+      "source_name": "FOX Sports",
+      "headline": "NFL Fact Or Fiction: QB Shedeur Sanders Is Browns’ Future? Bills Are Frauds?",
+      "published_at": "2026-12-09T22:05:57.000Z",
+      "observed_at": "2026-12-09T22:10:20.426Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrique-stevenson-clears-waivers-making-him-a-free-agent",
+      "source_name": "Pro Football Talk",
+      "headline": "Tyrique Stevenson clears waivers, making him a free agent",
+      "published_at": "2026-12-09T21:59:49.000Z",
+      "observed_at": "2026-12-09T22:10:20.426Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
