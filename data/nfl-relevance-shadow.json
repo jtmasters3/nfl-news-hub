@@ -2,132 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50563590/kelce-passes-gronkowski-most-tds-te-including-playoffs",
-      "source_name": "ESPN",
-      "headline": "Kelce passes Gronkowski on TDs by TE list, now alone in third all time",
-      "published_at": "2026-11-22T19:37:05.000Z",
-      "observed_at": "2026-11-22T19:50:20.168Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ladd-mcconkey-will-play-against-the-jets",
-      "source_name": "Pro Football Talk",
-      "headline": "Ladd McConkey will play against the Jets",
-      "published_at": "2026-11-22T19:47:31.000Z",
-      "observed_at": "2026-11-22T19:50:20.168Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "NYJ"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-stretch-lead-to-10-with-57-yard-touchdown-from-jameson-williams",
-      "source_name": "Pro Football Talk",
-      "headline": "Lions stretch lead to 10 with 57-yard touchdown from Jameson Williams",
-      "published_at": "2026-11-22T19:58:23.000Z",
-      "observed_at": "2026-11-22T20:00:26.065Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-carve-into-cowboys-lead-trail-27-16",
-      "source_name": "Pro Football Talk",
-      "headline": "Titans carve into Cowboys lead, trail 27-16",
-      "published_at": "2026-11-22T19:52:29.000Z",
-      "observed_at": "2026-11-22T20:00:26.065Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "TEN"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-bowers-brandon-jones-both-inactive-for-raiders-broncos",
-      "source_name": "Pro Football Talk",
-      "headline": "Brock Bowers, Brandon Jones both inactive for Raiders-Broncos",
-      "published_at": "2026-11-22T20:03:26.000Z",
-      "observed_at": "2026-11-22T20:10:19.639Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-turns-failure-to-touch-him-down-by-contact-into-a-59-yard-touchdown",
-      "source_name": "Pro Football Talk",
-      "headline": "Carnell Tate turns failure to touch him down by contact into a 59-yard touchdown",
-      "published_at": "2026-11-22T20:08:35.000Z",
-      "observed_at": "2026-11-22T20:20:18.792Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-bass-misses-first-field-goal-of-season-bills-lead-20-9",
       "source_name": "Pro Football Talk",
       "headline": "Tyler Bass misses first field goal of season, Bills lead 20-9",
@@ -42070,6 +41944,127 @@
       "confidence": "high",
       "detected_teams": [
         "DET"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50732418/falcons-place-qb-michael-penix-shoulder-ir",
+      "source_name": "ESPN",
+      "headline": "Falcons place QB Penix on IR; Jones to be Dalton's backup vs. Browns",
+      "published_at": "2026-12-09T18:01:50.000Z",
+      "observed_at": "2026-12-09T18:30:37.179Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "CLE",
+        "DET"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50733073/texans-place-rb-david-montgomery-ir-foot-injury",
+      "source_name": "ESPN",
+      "headline": "Texans place RB Montgomery on injured reserve with foot injury",
+      "published_at": "2026-12-09T18:01:50.000Z",
+      "observed_at": "2026-12-09T18:30:37.179Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50731224/facts-feelings-fantasy-advice-week-14",
+      "source_name": "ESPN",
+      "headline": "Facts vs. Feelings: Six players who can help you win this week and two that won't",
+      "published_at": "2026-12-09T17:28:29.000Z",
+      "observed_at": "2026-12-09T18:30:37.179Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50732171/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+      "source_name": "ESPN",
+      "headline": "Matchup rankings for Week 14: Upgrade AJ Barner, downgrade Jordan Love",
+      "published_at": "2026-12-09T17:28:29.000Z",
+      "observed_at": "2026-12-09T18:30:37.179Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "fantasy",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/david-montgomery-injury-news-texans-running-backs",
+      "source_name": "FOX Sports",
+      "headline": "Texans Make Rough Injury Decision On Veteran RB David Montgomery",
+      "published_at": "2026-12-09T18:24:06.000Z",
+      "observed_at": "2026-12-09T18:30:37.179Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-sign-lbs-brian-asamoah-jamal-hill-to-active-roster",
+      "source_name": "Pro Football Talk",
+      "headline": "Falcons sign LBs Brian Asamoah, Jamal Hill to active roster",
+      "published_at": "2026-12-09T18:23:44.000Z",
+      "observed_at": "2026-12-09T18:30:37.179Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL"
       ],
       "detected_category": "roster_move",
       "nfl_evidence": [
