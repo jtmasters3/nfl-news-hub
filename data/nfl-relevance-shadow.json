@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-steelers-vs-eagles-tv-channel-live-stream-time-nov-22-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Steelers vs. Eagles: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-22T13:06:25.000Z",
-      "observed_at": "2026-11-22T13:40:17.770Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-cardinals-vs-chiefs-tv-channel-live-stream-time-nov-22-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Cardinals vs. Chiefs: TV Channel, Live Stream, Time",
@@ -42115,6 +42093,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-could-make-his-lions-debut-on-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "Bobby Wagner could make his Lions debut on Sunday",
+      "published_at": "2026-12-09T09:08:11.000Z",
+      "observed_at": "2026-12-09T09:20:20.081Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
