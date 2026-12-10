@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-touchdown-gives-49ers-35-10-lead-in-fourth-quarter",
-      "source_name": "Pro Football Talk",
-      "headline": "Christian McCaffrey touchdown gives 49ers 35-10 lead in fourth quarter",
-      "published_at": "2026-11-23T03:57:29.000Z",
-      "observed_at": "2026-11-23T04:10:26.906Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-shakeout-week-11-giants-100m-bet-paying-off-time-bench-aaron-rodgers",
       "source_name": "FOX Sports",
       "headline": "NFL Shakeout Week 11: Giants' $100M Bet Paying Off; Time To Bench Aaron Rodgers",
@@ -41985,6 +41964,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-closing-in-on-nfl-record-eighth-career-season-with-12-rushing-touchdowns",
+      "source_name": "Pro Football Talk",
+      "headline": "Derrick Henry closing in on NFL record eighth career season with 12+ rushing touchdowns",
+      "published_at": "2026-12-10T09:06:01.000Z",
+      "observed_at": "2026-12-10T09:10:19.462Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
