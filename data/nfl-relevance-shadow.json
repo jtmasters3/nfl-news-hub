@@ -2,48 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/49ers-releasing-wr-brandon-aiyuk",
-      "source_name": "NFL.com",
-      "headline": "Report: 49ers releasing WR Brandon Aiyuk, ending monthslong saga",
-      "published_at": "2026-11-23T07:20:02.000Z",
-      "observed_at": "2026-11-23T19:30:22.363Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-release-wr-brandon-aiyuk",
-      "source_name": "Pro Football Talk",
-      "headline": "49ers release WR Brandon Aiyuk",
-      "published_at": "2026-11-23T19:16:43.000Z",
-      "observed_at": "2026-11-23T19:30:22.363Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-giants-dc-dennard-wilson-had-a-virtual-interview-for-maryland-head-coaching-job",
       "source_name": "Pro Football Talk",
       "headline": "Report: Giants DC Dennard Wilson had a virtual interview for Maryland head coaching job",
@@ -41894,6 +41852,45 @@
       "confidence": "high",
       "detected_teams": [
         "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/college-football/sammys-sportsbook-whispers-can-anyone-fathom-georgia-cfp-defeat",
+      "source_name": "FOX Sports",
+      "headline": "Sammy's Sportsbook Whispers: Can Anyone Fathom A Georgia CFP Defeat?",
+      "published_at": "2026-12-10T22:15:47.000Z",
+      "observed_at": "2026-12-10T22:30:24.280Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-get-chris-godwin-back-at-practice",
+      "source_name": "Pro Football Talk",
+      "headline": "Buccaneers get Chris Godwin back at practice",
+      "published_at": "2026-12-10T22:28:16.000Z",
+      "observed_at": "2026-12-10T22:30:24.280Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "TB"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
