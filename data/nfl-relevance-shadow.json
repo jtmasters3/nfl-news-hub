@@ -2,66 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/cardinals-fire-dc-nick-rallis",
-      "source_name": "NFL.com",
-      "headline": "NFL Network: Cardinals fire DC Nick Rallis midway through fourth season in Arizona",
-      "published_at": "2026-11-23T08:23:05.000Z",
-      "observed_at": "2026-11-23T20:40:28.246Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/terrance-ferguson-los-angeles-rams-ankle-hamstring-injury",
-      "source_name": "FOX Sports",
-      "headline": "Rams TE Terrance Ferguson Needs Season-Ending Ankle Surgery",
-      "published_at": "2026-11-23T20:45:26.000Z",
-      "observed_at": "2026-11-23T20:50:20.142Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "LAR"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/big-bets-report-1-wager-7-leg-nfl-parlay-cashes-96k",
-      "source_name": "FOX Sports",
-      "headline": "Big Bets Report: $1 Wager On 7-leg NFL Parlay Cashes For $96k",
-      "published_at": "2026-11-23T20:31:12.000Z",
-      "observed_at": "2026-11-23T20:50:20.142Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/jonah-coleman-has-become-broncos-closer-and-that-bodes-well-for-the-stretch-run",
       "source_name": "NFL.com",
       "headline": "Jonah Coleman has become Broncos' closer -- and that bodes well for the stretch run",
@@ -41893,6 +41833,73 @@
       "confidence": "high",
       "detected_teams": [
         "PHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50745907/sources-cb-tyrique-stevenson-signing-dolphins",
+      "source_name": "ESPN",
+      "headline": "CB Stevenson signing with Dolphins after being released by Bears, sources say",
+      "published_at": "2026-12-10T22:51:30.000Z",
+      "observed_at": "2026-12-10T23:50:32.180Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "MIA"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_released_by",
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50744553/week-14-nfl-fashion",
+      "source_name": "ESPN",
+      "headline": "NFL Week 14 arrivals: Patriots' Mack Hollins wears classic uniform of Pats legend",
+      "published_at": "2026-12-10T23:34:59.000Z",
+      "observed_at": "2026-12-10T23:50:32.180Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/week-14-thursday-night-inactives-minnesota-vikings-at-new-england-patriots",
+      "source_name": "NFL.com",
+      "headline": "Week 14 Thursday night inactives: Minnesota Vikings at New England Patriots",
+      "published_at": "2026-12-10T11:48:23.000Z",
+      "observed_at": "2026-12-10T23:50:32.180Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NE"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
