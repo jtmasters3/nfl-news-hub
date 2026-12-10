@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/bills-have-been-feasting-now-comes-the-main-course-patrick-mahomes-and-the-chiefs",
-      "source_name": "NFL.com",
-      "headline": "Bills have been feasting. Now comes the main course: Patrick Mahomes and the Chiefs",
-      "published_at": "2026-11-23T01:31:05.000Z",
-      "observed_at": "2026-11-23T01:40:21.410Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/jeffery-simmons-sends-playful-warning-tom-brady-after-bears-fifth-straight-win",
       "source_name": "FOX Sports",
       "headline": "Jeffery Simmons Sends Playful Warning To Tom Brady After Bears' Fifth Straight Win",
@@ -41994,6 +41972,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/rams-49ers-sean-mvcay-kyle-shanahan-mike-shanahan",
+      "source_name": "FOX Sports",
+      "headline": "Why Mike Shanahan Should Get Credit For NFL's Best Coach Rivalry, And How It Came To Be",
+      "published_at": "2026-12-10T00:15:13.000Z",
+      "observed_at": "2026-12-10T00:30:25.796Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
