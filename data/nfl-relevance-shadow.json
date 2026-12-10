@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-cfb-weekend-recap-weve-been-cooked-like-thanksgiving-turkey",
-      "source_name": "FOX Sports",
-      "headline": "NFL, CFB Weekend Recap: 'We've Been Cooked Like A Thanksgiving Turkey'",
-      "published_at": "2026-11-23T15:05:12.000Z",
-      "observed_at": "2026-11-23T15:10:19.000Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bryce-youngs-14-game-winning-drives-tied-for-most-by-any-player-25-or-younger-since-at-least-1950",
-      "source_name": "Pro Football Talk",
-      "headline": "Bryce Young's 14 game-winning drives tied for most by any player 25 or younger since at least 1950",
-      "published_at": "2026-11-23T15:02:00.000Z",
-      "observed_at": "2026-11-23T15:10:19.000Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-bengals-commanders-nov-23",
       "source_name": "FOX Sports",
       "headline": "How To Bet Today's Best Games: Bengals-Commanders — Nov. 23",
@@ -41917,6 +41879,49 @@
       "nfl_evidence": [
         "nfl_preserving_category:draft"
       ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season",
+      "source_name": "NFL.com",
+      "headline": "NFL Week 14 picks: Upset and score predictions, matchup breakdowns for every game",
+      "published_at": "2026-12-10T06:35:45.000Z",
+      "observed_at": "2026-12-10T18:50:21.152Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CIN",
+        "GB",
+        "KC",
+        "MIN",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-14-picks-best-bets-every-game-wills-wagers",
+      "source_name": "FOX Sports",
+      "headline": "2026-27 NFL Week 14 Picks: Best Bets For Every Game — Will's Wagers",
+      "published_at": "2026-12-10T18:33:35.000Z",
+      "observed_at": "2026-12-10T18:50:21.152Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
