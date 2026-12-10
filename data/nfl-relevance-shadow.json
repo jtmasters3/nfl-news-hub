@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-says-pats-dont-plan-to-add-another-qb-tommy-devito-is-our-starter",
-      "source_name": "Pro Football Talk",
-      "headline": "Mike Vrabel says Pats don't plan to add another QB: Tommy DeVito is our starter",
-      "published_at": "2026-11-23T17:37:50.000Z",
-      "observed_at": "2026-11-23T17:50:31.800Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-week-11-sunday-aftermath-brock-purdy-giants-chiefs-bills",
       "source_name": "NFL.com",
       "headline": "NFL Week 11 Sunday aftermath: Brock Purdy too much for Vikings' defense; Giants score huge win",
@@ -41906,6 +41885,29 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-elevate-dt-eric-gregory-for-thursday-night-football",
+      "source_name": "Pro Football Talk",
+      "headline": "Patriots elevate DT Eric Gregory for Thursday Night Football",
+      "published_at": "2026-12-10T21:25:51.000Z",
+      "observed_at": "2026-12-10T21:40:20.731Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
