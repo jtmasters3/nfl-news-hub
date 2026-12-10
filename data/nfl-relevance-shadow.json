@@ -2,72 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cooper-dejean-dk-metcalf-just-missed-poking-me-in-the-eye",
-      "source_name": "Pro Football Talk",
-      "headline": "Cooper DeJean: DK Metcalf \"just missed\" poking me in the eye",
-      "published_at": "2026-11-23T16:47:18.000Z",
-      "observed_at": "2026-11-23T17:00:34.525Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-waive-lb-christian-harris-sign-s-jammie-robinson",
-      "source_name": "Pro Football Talk",
-      "headline": "Falcons waive LB Christian Harris, sign S Jammie Robinson",
-      "published_at": "2026-11-23T17:30:29.000Z",
-      "observed_at": "2026-11-23T17:40:19.403Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50573989/steelers-metcalf-denies-trying-poke-eagles-dejean-eye",
-      "source_name": "ESPN",
-      "headline": "Metcalf denies trying to poke DeJean in eye but 'can't remember' much else",
-      "published_at": "2026-11-23T17:09:09.000Z",
-      "observed_at": "2026-11-23T17:50:31.800Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50570558/jaguars-loss-giants-trevor-lawrence-takes-blame",
       "source_name": "ESPN",
       "headline": "Lawrence, Coen share the blame for the Jaguars' loss to the Giants: What went wrong?",
@@ -41916,6 +41850,69 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michigan-is-reportedly-finalizing-a-deal-to-hire-wake-forests-jake-dickert",
+      "source_name": "Pro Football Talk",
+      "headline": "Michigan is reportedly finalizing a deal to hire Wake Forest's Jake Dickert",
+      "published_at": "2026-12-10T20:55:13.000Z",
+      "observed_at": "2026-12-10T21:00:26.408Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-expects-to-play-on-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "Tee Higgins expects to play on Sunday",
+      "published_at": "2026-12-10T20:52:47.000Z",
+      "observed_at": "2026-12-10T21:00:26.408Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-plans-to-play-sunday-vs-texans-with-no-limitations",
+      "source_name": "Pro Football Talk",
+      "headline": "Jayden Daniels plans to play Sunday vs. Texans with no limitations",
+      "published_at": "2026-12-10T20:52:20.000Z",
+      "observed_at": "2026-12-10T21:00:26.408Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "TEN",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
