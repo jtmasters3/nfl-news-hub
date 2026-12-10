@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-offense-took-late-jags-fg-personally-we-cant-give-them-that-confidence",
-      "source_name": "Pro Football Talk",
-      "headline": "J.J. McCarthy: Offense took late Jags FG personally, we can't give them that confidence",
-      "published_at": "2026-11-23T12:09:45.000Z",
-      "observed_at": "2026-11-23T12:20:19.294Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "NYG",
-        "NYJ"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-td-and-parker-washington-non-td-raise-more-questions-about-nfl-catch-rules",
-      "source_name": "Pro Football Talk",
-      "headline": "Mike Evans TD and Parker Washington non-TD raise more questions about NFL catch rules",
-      "published_at": "2026-11-23T12:47:29.000Z",
-      "observed_at": "2026-11-23T12:50:19.646Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-this-week-was-an-improvement-but-still-a-lot-to-work-on",
       "source_name": "Pro Football Talk",
       "headline": "Fernando Mendoza: This week was an improvement, but still a lot to work on",
@@ -41945,6 +41901,49 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-on-rome-odunze-its-been-fun-for-us-to-grow-together-in-this-offense",
+      "source_name": "Pro Football Talk",
+      "headline": "Caleb Williams on Rome Odunze: It's been fun for us to grow together in this offense",
+      "published_at": "2026-12-10T14:54:36.000Z",
+      "observed_at": "2026-12-10T15:00:30.557Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-expands-underclassman-status-to-four-years-requires-early-entries-to-renounce-college-eligibility",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL expands underclassman status to four years, requires early entries to renounce college eligibility",
+      "published_at": "2026-12-10T14:49:35.000Z",
+      "observed_at": "2026-12-10T15:00:30.557Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [
+        "college_ncaa"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
       ]
     }
   ]
