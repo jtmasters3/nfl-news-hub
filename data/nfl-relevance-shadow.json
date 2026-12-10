@@ -2,70 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50575248/source-49ers-gm-john-lynch-agree-contract-extension",
-      "source_name": "ESPN",
-      "headline": "Source: NFC-best 49ers, GM Lynch agree to contract extension",
-      "published_at": "2026-11-23T20:27:12.000Z",
-      "observed_at": "2026-11-23T20:40:28.246Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50575341/mike-vrabel-patriots-sticking-tommy-devito-qb1",
-      "source_name": "ESPN",
-      "headline": "Vrabel: Pats sticking with DeVito as QB1, not looking for outside help",
-      "published_at": "2026-11-23T20:27:11.000Z",
-      "observed_at": "2026-11-23T20:40:28.246Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50575889/rams-te-terrance-ferguson-needs-season-ending-ankle-surgery",
-      "source_name": "ESPN",
-      "headline": "Rams' Ferguson to stay on IR as TE needs season-ending ankle surgery",
-      "published_at": "2026-11-23T20:27:11.000Z",
-      "observed_at": "2026-11-23T20:40:28.246Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50575838/sources-giants-dennard-wilson-interviews-maryland-job",
       "source_name": "ESPN",
       "headline": "Sources: Giants DC Wilson interviews for head coach job at alma mater Maryland",
@@ -41899,6 +41835,72 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-mason-graham-return-to-practice-for-browns",
+      "source_name": "Pro Football Talk",
+      "headline": "Harold Fannin, Mason Graham return to practice for Browns",
+      "published_at": "2026-12-10T22:56:15.000Z",
+      "observed_at": "2026-12-10T23:00:28.132Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-deebo-samuel-returns-to-practice-but-wr-mike-evans-remains-out",
+      "source_name": "Pro Football Talk",
+      "headline": "WR Deebo Samuel returns to practice, but WR Mike Evans remains out",
+      "published_at": "2026-12-10T22:52:41.000Z",
+      "observed_at": "2026-12-10T23:00:28.132Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrique-stevenson-to-sign-with-dolphins",
+      "source_name": "Pro Football Talk",
+      "headline": "Tyrique Stevenson to sign with Dolphins",
+      "published_at": "2026-12-10T22:49:02.000Z",
+      "observed_at": "2026-12-10T23:00:28.132Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "MIA"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_signs_with",
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
