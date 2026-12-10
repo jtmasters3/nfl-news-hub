@@ -1122776,7 +1122776,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-09T20:40:35.678Z",
-      "updated_at": "2026-12-09T22:00:33.919Z",
+      "updated_at": "2026-12-10T13:00:28.283Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1122927,13 +1122927,13 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "story",
-        "slot_id": "story:2026-12-09T17:00:00-05:00",
-        "selected_at": "2026-12-09T22:00:33.919Z",
-        "window_start": "2026-12-09T21:00:00.000Z",
-        "window_end": "2026-12-09T22:00:00.000Z",
+        "destination": "feed",
+        "slot_id": "feed:2026-12-10T08:00:00-05:00",
+        "selected_at": "2026-12-10T13:00:28.283Z",
+        "window_start": "2026-12-10T03:00:00.000Z",
+        "window_end": "2026-12-10T13:00:00.000Z",
         "score": 8,
-        "reason": "fallback_recent_pool_importance_score_rank"
+        "reason": "final_fallback_recent_pool_importance_score_rank"
       }
     },
     "95738218-6c1f-4374-8db0-13bf8740d49e": {
@@ -1145271,6 +1145271,15 @@
       "status": "selected",
       "story_id": "25601197-dbe8-43ce-8db0-d9668aebbee9",
       "processed_at": "2026-12-10T03:00:36.501Z"
+    },
+    "feed:2026-12-10T08:00:00-05:00": {
+      "destination": "feed",
+      "slot_time": "2026-12-10T13:00:00.000Z",
+      "window_start": "2026-12-10T03:00:00.000Z",
+      "window_end": "2026-12-10T13:00:00.000Z",
+      "status": "selected",
+      "story_id": "78d31a95-b339-448a-93ef-7c1b01a28b4a",
+      "processed_at": "2026-12-10T13:00:28.283Z"
     }
   }
 }
