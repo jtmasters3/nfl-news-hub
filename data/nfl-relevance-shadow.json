@@ -2,96 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/saquon-barkley-i-wont-be-100-percent-healthy-this-season-but-will-keep-playing",
-      "source_name": "Pro Football Talk",
-      "headline": "Saquon Barkley: I won't be 100 percent healthy this season, but will keep playing",
-      "published_at": "2026-11-23T13:59:13.000Z",
-      "observed_at": "2026-11-23T14:10:26.222Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/49ers-exposed-vikings-inside-parker-washington-td-wasnt",
-      "source_name": "FOX Sports",
-      "headline": "How The 49ers Exposed The Vikings; Inside The Parker Washington TD That Wasn't",
-      "published_at": "2026-11-23T14:10:20.000Z",
-      "observed_at": "2026-11-23T14:20:27.576Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "PIT",
-        "SF",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/cooper-dejean-dk-metcalf-just-missed-poking-eye-ejection-steelers-eagles",
-      "source_name": "NFL.com",
-      "headline": "Cooper DeJean says DK Metcalf 'just missed' poking his eye before Steelers WR's ejection in Eagles win",
-      "published_at": "2026-11-23T02:14:24.000Z",
-      "observed_at": "2026-11-23T14:30:24.443Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-bengals-vs-commanders-tv-channel-live-stream-time-nov-23-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Bengals vs. Commanders: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-23T14:21:12.000Z",
-      "observed_at": "2026-11-23T14:30:24.443Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-is-first-player-with-9-5-sacks-six-forced-fumbles-in-first-10-nfl-games",
       "source_name": "Pro Football Talk",
       "headline": "David Bailey is first player with 9.5 sacks, six forced fumbles in first 10 NFL games",
@@ -41938,6 +41848,87 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50743012/south-carolina-star-dylan-stewart-declaring-nfl-draft",
+      "source_name": "ESPN",
+      "headline": "South Carolina star edge rusher Stewart declaring for NFL draft",
+      "published_at": "2026-12-10T18:02:21.000Z",
+      "observed_at": "2026-12-10T18:20:29.602Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50743161/tyreek-hill-chiefs-dolphins-nfl-suspension",
+      "source_name": "ESPN",
+      "headline": "Is the NFL done chasing Tyreek Hill?",
+      "published_at": "2026-12-10T18:16:08.000Z",
+      "observed_at": "2026-12-10T18:20:29.602Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dylan-stewart-declares-for-2027-nfl-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Dylan Stewart declares for 2027 NFL Draft",
+      "published_at": "2026-12-10T18:13:53.000Z",
+      "observed_at": "2026-12-10T18:20:29.602Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-picks",
+      "source_name": "Pro Football Talk",
+      "headline": "PFT's Week 14 2026 NFL picks",
+      "published_at": "2026-12-10T18:10:10.000Z",
+      "observed_at": "2026-12-10T18:20:29.602Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
