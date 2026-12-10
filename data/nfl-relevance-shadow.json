@@ -2,88 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fernando-mendoza-this-week-was-an-improvement-but-still-a-lot-to-work-on",
-      "source_name": "Pro Football Talk",
-      "headline": "Fernando Mendoza: This week was an improvement, but still a lot to work on",
-      "published_at": "2026-11-23T13:03:48.000Z",
-      "observed_at": "2026-11-23T13:10:19.568Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dak-prescott-on-facing-joe-milton-hes-still-a-cowboy-i-hope-he-helps-us-out",
-      "source_name": "Pro Football Talk",
-      "headline": "Dak Prescott on facing Joe Milton: He's still a Cowboy, I hope he helps us out",
-      "published_at": "2026-11-23T13:12:31.000Z",
-      "observed_at": "2026-11-23T13:20:19.210Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50563331/week-11-most-gain-lose-2026-season-pickens-mccarthy",
-      "source_name": "ESPN",
-      "headline": "Who has the most to gain -- or lose -- down the stretch? Barnwell on 11 NFL players under pressure",
-      "published_at": "2026-11-23T13:27:12.000Z",
-      "observed_at": "2026-11-23T13:40:25.801Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50565876/bengals-jamarr-chase-gymnastics",
-      "source_name": "ESPN",
-      "headline": "Inside the gymnastics lore of Bengals superstar Ja'Marr Chase",
-      "published_at": "2026-11-23T12:46:36.000Z",
-      "observed_at": "2026-11-23T13:40:25.801Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/49828234/washington-commanders-daronte-jones-2026-defense",
       "source_name": "ESPN",
       "headline": "How a 1988 Honda Prelude and pet python shaped Commanders DC Daronte Jones",
@@ -41944,6 +41862,90 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-unveils-2026-club-winners-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
+      "source_name": "NFL.com",
+      "headline": "NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide",
+      "published_at": "2026-12-10T03:00:00.000Z",
+      "observed_at": "2026-12-10T15:20:18.222Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-vikings-patriots-pistons-76ers-dec-10",
+      "source_name": "FOX Sports",
+      "headline": "How To Bet Today's Best Games: Vikings-Patriots, Pistons-76ers — Dec. 10",
+      "published_at": "2026-12-10T15:01:30.000Z",
+      "observed_at": "2026-12-10T15:20:18.222Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [
+        "league_nba"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/geno-smith-jeremiah-smith-cousins-heisman-quote-jets-ohio-state",
+      "source_name": "FOX Sports",
+      "headline": "Cousin! Jets QB Geno Smith Talks Relative Jeremiah Smith's Heisman-Worthy Year",
+      "published_at": "2026-12-10T14:52:04.000Z",
+      "observed_at": "2026-12-10T15:20:18.222Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-seahawks-wont-be-able-to-run-the-ball-on-us",
+      "source_name": "Pro Football Talk",
+      "headline": "Abdul Carter: Seahawks won't be able to run the ball on us",
+      "published_at": "2026-12-10T15:09:38.000Z",
+      "observed_at": "2026-12-10T15:20:18.222Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
