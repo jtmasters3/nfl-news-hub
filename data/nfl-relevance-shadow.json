@@ -2,51 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-11",
-      "source_name": "FOX Sports",
-      "headline": "Monday Morning NFL Top 10 Rankings: Did The 49ers Pass Buffalo? Bears, Lions Move Up",
-      "published_at": "2026-11-23T14:42:07.000Z",
-      "observed_at": "2026-11-23T14:50:19.636Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "CHI",
-        "DET",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-amy-adams-strunk-didnt-want-to-pay-a-j-brown",
-      "source_name": "Pro Football Talk",
-      "headline": "Mike Vrabel: Amy Adams Strunk didn't want to pay A.J. Brown",
-      "published_at": "2026-11-23T14:54:52.000Z",
-      "observed_at": "2026-11-23T15:00:30.885Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN"
-      ],
-      "detected_category": "trade",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-cfb-weekend-recap-weve-been-cooked-like-thanksgiving-turkey",
       "source_name": "FOX Sports",
       "headline": "NFL, CFB Weekend Recap: 'We've Been Cooked Like A Thanksgiving Turkey'",
@@ -41929,6 +41884,42 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/how-nfl-teams-surprised-their-walter-payton-nfl-man-of-the-year-nominees",
+      "source_name": "NFL.com",
+      "headline": "How NFL teams surprised their Walter Payton NFL Man of the Year nominees",
+      "published_at": "2026-12-10T06:30:17.000Z",
+      "observed_at": "2026-12-10T18:40:20.270Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-wr-collin-dixon-declares-for-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Illinois WR Collin Dixon declares for the 2027 draft",
+      "published_at": "2026-12-10T18:36:30.000Z",
+      "observed_at": "2026-12-10T18:40:20.270Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
