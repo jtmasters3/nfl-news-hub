@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/lions-take-care-of-business-next-up-a-huge-thanksgiving-matchup-vs-bears",
-      "source_name": "NFL.com",
-      "headline": "Lions take care of business. Next up: A huge Thanksgiving matchup vs. Bears",
-      "published_at": "2026-11-23T03:16:06.000Z",
-      "observed_at": "2026-11-23T13:50:20.032Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/in-the-deafening-noise-in-denver-fernando-mendoza-clearly-took-a-step-forward",
-      "source_name": "NFL.com",
-      "headline": "In the deafening noise in Denver, Fernando Mendoza clearly took a step forward",
-      "published_at": "2026-11-23T01:16:05.000Z",
-      "observed_at": "2026-11-23T13:50:20.032Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/how-jets-journeyman-sterling-shepard-their-energizer-bunny-delivered-in-win-over-chargers",
       "source_name": "NFL.com",
       "headline": "How Jets journeyman Sterling Shepard, their 'Energizer Bunny,' delivered in win over Chargers",
@@ -41946,6 +41903,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/why-packers-keisean-nixon-is-winning-fans-back-in-his-contract-year",
+      "source_name": "NFL.com",
+      "headline": "Why Packers' Keisean Nixon is winning fans back in his contract year",
+      "published_at": "2026-12-10T12:16:05.000Z",
+      "observed_at": "2026-12-10T17:30:25.734Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-maxx-crosby-among-32-selections-for-walter-payton-man-of-the-year",
+      "source_name": "Pro Football Talk",
+      "headline": "Caleb Williams, Maxx Crosby among 32 selections for Walter Payton Man of the Year",
+      "published_at": "2026-12-10T17:26:36.000Z",
+      "observed_at": "2026-12-10T17:30:25.734Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
