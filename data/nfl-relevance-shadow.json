@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-is-first-player-with-9-5-sacks-six-forced-fumbles-in-first-10-nfl-games",
-      "source_name": "Pro Football Talk",
-      "headline": "David Bailey is first player with 9.5 sacks, six forced fumbles in first 10 NFL games",
-      "published_at": "2026-11-23T14:13:10.000Z",
-      "observed_at": "2026-11-23T14:30:24.443Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYJ"
-      ],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-11",
       "source_name": "FOX Sports",
       "headline": "Monday Morning NFL Top 10 Rankings: Did The 49ers Pass Buffalo? Bears, Lions Move Up",
@@ -41929,6 +41907,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-14-betting-report-books-will-rooting-bengals-rams",
+      "source_name": "FOX Sports",
+      "headline": "NFL Week 14 Betting Report: Books Will Be Rooting For Bengals, Rams",
+      "published_at": "2026-12-10T18:15:41.000Z",
+      "observed_at": "2026-12-10T18:30:33.699Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
