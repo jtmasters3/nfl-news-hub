@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-nfl-primetime-documentary-is-in-the-works",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: NFL Primetime documentary is in the works",
-      "published_at": "2026-11-23T23:13:36.000Z",
-      "observed_at": "2026-11-23T23:20:17.438Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-lafleur-defense-needed-a-fresh-voice",
       "source_name": "Pro Football Talk",
       "headline": "Mike LaFleur: Defense needed a fresh voice",
@@ -41885,6 +41868,27 @@
       "detected_teams": [
         "MIN",
         "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-improve-to-2-2-when-scoring-less-than-12-points-all-other-teams-combined-are-0-48",
+      "source_name": "Pro Football Talk",
+      "headline": "Vikings improve to 2-2 when scoring less than 12 points, all other teams combined are 0-48",
+      "published_at": "2026-12-11T10:39:13.000Z",
+      "observed_at": "2026-12-11T10:50:22.009Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
