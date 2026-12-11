@@ -2,103 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/how-the-raiders-finally-got-ashton-jeanty-and-the-run-game-back-on-track",
-      "source_name": "NFL.com",
-      "headline": "How the Raiders finally got Ashton Jeanty and the run game back on track",
-      "published_at": "2026-11-24T01:46:13.000Z",
-      "observed_at": "2026-11-24T16:50:19.880Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/after-riding-bench-most-of-the-season-paulson-adebo-stepped-up-when-giants-needed-him-most",
-      "source_name": "NFL.com",
-      "headline": "After riding bench most of the season, Paulson Adebo stepped up when Giants needed him most",
-      "published_at": "2026-11-24T12:46:06.000Z",
-      "observed_at": "2026-11-24T17:00:30.413Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50583595/drew-stevens-washington-commanders-kicker",
-      "source_name": "ESPN",
-      "headline": "'Can he come in every week?' Drew Stevens goes viral after game-winning kick",
-      "published_at": "2026-11-24T17:15:09.000Z",
-      "observed_at": "2026-11-24T17:20:26.696Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/52-players-advance-in-voting-process-for-pro-football-hall-of-fame-class-of-2027",
-      "source_name": "NFL.com",
-      "headline": "52 players advance in voting process for Pro Football Hall of Fame Class of 2027",
-      "published_at": "2026-11-24T05:50:42.000Z",
-      "observed_at": "2026-11-24T18:00:40.285Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-can-become-first-team-mathematically-eliminated-from-the-playoffs-on-sunday",
-      "source_name": "Pro Football Talk",
-      "headline": "Cardinals can become first team mathematically eliminated from the playoffs on Sunday",
-      "published_at": "2026-11-24T17:54:29.000Z",
-      "observed_at": "2026-11-24T18:00:40.285Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-nov-24",
       "source_name": "NFL.com",
       "headline": "NFL news roundup: Chiefs RB Kenneth Walker III (groin) to return to practice",
@@ -41904,6 +41807,111 @@
       "detected_teams": [
         "BAL",
         "TB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/lions-sam-laporta-four-year-76-million-contract-extension",
+      "source_name": "NFL.com",
+      "headline": "Report: Lions, TE Sam LaPorta agree to four-year, $76 million extension",
+      "published_at": "2026-12-11T08:45:45.000Z",
+      "observed_at": "2026-12-11T20:50:20.702Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/myles-garrett-injury-news-update-sean-mcvay-presser-rams-49ers",
+      "source_name": "FOX Sports",
+      "headline": "Rams Coach Sean McVay Gives Myles Garrett Injury Update Ahead Of 49ers Clash",
+      "published_at": "2026-12-11T20:30:24.000Z",
+      "observed_at": "2026-12-11T20:50:20.702Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "LAR",
+        "SF"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-has-become-a-target-magnet-in-kirko-2-0",
+      "source_name": "Pro Football Talk",
+      "headline": "Justin Jefferson has become a target magnet in Kirko 2.0",
+      "published_at": "2026-12-11T20:47:39.000Z",
+      "observed_at": "2026-12-11T20:50:20.702Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sam-laporta-lions-agree-to-four-year-extension",
+      "source_name": "Pro Football Talk",
+      "headline": "Sam LaPorta, Lions agree to four-year extension",
+      "published_at": "2026-12-11T20:45:54.000Z",
+      "observed_at": "2026-12-11T20:50:20.702Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-smith-jaylon-moore-set-to-play-for-chiefs-on-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "Trey Smith, Jaylon Moore set to play for Chiefs on Sunday",
+      "published_at": "2026-12-11T20:45:24.000Z",
+      "observed_at": "2026-12-11T20:50:20.702Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
