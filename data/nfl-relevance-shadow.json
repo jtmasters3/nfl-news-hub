@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50584494/pro-football-hall-fame-trims-2027-player-nominees-52",
-      "source_name": "ESPN",
-      "headline": "Big Ben, Peterson, Gronk, AB, Sherman among 1st-timers advancing in HOF voting",
-      "published_at": "2026-11-24T18:19:26.000Z",
-      "observed_at": "2026-11-24T18:30:35.169Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rob-gronkowski-adrian-peterson-ben-roethlisberger-among-players-advancing-in-hall-of-fame-voting-process",
       "source_name": "Pro Football Talk",
       "headline": "Rob Gronkowski, Adrian Peterson, Ben Roethlisberger among players advancing in Hall of Fame voting process",
@@ -41914,6 +41897,27 @@
         "DAL",
         "IND",
         "PHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/lions-sam-laporta-extension-details-contract-tight-end-contracts",
+      "source_name": "FOX Sports",
+      "headline": "Lions Reportedly Extend Sam LaPorta On $76M Deal; Where Does He Rank Among TEs?",
+      "published_at": "2026-12-11T21:10:06.000Z",
+      "observed_at": "2026-12-11T21:10:18.084Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
