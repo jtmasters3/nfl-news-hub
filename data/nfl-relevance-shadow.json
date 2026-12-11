@@ -2,47 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rob-gronkowski-adrian-peterson-ben-roethlisberger-among-players-advancing-in-hall-of-fame-voting-process",
-      "source_name": "Pro Football Talk",
-      "headline": "Rob Gronkowski, Adrian Peterson, Ben Roethlisberger among players advancing in Hall of Fame voting process",
-      "published_at": "2026-11-24T18:25:18.000Z",
-      "observed_at": "2026-11-24T18:30:35.169Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-sign-ot-wanya-morris-off-cowboys-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Colts sign OT Wanya Morris off Cowboys practice squad",
-      "published_at": "2026-11-24T18:31:53.000Z",
-      "observed_at": "2026-11-24T18:40:19.460Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "IND"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-commanders-clock-error-brings-back-memories-of-steelers-chargers-clock-error-in-2015",
       "source_name": "Pro Football Talk",
       "headline": "Bengals-Commanders clock error brings back memories of Steelers-Chargers clock error in 2015",
@@ -41918,6 +41877,48 @@
       "confidence": "high",
       "detected_teams": [
         "DET"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-raise-ticket-prices-for-fifth-straight-season",
+      "source_name": "Pro Football Talk",
+      "headline": "Commanders raise season ticket prices for fifth straight season",
+      "published_at": "2026-12-11T21:06:29.000Z",
+      "observed_at": "2026-12-11T21:20:27.587Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-officially-questionable-for-week-14-vs-titans",
+      "source_name": "Pro Football Talk",
+      "headline": "Jahmyr Gibbs officially questionable for Week 14 vs. Titans",
+      "published_at": "2026-12-11T21:05:37.000Z",
+      "observed_at": "2026-12-11T21:20:27.587Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TEN"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
