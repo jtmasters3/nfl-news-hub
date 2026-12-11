@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-dont-necessarily-expect-jordan-addison-back-this-week",
-      "source_name": "Pro Football Talk",
-      "headline": "Vikings \"don't necessarily expect\" Jordan Addison back this week",
-      "published_at": "2026-11-23T20:54:07.000Z",
-      "observed_at": "2026-11-23T21:00:26.015Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "SF"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-will-not-be-suspended-for-actions-during-steelers-eagles",
-      "source_name": "Pro Football Talk",
-      "headline": "DK Metcalf will not be suspended for actions during Steelers-Eagles",
-      "published_at": "2026-11-23T21:13:14.000Z",
-      "observed_at": "2026-11-23T21:20:20.067Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "suspension",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-activate-jacory-croskey-merritt",
       "source_name": "Pro Football Talk",
       "headline": "Commanders activate Jacory Croskey-Merritt",
@@ -41901,6 +41857,44 @@
       "detected_teams": [
         "MIN",
         "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50746310/truck-driver-attorneys-say-lawsuit-vs-mark-sanchez-resolved",
+      "source_name": "ESPN",
+      "headline": "Truck driver's attorneys say lawsuit vs. ex-QB Sanchez 'successfully resolved'",
+      "published_at": "2026-12-11T00:17:32.000Z",
+      "observed_at": "2026-12-11T00:40:29.432Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50746416/interim-chargers-oc-shane-day-working-justin-herbert",
+      "source_name": "ESPN",
+      "headline": "Interim Chargers OC Day: Getting Herbert comfortable my main focus",
+      "published_at": "2026-12-11T00:17:32.000Z",
+      "observed_at": "2026-12-11T00:40:29.432Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
