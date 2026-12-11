@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-week-12-injury-report-2026-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 12 injury report: Player statuses for all 16 games",
-      "published_at": "2026-11-24T07:35:25.000Z",
-      "observed_at": "2026-11-24T19:40:20.099Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-sign-ot-fred-johnson-to-53-man-roster",
-      "source_name": "Pro Football Talk",
-      "headline": "Chiefs sign OT Fred Johnson to 53-man roster",
-      "published_at": "2026-11-24T19:38:35.000Z",
-      "observed_at": "2026-11-24T19:40:20.099Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-activate-micah-parsons-to-53-man-roster",
       "source_name": "Pro Football Talk",
       "headline": "Packers activate Micah Parsons to 53-man roster",
@@ -41920,6 +41881,50 @@
       "confidence": "high",
       "detected_teams": [
         "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-listed-as-questionable-to-come-off-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Malik Willis listed as questionable to come off injured reserve",
+      "published_at": "2026-12-11T21:42:44.000Z",
+      "observed_at": "2026-12-11T21:50:19.291Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "MIA"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-jacobs-among-packers-questionable-for-sunday-vs-bills",
+      "source_name": "Pro Football Talk",
+      "headline": "Josh Jacobs among Packers questionable for Sunday vs. Bills",
+      "published_at": "2026-12-11T21:38:41.000Z",
+      "observed_at": "2026-12-11T21:50:19.291Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "GB"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
