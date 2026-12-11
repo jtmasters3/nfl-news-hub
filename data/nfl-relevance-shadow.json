@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-reid-cleared-waivers-on-monday",
-      "source_name": "Pro Football Talk",
-      "headline": "Justin Reid cleared waivers on Monday",
-      "published_at": "2026-11-23T23:25:56.000Z",
-      "observed_at": "2026-11-23T23:40:19.162Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/week-11-monday-night-inactives-cincinnati-bengals-at-washington-commanders",
       "source_name": "NFL.com",
       "headline": "Week 11 Monday night inactives: Cincinnati Bengals at Washington Commanders",
@@ -41889,6 +41870,28 @@
       "detected_teams": [
         "MIN",
         "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/garrett-wilson-on-facing-pat-surtain-ii-hes-the-cream-of-the-crop-good-gauge-for-me",
+      "source_name": "Pro Football Talk",
+      "headline": "Garrett Wilson on facing Pat Surtain II: He's the cream of the crop, good gauge for me",
+      "published_at": "2026-12-11T13:15:18.000Z",
+      "observed_at": "2026-12-11T13:20:21.640Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN",
+        "NYJ"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
