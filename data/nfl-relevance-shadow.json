@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/cincinnati-bengals-vs-washington-commanders-nfl-takeaways-november-23-2026",
-      "source_name": "FOX Sports",
-      "headline": "Jayden Daniels Gets The Better Of Joe Burrow: 3 Takeaways From The Commanders' Win",
-      "published_at": "2026-11-24T04:52:43.000Z",
-      "observed_at": "2026-11-24T05:00:28.283Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-12",
       "source_name": "FOX Sports",
       "headline": "2026 NFL Power Rankings Week 12: Are The Giants Finally A Top-10 Team?",
@@ -41901,6 +41879,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-patricia-resigns-as-ohio-states-defensive-coordinator",
+      "source_name": "Pro Football Talk",
+      "headline": "Matt Patricia resigns as Ohio State's defensive coordinator",
+      "published_at": "2026-12-11T15:39:08.000Z",
+      "observed_at": "2026-12-11T15:50:23.505Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "live_game_state",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
