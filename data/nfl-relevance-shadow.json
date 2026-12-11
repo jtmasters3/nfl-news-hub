@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-scars-from-our-late-game-losses-run-deep-glad-jayden-daniels-won-it-for-us",
-      "source_name": "Pro Football Talk",
-      "headline": "Dan Quinn: Scars from our late-game losses run deep, glad Jayden Daniels won it for us",
-      "published_at": "2026-11-24T09:18:11.000Z",
-      "observed_at": "2026-11-24T09:20:28.681Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-passed-for-146-yards-in-fourth-quarter-after-totaling-143-in-first-three",
-      "source_name": "Pro Football Talk",
-      "headline": "Jayden Daniels passed for 146 yards in fourth quarter after totaling 143 in first three",
-      "published_at": "2026-11-24T10:02:45.000Z",
-      "observed_at": "2026-11-24T10:10:19.038Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/uncalled-illegal-formation-if-there-was-one-wouldnt-have-resulted-in-10-second-runoff",
       "source_name": "Pro Football Talk",
       "headline": "Uncalled illegal formation (if there was one) wouldn't have resulted in 10-second runoff",
@@ -41893,6 +41850,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Friday, Dec. 11",
+      "published_at": "2026-12-11T04:31:24.000Z",
+      "observed_at": "2026-12-11T16:40:22.916Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-jake-moody-agree-to-two-year-extension",
+      "source_name": "Pro Football Talk",
+      "headline": "Falcons, Jake Moody agree to two-year extension",
+      "published_at": "2026-12-11T16:34:16.000Z",
+      "observed_at": "2026-12-11T16:40:22.916Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
