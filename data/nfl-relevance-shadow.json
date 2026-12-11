@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/cowboys-believe-dak-prescott-is-playing-the-best-of-his-career-will-it-be-enough",
-      "source_name": "NFL.com",
-      "headline": "Cowboys believe Dak Prescott is playing the best of his career. Will it be enough?",
-      "published_at": "2026-11-24T11:31:06.000Z",
-      "observed_at": "2026-11-24T16:20:20.151Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gauntlet-over-vikings-have-five-of-their-last-seven-games-at-home",
       "source_name": "Pro Football Talk",
       "headline": "Gauntlet over, Vikings have five of their last seven games at home",
@@ -41904,6 +41883,26 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lsu-te-treydez-green-declares-for-the-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "LSU TE Trey'Dez Green declares for the draft",
+      "published_at": "2026-12-11T19:40:14.000Z",
+      "observed_at": "2026-12-11T19:50:20.252Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
