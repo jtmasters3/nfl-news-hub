@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/uncalled-illegal-formation-if-there-was-one-wouldnt-have-resulted-in-10-second-runoff",
-      "source_name": "Pro Football Talk",
-      "headline": "Uncalled illegal formation (if there was one) wouldn't have resulted in 10-second runoff",
-      "published_at": "2026-11-24T10:54:38.000Z",
-      "observed_at": "2026-11-24T11:10:18.702Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lights-went-out-on-monday-night-because-routine-maintenance-schedule-wasnt-changed",
-      "source_name": "Pro Football Talk",
-      "headline": "Lights went out on Monday night because routine maintenance schedule wasn't changed",
-      "published_at": "2026-11-24T11:22:08.000Z",
-      "observed_at": "2026-11-24T11:30:22.521Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jamarr-chase-losing-when-you-know-youre-better-is-the-worst",
       "source_name": "Pro Football Talk",
       "headline": "Ja'Marr Chase: Losing when you know you're better is the worst",
@@ -41885,6 +41847,49 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-names-pat-freiermuth-their-community-mvp-for-week-14",
+      "source_name": "Pro Football Talk",
+      "headline": "NFLPA names Pat Freiermuth their Community MVP for Week 14",
+      "published_at": "2026-12-11T17:07:16.000Z",
+      "observed_at": "2026-12-11T17:10:17.894Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nflpa"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-will-practice-on-friday",
+      "source_name": "Pro Football Talk",
+      "headline": "Jahmyr Gibbs will practice on Friday",
+      "published_at": "2026-12-11T16:57:47.000Z",
+      "observed_at": "2026-12-11T17:10:17.894Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
