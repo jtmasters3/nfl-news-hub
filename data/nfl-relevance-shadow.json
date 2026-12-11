@@ -2,47 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-12",
-      "source_name": "FOX Sports",
-      "headline": "2026 NFL Power Rankings Week 12: Are The Giants Finally A Top-10 Team?",
-      "published_at": "2026-11-24T04:49:53.000Z",
-      "observed_at": "2026-11-24T05:00:28.283Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "JAX",
-        "MIN",
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-11-all-stars-dak-prescott-ceedee-lamb-cowboys-travis-kelce-chiefs-jeffery-simmons-bears",
-      "source_name": "FOX Sports",
-      "headline": "NFL Week 11 All-Stars: Dak Prescott Or Patrick Mahomes? Rookies Make An Impact",
-      "published_at": "2026-11-24T05:05:14.000Z",
-      "observed_at": "2026-11-24T05:20:21.911Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50580514/jayden-daniels-delivers-another-late-game-drive-commanders-win-vs-bengals-mnf",
       "source_name": "ESPN",
       "headline": "'I live for these moments': QB Daniels again delivers in clutch for Commanders",
@@ -41896,6 +41855,49 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-goes-for-first-career-win-in-cincinnati-the-only-team-he-hasnt-beaten-on-the-road",
+      "source_name": "Pro Football Talk",
+      "headline": "Andy Reid goes for first career win in Cincinnati, the only team he hasn't beaten on the road",
+      "published_at": "2026-12-11T15:55:51.000Z",
+      "observed_at": "2026-12-11T16:00:24.465Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-win-improves-nfc-norths-record-against-the-rest-of-the-nfl-to-29-6",
+      "source_name": "Pro Football Talk",
+      "headline": "Vikings' win improves NFC North's record against the rest of the NFL to 29-6",
+      "published_at": "2026-12-11T15:51:45.000Z",
+      "observed_at": "2026-12-11T16:00:24.465Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
