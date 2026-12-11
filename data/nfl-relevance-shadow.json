@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/steelers-dk-metcalf-not-expected-to-be-suspended-after-ejection-wr-subject-to-fines",
-      "source_name": "NFL.com",
-      "headline": "NFL Network: Steelers' DK Metcalf not expected to be suspended after ejection; WR subject to fines",
-      "published_at": "2026-11-23T09:29:24.000Z",
-      "observed_at": "2026-11-23T21:40:26.121Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI",
-        "PIT"
-      ],
-      "detected_category": "suspension",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/49ers-gm-john-lynch-has-agreed-to-a-longterm-contract-extension-ap-source-says",
       "source_name": "FOX Sports",
       "headline": "49ers Lock In GM John Lynch With Multiyear Contract Extension",
@@ -41890,6 +41868,27 @@
         "NE"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-take-7-3-lead-in-third-quarter",
+      "source_name": "Pro Football Talk",
+      "headline": "Vikings take 7-3 lead in third quarter",
+      "published_at": "2026-12-11T03:16:28.000Z",
+      "observed_at": "2026-12-11T03:20:17.679Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "live_game_state",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
