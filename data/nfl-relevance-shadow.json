@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-lions-is-first-thanksgiving-game-ever-with-both-teams-on-5-game-winning-streaks",
-      "source_name": "Pro Football Talk",
-      "headline": "Bears-Lions is first Thanksgiving game ever with both teams on 5+ game winning streaks",
-      "published_at": "2026-11-25T09:43:53.000Z",
-      "observed_at": "2026-11-25T09:50:24.746Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/move-to-bench-aaron-rodgers-reportedly-was-coachs-decision",
       "source_name": "Pro Football Talk",
       "headline": "Move to bench Aaron Rodgers reportedly was \"coach's decision\"",
@@ -41921,6 +41899,29 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-wr-luke-mccaffrey-on-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Commanders put WR Luke McCaffrey on injured reserve",
+      "published_at": "2026-12-12T21:09:18.000Z",
+      "observed_at": "2026-12-12T21:20:18.347Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "WAS"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
