@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-took-his-usual-practice-reps-on-tuesday-did-his-usual-midweek-press-conference",
-      "source_name": "Pro Football Talk",
-      "headline": "Aaron Rodgers took his usual practice reps on Tuesday, did his usual midweek press conference",
-      "published_at": "2026-11-25T11:28:13.000Z",
-      "observed_at": "2026-11-25T11:40:16.905Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-dandre-swift-doesnt-need-to-regain-trust-after-fumble",
       "source_name": "Pro Football Talk",
       "headline": "Ben Johnson: D'Andre Swift doesn't need to regain trust after fumble",
@@ -41932,6 +41911,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/homecoming-kalamazoo-brian-kelly-returns-his-roots-lead-western-michigan",
+      "source_name": "FOX Sports",
+      "headline": "Homecoming In Kalamazoo: Brian Kelly Returns To His Roots To Lead Western Michigan",
+      "published_at": "2026-12-12T22:58:37.000Z",
+      "observed_at": "2026-12-12T23:30:22.743Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
       ]
     }
   ]
