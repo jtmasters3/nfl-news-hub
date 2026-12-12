@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-benched-steelers-broncos",
-      "source_name": "FOX Sports",
-      "headline": "A Steelers Shocker: Aaron Rodgers Benched By Pittsburgh, Will Be Inactive vs. Broncos",
-      "published_at": "2026-11-25T04:36:13.000Z",
-      "observed_at": "2026-11-25T04:50:19.031Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-face-quick-pivot-to-preparing-for-mason-rudolph-on-friday",
       "source_name": "Pro Football Talk",
       "headline": "Broncos face quick pivot to preparing for Mason Rudolph on Friday",
@@ -41927,6 +41905,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matt-patricia-eyes-a-return-to-the-nfl",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Matt Patricia eyes a return to the NFL",
+      "published_at": "2026-12-12T20:49:26.000Z",
+      "observed_at": "2026-12-12T21:00:25.029Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
