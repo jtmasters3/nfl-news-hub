@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/player-turned-doctor-laurent-duvernay-tardif-is-working-with-the-chiefs-medical-staff",
-      "source_name": "Pro Football Talk",
-      "headline": "Player-turned-doctor Laurent Duvernay-Tardif is working with the Chiefs' medical staff",
-      "published_at": "2026-11-24T21:55:32.000Z",
-      "observed_at": "2026-11-24T22:10:26.662Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-week-12-2026-season",
       "source_name": "NFL.com",
       "headline": "NFL playoff picture: Postseason probabilities entering Week 12 of the 2026 season",
@@ -41925,6 +41904,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-has-indeed-disappeared-for-now",
+      "source_name": "Pro Football Talk",
+      "headline": "Aaron Rodgers has indeed disappeared, for now",
+      "published_at": "2026-12-12T13:28:52.000Z",
+      "observed_at": "2026-12-12T13:40:18.756Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
