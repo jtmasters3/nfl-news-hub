@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-week-12-2026-season",
-      "source_name": "NFL.com",
-      "headline": "NFL playoff picture: Postseason probabilities entering Week 12 of the 2026 season",
-      "published_at": "2026-11-24T10:28:41.000Z",
-      "observed_at": "2026-11-24T22:30:32.616Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-will-visit-commanders",
       "source_name": "Pro Football Talk",
       "headline": "Brandon Aiyuk will visit Commanders",
@@ -41921,6 +41904,26 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/oklahoma-state-qb-drew-mestemaker-announces-intention-to-enter-2027-nfl-draft",
+      "source_name": "NFL.com",
+      "headline": "Oklahoma State QB Drew Mestemaker announces intention to enter 2027 NFL Draft",
+      "published_at": "2026-12-12T01:51:00.000Z",
+      "observed_at": "2026-12-12T14:10:18.727Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
