@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/move-to-bench-aaron-rodgers-reportedly-was-coachs-decision",
-      "source_name": "Pro Football Talk",
-      "headline": "Move to bench Aaron Rodgers reportedly was \"coach's decision\"",
-      "published_at": "2026-11-25T11:03:32.000Z",
-      "observed_at": "2026-11-25T11:10:19.433Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-numbers-this-year-are-similar-to-mason-rudolphs-career-with-the-steelers",
       "source_name": "Pro Football Talk",
       "headline": "Aaron Rodgers' numbers this year are similar to Mason Rudolph's career with the Steelers",
@@ -41922,6 +41905,27 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "phrase_practice_squad"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-place-lt-penei-sewell-lb-joe-bachie-on-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Lions place LT Penei Sewell, LB Joe Bachie on injured reserve",
+      "published_at": "2026-12-12T21:26:31.000Z",
+      "observed_at": "2026-12-12T21:30:20.908Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
