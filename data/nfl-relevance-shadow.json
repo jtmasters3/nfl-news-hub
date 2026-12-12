@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-bench-aaron-rodgers-for-mason-rudolph",
-      "source_name": "Pro Football Talk",
-      "headline": "Steelers bench Aaron Rodgers for Mason Rudolph",
-      "published_at": "2026-11-25T04:27:45.000Z",
-      "observed_at": "2026-11-25T04:30:22.026Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-benched-steelers-broncos",
       "source_name": "FOX Sports",
       "headline": "A Steelers Shocker: Aaron Rodgers Benched By Pittsburgh, Will Be Inactive vs. Broncos",
@@ -41920,6 +41899,30 @@
       "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-elevate-te-harrison-bryant-rb-davon-booth",
+      "source_name": "Pro Football Talk",
+      "headline": "Colts elevate TE Harrison Bryant, RB Davon Booth",
+      "published_at": "2026-12-12T20:34:56.000Z",
+      "observed_at": "2026-12-12T20:50:17.093Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND",
+        "PHI"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
