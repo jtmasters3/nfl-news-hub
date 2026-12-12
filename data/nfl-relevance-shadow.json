@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-giants-boosts-late-sunday-window-to-more-than-26-million",
-      "source_name": "Pro Football Talk",
-      "headline": "Jaguars-Giants boosts late Sunday window to more than 26 million",
-      "published_at": "2026-11-25T00:29:22.000Z",
-      "observed_at": "2026-11-25T00:40:20.388Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-nfl-youtube-are-negotiating-a-three-game-package-for-2027",
       "source_name": "Pro Football Talk",
       "headline": "Report: NFL, YouTube are negotiating a three-game package for 2027",
@@ -41927,6 +41905,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-12",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Saturday, Dec. 12",
+      "published_at": "2026-12-12T05:01:31.000Z",
+      "observed_at": "2026-12-12T17:20:18.723Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
