@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50574387/puka-nacua-injury-last-season-los-angeles-rams-week-12",
-      "source_name": "ESPN",
-      "headline": "Has Puka Nacua played his final snaps in a Rams uniform?",
-      "published_at": "2026-11-25T13:06:43.000Z",
-      "observed_at": "2026-11-25T14:10:26.252Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
       "source_name": "ESPN",
       "headline": "Guide to the NFL's Thanksgiving schedule: Matchup previews, predictions, picks and nuggets",
@@ -41912,6 +41890,23 @@
       "headline": "Jeremiah Smith wins the 2026 Heisman Trophy",
       "published_at": "2026-12-13T01:40:00.000Z",
       "observed_at": "2026-12-13T01:50:23.493Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/first-two-parts-of-quarterback-of-the-future-are-up",
+      "source_name": "Pro Football Talk",
+      "headline": "First two parts of Quarterback of the Future are up",
+      "published_at": "2026-12-13T02:13:28.000Z",
+      "observed_at": "2026-12-13T02:20:22.383Z",
       "decision": "keep",
       "classification": "ambiguous",
       "confidence": "low",
