@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50582759/micah-parsons-packers-acl-return-snap-count-rams",
-      "source_name": "ESPN",
-      "headline": "How will Packers use Micah Parsons in return from torn ACL?",
-      "published_at": "2026-11-25T13:06:43.000Z",
-      "observed_at": "2026-11-25T14:10:26.252Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50574387/puka-nacua-injury-last-season-los-angeles-rams-week-12",
       "source_name": "ESPN",
       "headline": "Has Puka Nacua played his final snaps in a Rams uniform?",
@@ -41925,6 +41904,23 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy",
+      "source_name": "Pro Football Talk",
+      "headline": "Jeremiah Smith wins the 2026 Heisman Trophy",
+      "published_at": "2026-12-13T01:40:00.000Z",
+      "observed_at": "2026-12-13T01:50:23.493Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
