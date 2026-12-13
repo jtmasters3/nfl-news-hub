@@ -2,70 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/la-semana-12-empieza-en-miercoles",
-      "source_name": "NFL.com",
-      "headline": "La semana 12 empieza en miércoles",
-      "published_at": "2026-11-24T10:22:28.000Z",
-      "observed_at": "2026-11-25T21:50:18.117Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-interview-mike-mccarthy-steelers-packers",
-      "source_name": "FOX Sports",
-      "headline": "Greg Jennings: 'Distasteful' Aaron Rodgers Mike McCarthy Comments Not Surprising",
-      "published_at": "2026-11-25T21:48:14.000Z",
-      "observed_at": "2026-11-25T21:50:18.117Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/steelers-teammates-react-aaron-rodgers-blasts-mike-mccarthy",
-      "source_name": "FOX Sports",
-      "headline": "Steelers Teammates React After Aaron Rodgers Blasts Mike McCarthy",
-      "published_at": "2026-11-25T21:41:56.000Z",
-      "observed_at": "2026-11-25T21:50:18.117Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-release-aaron-rodgers",
       "source_name": "Pro Football Talk",
       "headline": "Steelers release Aaron Rodgers",
@@ -41922,6 +41858,67 @@
         "TB"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
+      "source_name": "NFL.com",
+      "headline": "2026 NFL season, Week 14: What We Learned from Sunday's games",
+      "published_at": "2026-12-13T09:44:29.000Z",
+      "observed_at": "2026-12-13T21:50:19.695Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-bad-beat-patrick-mahomes-late-fumble-dooms-under-bettors",
+      "source_name": "FOX Sports",
+      "headline": "Bad Beat In Chiefs At Bengals: Patrick Mahomes' Late Fumble Dooms Under Bettors",
+      "published_at": "2026-12-13T21:47:05.000Z",
+      "observed_at": "2026-12-13T21:50:19.695Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-block-punt-take-7-0-lead-on-giants",
+      "source_name": "Pro Football Talk",
+      "headline": "Seahawks block punt, take 7-0 lead on Giants",
+      "published_at": "2026-12-13T21:43:15.000Z",
+      "observed_at": "2026-12-13T21:50:19.695Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "SEA"
+      ],
+      "detected_category": "live_game_state",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
