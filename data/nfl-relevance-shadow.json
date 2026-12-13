@@ -2,90 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-picks-week-12-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 12 picks: Upset and score predictions, matchup breakdowns for every game",
-      "published_at": "2026-11-25T08:32:27.000Z",
-      "observed_at": "2026-11-25T20:40:32.396Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB",
-        "LAR",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/pittsburgh-steelers-aaron-rodgers-release-pat-mcafee-show-mike-mccarthy-snoring",
-      "source_name": "FOX Sports",
-      "headline": "Steelers Reportedly Release Aaron Rodgers Following Shocking Interview",
-      "published_at": "2026-11-25T20:22:33.000Z",
-      "observed_at": "2026-11-25T20:40:32.396Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-freiermuth-aaron-rodgers-said-what-he-said-im-focused-on-denver",
-      "source_name": "Pro Football Talk",
-      "headline": "Pat Freiermuth: Aaron Rodgers said what he said, I'm focused on Denver",
-      "published_at": "2026-11-25T20:40:57.000Z",
-      "observed_at": "2026-11-25T20:50:21.479Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "PIT"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-qb-rankings-index-week-12-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "NFL QB rankings, Week 12: Brock Purdy retakes throne; Jayden Daniels hits season high",
-      "published_at": "2026-11-25T08:53:00.000Z",
-      "observed_at": "2026-11-25T21:00:29.177Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-dj-wonnum-chuck-clark-as-questionable-for-thursday",
       "source_name": "Pro Football Talk",
       "headline": "Lions list DJ Wonnum, Chuck Clark as questionable for Thursday",
@@ -41912,6 +41828,94 @@
       "detected_teams": [
         "IND",
         "PHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50771663/lions-safety-clark-ejected-throwing-punches",
+      "source_name": "ESPN",
+      "headline": "Lions' Clark ejected for throwing punches, then flips birds, chair",
+      "published_at": "2026-12-13T20:23:50.000Z",
+      "observed_at": "2026-12-13T21:10:23.629Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "TEN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50771895/bears-lb-devin-bush-carted-field-knee-injury",
+      "source_name": "ESPN",
+      "headline": "Bears LB Bush carted off field against Dolphins with knee injury",
+      "published_at": "2026-12-13T20:23:50.000Z",
+      "observed_at": "2026-12-13T21:10:23.629Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "MIA"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50771582/browns-denzel-boston-concussion-ruled-vs-falcons",
+      "source_name": "ESPN",
+      "headline": "Browns rookie WR Boston exits vs. Falcons with concussion",
+      "published_at": "2026-12-13T20:23:50.000Z",
+      "observed_at": "2026-12-13T21:10:23.629Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "CLE"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-browns-roll-to-27-13-victory-over-falcons",
+      "source_name": "Pro Football Talk",
+      "headline": "Shedeur Sanders, Browns roll to 27-13 victory over Falcons",
+      "published_at": "2026-12-13T21:06:47.000Z",
+      "observed_at": "2026-12-13T21:10:23.629Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "CLE"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
