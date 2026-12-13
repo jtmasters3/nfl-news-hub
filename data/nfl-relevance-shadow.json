@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50582929/week-12-buzz-fantasy-predictions-graziano-fowler-2026",
-      "source_name": "ESPN",
-      "headline": "Latest Week 12 buzz: Fits for Daniel Jones, Brandon Aiyuk? Still no head coach changes?",
-      "published_at": "2026-11-25T12:29:32.000Z",
-      "observed_at": "2026-11-25T14:10:26.252Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50582759/micah-parsons-packers-acl-return-snap-count-rams",
       "source_name": "ESPN",
       "headline": "How will Packers use Micah Parsons in return from torn ACL?",
@@ -41923,6 +41906,25 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/ohio-state-s-jeremiah-smith-becomes-fifth-true-wide-receiver-to-win-heisman-trophy",
+      "source_name": "NFL.com",
+      "headline": "Ohio State's Jeremiah Smith becomes fifth true wide receiver to win Heisman Trophy",
+      "published_at": "2026-12-13T01:33:22.000Z",
+      "observed_at": "2026-12-13T01:40:18.954Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
       ]
     }
   ]
