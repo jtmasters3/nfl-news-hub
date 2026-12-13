@@ -2,65 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyler-murray-listed-as-limited-in-vikings-practice",
-      "source_name": "Pro Football Talk",
-      "headline": "Kyler Murray listed as limited in Vikings practice",
-      "published_at": "2026-11-25T22:55:45.000Z",
-      "observed_at": "2026-11-25T23:00:30.329Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-how-to-watch-week-12-nfl-games-schedule-thanksgiving-game-details-and-more",
-      "source_name": "NFL.com",
-      "headline": "NFL+: How to watch Week 12 NFL games, schedule, Thanksgiving game details, and more",
-      "published_at": "2026-11-25T11:31:48.000Z",
-      "observed_at": "2026-11-25T23:40:19.416Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-officially-put-jk-dobbins-on-suspended-list",
-      "source_name": "Pro Football Talk",
-      "headline": "Broncos officially put JK Dobbins on suspended list",
-      "published_at": "2026-11-25T23:34:33.000Z",
-      "observed_at": "2026-11-25T23:40:19.416Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "suspension",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sam-darnold-fully-participates-in-seahawks-practice",
       "source_name": "Pro Football Talk",
       "headline": "Sam Darnold fully participates in Seahawks practice",
@@ -41926,6 +41867,73 @@
         "SEA"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50774410/eagles-players-throw-support-glue-nick-sirianni",
+      "source_name": "ESPN",
+      "headline": "Eagles players throw support behind 'glue' Sirianni after shutout loss to Colts",
+      "published_at": "2026-12-13T23:11:46.000Z",
+      "observed_at": "2026-12-13T23:30:31.379Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND",
+        "PHI"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50774125/qb-andy-dalton-remain-starter-falcons",
+      "source_name": "ESPN",
+      "headline": "Dalton to remain QB1 for Falcons despite loss, another playoff-less year",
+      "published_at": "2026-12-13T23:11:46.000Z",
+      "observed_at": "2026-12-13T23:30:31.379Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50773100/week-14-nfl-trolls",
+      "source_name": "ESPN",
+      "headline": "😈 Colts turn Philly-themed jabs into the best of NFL Week 14's trolls",
+      "published_at": "2026-12-13T23:11:46.000Z",
+      "observed_at": "2026-12-13T23:30:31.379Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "IND",
+        "PHI"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
