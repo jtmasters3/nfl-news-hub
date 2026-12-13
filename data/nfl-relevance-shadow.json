@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50582822/thanksgiving-games-picks-schedule-fantasy-odds-2026",
-      "source_name": "ESPN",
-      "headline": "Guide to the NFL's Thanksgiving schedule: Matchup previews, predictions, picks and nuggets",
-      "published_at": "2026-11-25T13:13:47.000Z",
-      "observed_at": "2026-11-25T14:10:26.252Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50583319/joe-milton-build-momentum-thanksgiving-start-dallas-cowboys",
       "source_name": "ESPN",
       "headline": "From practice squad to prime time: A look at Joe Milton's big chance on Thanksgiving",
@@ -41916,6 +41899,26 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/oklahoma-states-drew-mestemaker-the-top-projected-quarterback-declares-for-the-nfl-draft",
+      "source_name": "FOX Sports",
+      "headline": "The Race For No. 1 Begins: Oklahoma State QB Drew Mestemaker Declares For NFL Draft",
+      "published_at": "2026-12-13T03:11:03.000Z",
+      "observed_at": "2026-12-13T03:20:26.961Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
