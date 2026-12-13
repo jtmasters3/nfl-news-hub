@@ -2,83 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/the-commanders-defense-was-like-a-new-language-they-re-getting-more-fluent",
-      "source_name": "NFL.com",
-      "headline": "The Commanders defense was like a new language. They're getting more fluent",
-      "published_at": "2026-11-25T11:16:07.000Z",
-      "observed_at": "2026-11-25T16:50:25.913Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-nov-25",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Chiefs RB Kenneth Walker III (groin) to miss Thanksgiving game vs. Bills",
-      "published_at": "2026-11-25T04:47:29.000Z",
-      "observed_at": "2026-11-25T17:00:27.522Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50588158/facts-feelings-fantasy-advice-week-12",
-      "source_name": "ESPN",
-      "headline": "Facts vs. Feelings: The facts you need to feel right about your flex decisions",
-      "published_at": "2026-11-25T16:08:23.000Z",
-      "observed_at": "2026-11-25T17:10:27.425Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50572372/fantasy-playbook-projections-lineup-locks-week-12-shadow",
-      "source_name": "ESPN",
-      "headline": "The Playbook: Shadow Reports, lineup locks and projected scores for Week 12",
-      "published_at": "2026-11-25T16:08:23.000Z",
-      "observed_at": "2026-11-25T17:10:27.425Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/players-of-the-week-2026-week-11-brock-purdy-jonah-coleman",
       "source_name": "NFL.com",
       "headline": "Niners QB Brock Purdy, Broncos RB Jonah Coleman highlight Players of the Week",
@@ -41932,6 +41855,93 @@
         "MIA"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams",
+      "source_name": "ESPN",
+      "headline": "Sources: NFL teams eyeing Tomlin face uncertainty over his Steelers contract",
+      "published_at": "2026-12-13T13:02:55.000Z",
+      "observed_at": "2026-12-13T15:50:28.674Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50756564/new-england-patriots-notebook-playoff-spot",
+      "source_name": "ESPN",
+      "headline": "Patriots face uphill battle to secure wild-card playoff spot with Chiefs on deck",
+      "published_at": "2026-12-13T12:51:38.000Z",
+      "observed_at": "2026-12-13T15:50:28.674Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50672064/nfl-week-14-odds-bills-packers-betting-preview-props",
+      "source_name": "ESPN",
+      "headline": "Bills-Packers betting tips for 'Sunday Night Football'",
+      "published_at": "2026-12-13T15:18:12.000Z",
+      "observed_at": "2026-12-13T15:50:28.674Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "GB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/rams-qb-matthew-stafford-ucl-sprain-right-elbow-may-need-surgery",
+      "source_name": "NFL.com",
+      "headline": "NFL Network: Matthew Stafford playing through UCL sprain in right elbow, may need surgery",
+      "published_at": "2026-12-13T03:44:04.000Z",
+      "observed_at": "2026-12-13T15:50:28.674Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
