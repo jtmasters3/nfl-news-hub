@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/aaron-rodgers-aftermath-why-steelers-benched-qb-what-s-next-under-center-and-more",
-      "source_name": "NFL.com",
-      "headline": "Aaron Rodgers aftermath: Why Steelers benched QB, what's next under center and more",
-      "published_at": "2026-11-25T02:25:46.000Z",
-      "observed_at": "2026-11-25T14:40:19.224Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/former-lions-owner-martha-firestone-ford-dies",
       "source_name": "FOX Sports",
       "headline": "Former Detroit Lions Owner Martha Firestone Ford Dies at 101",
@@ -41916,6 +41895,23 @@
       "confidence": "low",
       "detected_teams": [],
       "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-matthew-stafford-is-playing-through-a-ucl-sprain-may-need-surgery-after-season",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Matthew Stafford is playing through a UCL sprain, may need surgery after season",
+      "published_at": "2026-12-13T12:31:22.000Z",
+      "observed_at": "2026-12-13T12:40:28.463Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
       "nfl_evidence": [],
       "non_nfl_evidence": [],
       "reason_codes": [
