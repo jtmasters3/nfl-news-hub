@@ -2,92 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-designate-lb-thomas-incoom-for-return-from-ir",
-      "source_name": "Pro Football Talk",
-      "headline": "Panthers designate LB Thomas Incoom for return from IR",
-      "published_at": "2026-11-25T17:45:36.000Z",
-      "observed_at": "2026-11-25T17:50:20.348Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/quinyon-mitchell-has-no-injury-designation-for-thanksgiving",
-      "source_name": "Pro Football Talk",
-      "headline": "Quinyon Mitchell has no injury designation for Thanksgiving",
-      "published_at": "2026-11-25T17:50:04.000Z",
-      "observed_at": "2026-11-25T18:00:26.088Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "PHI"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-thanksgiving-2026-why-every-team-is-thankful",
-      "source_name": "FOX Sports",
-      "headline": "What Every NFL Team Has To Be Thankful For In 2026",
-      "published_at": "2026-11-25T17:58:35.000Z",
-      "observed_at": "2026-11-25T18:10:22.446Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-sign-cb-corey-thornton-off-of-the-panthers-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Titans sign CB Corey Thornton off of the Panthers practice squad",
-      "published_at": "2026-11-25T18:06:29.000Z",
-      "observed_at": "2026-11-25T18:10:22.446Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "TEN"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-finishes-visit-with-commanders-but-decision-is-not-expected-on-wednesday",
       "source_name": "Pro Football Talk",
       "headline": "Brandon Aiyuk finishes visit with Commanders, but decision is not expected on Wednesday",
@@ -41937,6 +41851,79 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/tom-brady-patrick-mahomes-dominant-return-from-torn-acl-deadpooled-nfl",
+      "source_name": "FOX Sports",
+      "headline": "Tom Brady On Mahomes' Dominant Return From Torn ACL: 'He’s Deadpooled The NFL'",
+      "published_at": "2026-12-13T18:39:55.000Z",
+      "observed_at": "2026-12-13T18:50:18.562Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/what-nfl-gms-saying-about-jeremiah-smith-after-heisman-win-jay-glazer",
+      "source_name": "FOX Sports",
+      "headline": "Jay Glazer Reveals What NFL GMs Say About Jeremiah Smith After Heisman Win",
+      "published_at": "2026-12-13T18:12:21.000Z",
+      "observed_at": "2026-12-13T18:50:18.562Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-pat-bryant-put-broncos-up-7-3",
+      "source_name": "Pro Football Talk",
+      "headline": "Bo Nix, Pat Bryant put Broncos up 7-3",
+      "published_at": "2026-12-13T18:40:54.000Z",
+      "observed_at": "2026-12-13T18:50:18.562Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN",
+        "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-bad-drop-jameson-williams-catches-deep-pass-to-set-up-1-yard-td",
+      "source_name": "Pro Football Talk",
+      "headline": "After bad drop, Jameson Williams catches deep pass to set up 1-yard TD",
+      "published_at": "2026-12-13T18:36:57.000Z",
+      "observed_at": "2026-12-13T18:50:18.562Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
