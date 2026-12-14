@@ -2,94 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-cut-lions-lead-to-19-17-on-kyle-monangais-second-td",
-      "source_name": "Pro Football Talk",
-      "headline": "Bears cut Lions lead to 19-17 on Kyle Monangai's second TD",
-      "published_at": "2026-11-26T20:12:41.000Z",
-      "observed_at": "2026-11-26T20:20:33.890Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-cowboys-inactives-set-for-thanksgiving",
-      "source_name": "Pro Football Talk",
-      "headline": "Eagles-Cowboys inactives set for Thanksgiving",
-      "published_at": "2026-11-26T20:26:02.000Z",
-      "observed_at": "2026-11-26T20:30:22.423Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-scores-again-lions-lead-26-17",
-      "source_name": "Pro Football Talk",
-      "headline": "Jahmyr Gibbs scores again, Lions lead 26-17",
-      "published_at": "2026-11-26T20:23:19.000Z",
-      "observed_at": "2026-11-26T20:30:22.423Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-back-within-26-24-on-dandre-swift-td-run",
-      "source_name": "Pro Football Talk",
-      "headline": "Bears back within 26-24 on D'Andre Swift TD run",
-      "published_at": "2026-11-26T20:31:38.000Z",
-      "observed_at": "2026-11-26T20:40:19.322Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-remains-out-of-cardinals-practice",
       "source_name": "Pro Football Talk",
       "headline": "Carson Beck remains out of Cardinals practice",
@@ -41945,6 +41857,83 @@
         "PHI"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/how-it-unraveled-for-the-giants-a-blocked-punt-six-sacks-and-a-shrinking-nfc-east-lead",
+      "source_name": "NFL.com",
+      "headline": "How it unraveled for the Giants: A blocked punt, six sacks and a shrinking NFC East lead",
+      "published_at": "2026-12-14T10:31:04.000Z",
+      "observed_at": "2026-12-14T13:50:19.185Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/this-rookie-kicker-is-winning-games-with-his-leg-he-s-going-viral-because-of-his-mind",
+      "source_name": "NFL.com",
+      "headline": "This rookie kicker is winning games with his leg. He's going viral because of his mind",
+      "published_at": "2026-12-14T10:31:04.000Z",
+      "observed_at": "2026-12-14T13:50:19.185Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/shedeur-sanders-kevin-stefanski-and-the-complicated-world-of-developing-qbs",
+      "source_name": "NFL.com",
+      "headline": "Shedeur Sanders, Kevin Stefanski and the complicated world of developing QBs",
+      "published_at": "2026-12-14T10:16:04.000Z",
+      "observed_at": "2026-12-14T13:50:19.185Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-im-not-getting-into-hypotheticals-about-my-elbow",
+      "source_name": "Pro Football Talk",
+      "headline": "Matthew Stafford: I'm not getting into hypotheticals about my elbow",
+      "published_at": "2026-12-14T13:40:37.000Z",
+      "observed_at": "2026-12-14T13:50:19.185Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR",
+        "SF"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
