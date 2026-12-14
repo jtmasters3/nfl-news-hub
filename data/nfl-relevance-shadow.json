@@ -2,90 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-network-aaron-rodgers-clears-waivers-now-a-free-agent-after-stunning-release-from-steelers",
-      "source_name": "NFL.com",
-      "headline": "NFL Network: Aaron Rodgers clears waivers, now a free agent after stunning release from Steelers",
-      "published_at": "2026-11-26T09:33:29.000Z",
-      "observed_at": "2026-11-26T21:40:18.475Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-stun-lions-on-late-rome-odunze-td",
-      "source_name": "Pro Football Talk",
-      "headline": "Bears stun Lions on late Rome Odunze TD",
-      "published_at": "2026-11-26T21:41:14.000Z",
-      "observed_at": "2026-11-26T21:50:20.014Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-clears-waivers",
-      "source_name": "Pro Football Talk",
-      "headline": "Aaron Rodgers clears waivers",
-      "published_at": "2026-11-26T21:40:37.000Z",
-      "observed_at": "2026-11-26T21:50:20.014Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/jay-glazer-details-how-aaron-rodgers-steelers-exit-unfolded",
-      "source_name": "FOX Sports",
-      "headline": "Jay Glazer Details How Aaron Rodgers' Steelers Exit Unfolded",
-      "published_at": "2026-11-26T21:59:45.000Z",
-      "observed_at": "2026-11-26T22:00:26.330Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-thanksgiving-takeaways-lions-bears-cowboys-eagles-bills-chiefs",
       "source_name": "FOX Sports",
       "headline": "NFL Thanksgiving Takeaway: Bears And Lions Play Turkey Day Classic",
@@ -41934,6 +41850,89 @@
         "SEA"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14",
+      "source_name": "ESPN",
+      "headline": "Barnwell: Is Jaxon Smith-Njigba having the best wide receiver season in NFL history?",
+      "published_at": "2026-12-14T14:02:20.000Z",
+      "observed_at": "2026-12-14T14:10:28.894Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/the-rams-aren-t-done-after-another-loss-to-the-49ers-but-they-do-feel-stuck",
+      "source_name": "NFL.com",
+      "headline": "The Rams aren't done after another loss to the 49ers, but they do feel stuck",
+      "published_at": "2026-12-14T01:31:05.000Z",
+      "observed_at": "2026-12-14T14:10:28.894Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/the-raiders-believed-they-were-playoff-contenders-a-loss-to-the-chargers-changed-that-view",
+      "source_name": "NFL.com",
+      "headline": "The Raiders believed they were playoff contenders. A loss to the Chargers changed that view",
+      "published_at": "2026-12-14T01:16:06.000Z",
+      "observed_at": "2026-12-14T14:10:28.894Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LV",
+        "LAC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-to-talk-about-kicking-options-after-dominic-zvadas-eighth-missed-field-goal",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants to talk about kicking options after Dominic Zvada's eighth missed field goal",
+      "published_at": "2026-12-14T13:58:22.000Z",
+      "observed_at": "2026-12-14T14:10:28.894Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "SEA"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
