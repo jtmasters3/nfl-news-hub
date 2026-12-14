@@ -2,51 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50597502/henry-concussion-protocol-ravens-expect-play",
-      "source_name": "ESPN",
-      "headline": "RB Henry in concussion protocol but Ravens expect him to play Sunday",
-      "published_at": "2026-11-26T00:46:54.000Z",
-      "observed_at": "2026-11-26T01:30:28.627Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL",
-        "HOU"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50577887/nfl-week-12-uniforms",
-      "source_name": "ESPN",
-      "headline": "Rams and Cowboys top Week 12 uniforms",
-      "published_at": "2026-11-26T00:01:00.000Z",
-      "observed_at": "2026-11-26T01:30:28.627Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "LAC",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-lead-3-0-christian-watson-makes-quick-return-from-thigh-injury",
       "source_name": "Pro Football Talk",
       "headline": "Rams lead 3-0, Christian Watson makes quick return from thigh injury",
@@ -41943,6 +41898,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/rams-49ers-takeaways-matthew-stafford-brock-purdy",
+      "source_name": "FOX Sports",
+      "headline": "San Francisco Runs The West: 3 Takeaways From 49ers' Blowout Win vs. Rams",
+      "published_at": "2026-12-14T00:41:20.000Z",
+      "observed_at": "2026-12-14T01:00:34.262Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-bill-belichick-gets-hired-by-nfl-team-before-hof-vote-hell-be-ineligible",
+      "source_name": "Pro Football Talk",
+      "headline": "If Bill Belichick gets hired by NFL team before HOF vote, he'll be ineligible",
+      "published_at": "2026-12-14T00:58:32.000Z",
+      "observed_at": "2026-12-14T01:00:34.262Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
