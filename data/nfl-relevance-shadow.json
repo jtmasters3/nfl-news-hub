@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/rock-star-joe-milton-iii-leads-eagles-to-stunning-rally-over-cowboys",
-      "source_name": "NFL.com",
-      "headline": "'Rock star' Joe Milton III leads Eagles to stunning rally over Cowboys, his former team",
-      "published_at": "2026-11-27T04:09:47.000Z",
-      "observed_at": "2026-11-27T04:20:17.901Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/joe-milton-tom-brady-eagles-cowboys",
       "source_name": "FOX Sports",
       "headline": "Eagles' Joe Milton Torches Former Team, But He Was Just As Excited To Meet Tom Brady",
@@ -41879,6 +41857,27 @@
         "GB"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-to-waive-dl-christian-barmore",
+      "source_name": "Pro Football Talk",
+      "headline": "Patriots to waive DL Christian Barmore",
+      "published_at": "2026-12-14T18:31:21.000Z",
+      "observed_at": "2026-12-14T18:40:20.073Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
