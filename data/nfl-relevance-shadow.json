@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50511931/bills-chiefs-2017-trade-no-10-pat-mahomes",
-      "source_name": "ESPN",
-      "headline": "Why the Chiefs and Bills can give thanks to 2017 trade that landed Mahomes in K.C.",
-      "published_at": "2026-11-26T12:49:52.000Z",
-      "observed_at": "2026-11-26T13:00:35.570Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "KC"
-      ],
-      "detected_category": "trade",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-our-play-in-second-half-wednesday-night-was-inexcusable",
       "source_name": "Pro Football Talk",
       "headline": "Micah Parsons: Our play in second half Wednesday night was inexcusable",
@@ -41947,6 +41925,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-sets-franchise-record-for-td-passes-packers-lead-23-13-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Josh Allen sets franchise record for TD passes, Packers lead 23-13 at halftime",
+      "published_at": "2026-12-14T03:09:46.000Z",
+      "observed_at": "2026-12-14T03:20:20.214Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB"
+      ],
+      "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
