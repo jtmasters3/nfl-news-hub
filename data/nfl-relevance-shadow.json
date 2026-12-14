@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/week-11-nfl-playoff-bracket-whos-in-whos-out-key-tiebreakers",
-      "source_name": "FOX Sports",
-      "headline": "Week 11 Playoff Picture: AFC & NFC Seeds Entering The Holiday Weekend",
-      "published_at": "2026-11-25T23:54:26.000Z",
-      "observed_at": "2026-11-26T00:00:24.223Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/broncos-adjust-for-post-aaron-rodgers-steelers-ahead-of-friday-s-big-afc-clash",
       "source_name": "NFL.com",
       "headline": "Broncos adjust for post-Aaron Rodgers Steelers ahead of Friday's big AFC clash",
@@ -41931,6 +41914,28 @@
         "DAL",
         "NYG",
         "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-on-sideline-tears-i-never-gave-up-teammates-never-gave-up-on-me",
+      "source_name": "Pro Football Talk",
+      "headline": "Anthony Richardson on sideline tears: I never gave up, teammates never gave up on me",
+      "published_at": "2026-12-13T23:57:07.000Z",
+      "observed_at": "2026-12-14T00:00:25.017Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND",
+        "PHI"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
