@@ -2,69 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/joe-milton-tom-brady-eagles-cowboys",
-      "source_name": "FOX Sports",
-      "headline": "Eagles' Joe Milton Torches Former Team, But He Was Just As Excited To Meet Tom Brady",
-      "published_at": "2026-11-27T03:56:34.000Z",
-      "observed_at": "2026-11-27T04:20:17.901Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "PHI"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/tom-brady-admits-he-wasnt-great-friends-peyton-manning-during-playing-career",
-      "source_name": "FOX Sports",
-      "headline": "Tom Brady Admits He Wasn't Great Friends With Peyton Manning During Playing Career",
-      "published_at": "2026-11-27T04:26:42.000Z",
-      "observed_at": "2026-11-27T04:40:21.812Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-bass-hits-walk-off-57-yard-field-goal-bills-beat-chiefs-13-10",
-      "source_name": "Pro Football Talk",
-      "headline": "Tyler Bass hits walk-off 57-yard field goal, Bills beat Chiefs 13-10",
-      "published_at": "2026-11-27T04:51:59.000Z",
-      "observed_at": "2026-11-27T05:00:25.058Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50608802/tomlin-calls-rodgers-mccarthy-situation-dumpster-fire",
       "source_name": "ESPN",
       "headline": "Tomlin saddened by Rodgers' bitter exit, calls situation 'a dumpster fire'",
@@ -41876,6 +41813,71 @@
       "confidence": "high",
       "detected_teams": [
         "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina",
+      "source_name": "Pro Football Talk",
+      "headline": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
+      "published_at": "2026-12-14T18:59:06.000Z",
+      "observed_at": "2026-12-14T19:00:26.332Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaycee-horn-will-return-to-practice-for-panthers",
+      "source_name": "Pro Football Talk",
+      "headline": "Jaycee Horn will return to practice for Panthers",
+      "published_at": "2026-12-14T18:57:59.000Z",
+      "observed_at": "2026-12-14T19:00:26.332Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/new-jeffrey-epstein-report-elaborates-on-his-relationship-with-steve-tisch",
+      "source_name": "Pro Football Talk",
+      "headline": "New Jeffrey Epstein report elaborates on his relationship with Steve Tisch",
+      "published_at": "2026-12-14T18:50:51.000Z",
+      "observed_at": "2026-12-14T19:00:26.332Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "NYJ"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
