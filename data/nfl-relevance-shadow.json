@@ -2,65 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-community-celebrates-2026-thanksgiving-day-on-social-media",
-      "source_name": "NFL.com",
-      "headline": "NFL community celebrates 2026 Thanksgiving Day on social media",
-      "published_at": "2026-11-26T06:32:52.000Z",
-      "observed_at": "2026-11-26T18:40:17.936Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/steelers-president-art-rooney-ii-supports-mike-mccarthy-blasts-aaron-rodgers",
-      "source_name": "NFL.com",
-      "headline": "Steelers prez Art Rooney II backs Mike McCarthy, criticizes Aaron Rodgers for 'insubordination'",
-      "published_at": "2026-11-26T06:26:47.000Z",
-      "observed_at": "2026-11-26T18:40:17.936Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-goes-to-locker-room-in-the-first-quarter",
-      "source_name": "Pro Football Talk",
-      "headline": "Colston Loveland goes to locker room in the first quarter",
-      "published_at": "2026-11-26T18:36:00.000Z",
-      "observed_at": "2026-11-26T18:40:17.936Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-nov-26",
       "source_name": "NFL.com",
       "headline": "NFL news roundup: Latest league updates from Thursday, Nov. 26",
@@ -41939,6 +41880,71 @@
         "NE"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50771422/jacksonville-jaguars-trevor-lawrence-hype-liam-coen",
+      "source_name": "ESPN",
+      "headline": "Is Trevor Lawrence living up to the hype under Liam Coen? What the Jaguars QB still needs to prove",
+      "published_at": "2026-12-14T12:12:17.000Z",
+      "observed_at": "2026-12-14T12:30:36.232Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50776574/pittsburgh-steelers-patrick-graham-energizing-defense",
+      "source_name": "ESPN",
+      "headline": "Quiet by nature, loud in impact: How Patrick Graham is energizing the Steelers' defense",
+      "published_at": "2026-12-14T12:12:17.000Z",
+      "observed_at": "2026-12-14T12:30:36.232Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX",
+        "PIT"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/eagles-players-still-backing-embattled-nick-sirianni-despite-27-0-loss-to-colts",
+      "source_name": "NFL.com",
+      "headline": "Eagles players still backing embattled Nick Sirianni despite 27-0 loss to Colts",
+      "published_at": "2026-12-14T12:27:03.000Z",
+      "observed_at": "2026-12-14T12:30:36.232Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND",
+        "PHI"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
