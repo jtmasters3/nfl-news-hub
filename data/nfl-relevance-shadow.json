@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/best-thanksgiving-nfl-games-ever-historic-turkey-day-by-the-numbers-2026",
-      "source_name": "NFL.com",
-      "headline": "Best Thanksgiving NFL games ever? Historic Turkey Day by the numbers",
-      "published_at": "2026-11-27T02:56:55.000Z",
-      "observed_at": "2026-11-27T15:00:27.518Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-ertz-people-dont-understand-how-good-devonta-smith-is",
       "source_name": "Pro Football Talk",
       "headline": "Zach Ertz: People don't understand how good DeVonta Smith is",
@@ -41879,6 +41862,30 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "phrase_practice_squad"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-announces-commanders-vikings-colts-bengals-will-be-played-on-saturday-in-week-16",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL announces Commanders-Vikings, Colts-Bengals will be played on Saturday in Week 16",
+      "published_at": "2026-12-14T21:32:00.000Z",
+      "observed_at": "2026-12-14T21:40:19.078Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "IND",
+        "MIN",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
