@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-nfl-thanksgiving-miami-michigan-more-nov-26",
-      "source_name": "FOX Sports",
-      "headline": "How To Bet Today's Best Games: NFL Thanksgiving, Miami-Michigan, More — Nov. 26",
-      "published_at": "2026-11-26T15:40:52.000Z",
-      "observed_at": "2026-11-26T16:00:25.246Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-his-pittsburgh-exit-whats-next-for-aaron-rodgers",
       "source_name": "Pro Football Talk",
       "headline": "After his Pittsburgh exit, what's next for Aaron Rodgers?",
@@ -41944,6 +41923,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football",
+      "source_name": "Pro Football Talk",
+      "headline": "Matt LaFleur: \"I wish we would have punted the football\"",
+      "published_at": "2026-12-14T05:18:34.000Z",
+      "observed_at": "2026-12-14T05:20:18.760Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "GB"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
