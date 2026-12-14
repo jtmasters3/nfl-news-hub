@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-on-calling-late-timeouts-i-was-hoping-for-a-chance-for-rebuttal",
-      "source_name": "Pro Football Talk",
-      "headline": "Dan Campbell on calling late timeouts: I was hoping for a \"chance for rebuttal\"",
-      "published_at": "2026-11-27T17:26:35.000Z",
-      "observed_at": "2026-11-27T17:30:25.004Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-colston-loveland-is-expected-to-land-on-ir-with-knee-injury",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: Colston Loveland is expected to land on IR with knee injury",
-      "published_at": "2026-11-27T17:22:53.000Z",
-      "observed_at": "2026-11-27T17:30:25.004Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/falcons-failed-qb-plan-heads-toward-reunion-game-against-kirk-cousins-and-vikings",
-      "source_name": "NFL.com",
-      "headline": "Falcons' failed QB plan heads toward reunion game against Kirk Cousins and Vikings",
-      "published_at": "2026-11-27T11:16:05.000Z",
-      "observed_at": "2026-11-27T17:50:20.671Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nick-sirianni-often-says-it-takes-all-of-us-nfl-s-largest-thanksgiving-comeback-required-it",
       "source_name": "NFL.com",
       "headline": "Nick Sirianni often says 'it takes all of us.' NFL's largest Thanksgiving comeback required it",
@@ -41876,6 +41811,65 @@
       "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/alabama-wide-receiver-ryan-colemanwilliams-declares-for-nfl-draft-after-3-seasons",
+      "source_name": "FOX Sports",
+      "headline": "Next Stop, Sunday: Alabama Star WR Ryan Coleman-Williams Declares For NFL Draft",
+      "published_at": "2026-12-14T23:14:02.000Z",
+      "observed_at": "2026-12-14T23:30:24.292Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/big-bets-report-bettor-pockets-277k-500-14-leg-parlay",
+      "source_name": "FOX Sports",
+      "headline": "Big Bets Report: Bettor Pockets $277k On $500, 14-leg Parlay",
+      "published_at": "2026-12-14T23:10:37.000Z",
+      "observed_at": "2026-12-14T23:30:24.292Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/usc-ot-elijah-paige-declares-for-nfl-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "USC OT Elijah Paige declares for NFL draft",
+      "published_at": "2026-12-14T23:18:40.000Z",
+      "observed_at": "2026-12-14T23:30:24.292Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
