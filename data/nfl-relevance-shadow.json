@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cooper-dejean-exits-with-concussion-and-cowboys-take-lead-over-eagles",
-      "source_name": "Pro Football Talk",
-      "headline": "Cooper DeJean exits with concussion and Cowboys take lead over Eagles",
-      "published_at": "2026-11-26T22:06:17.000Z",
-      "observed_at": "2026-11-26T22:20:24.818Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "PHI"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/terry-bradshaw-addresses-aaron-rodgers-calling-out-mike-mccarthy",
-      "source_name": "FOX Sports",
-      "headline": "Terry Bradshaw Sides With Mike McCarthy In Aaron Rodgers' Dispute",
-      "published_at": "2026-11-26T22:12:57.000Z",
-      "observed_at": "2026-11-26T22:40:18.802Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills",
-      "source_name": "NFL.com",
-      "headline": "Thanksgiving tripleheader: What We Learned from Bears-Lions, Eagles-Cowboys, Chiefs-Bills",
-      "published_at": "2026-11-26T10:37:18.000Z",
-      "observed_at": "2026-11-26T23:10:19.120Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "CHI",
-        "DAL",
-        "DET",
-        "KC",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-offense-rolling-over-eagles-defense-in-dallas",
       "source_name": "Pro Football Talk",
       "headline": "Cowboys' offense rolling over Eagles' defense in Dallas",
@@ -41939,6 +41874,64 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-14",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Monday, Dec. 14",
+      "published_at": "2026-12-14T03:53:33.000Z",
+      "observed_at": "2026-12-14T16:00:32.310Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-hyperbole-to-say-sundays-win-makes-us-a-contender",
+      "source_name": "Pro Football Talk",
+      "headline": "Joe Burrow: Hyperbole to say Sunday's win makes us a contender",
+      "published_at": "2026-12-14T15:54:53.000Z",
+      "observed_at": "2026-12-14T16:00:32.310Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-calls-agency-audible-in-advance-of-looming-espn-exit",
+      "source_name": "Pro Football Talk",
+      "headline": "Troy Aikman calls agency audible in advance of looming ESPN exit",
+      "published_at": "2026-12-14T15:54:53.000Z",
+      "observed_at": "2026-12-14T16:00:32.310Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
