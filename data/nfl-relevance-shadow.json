@@ -2,75 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50607587/aaron-rodgers-steelers-mike-mccarthy-release-wetzel",
-      "source_name": "ESPN",
-      "headline": "Wetzel: The Steelers should have known what the Aaron Rodgers experience entailed",
-      "published_at": "2026-11-27T01:51:17.000Z",
-      "observed_at": "2026-11-27T02:50:22.600Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_released_by",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-lead-chiefs-7-3-at-halftime-on-thanksgiving-night",
-      "source_name": "Pro Football Talk",
-      "headline": "Bills lead Chiefs 7-3 at halftime on Thanksgiving night",
-      "published_at": "2026-11-27T02:52:11.000Z",
-      "observed_at": "2026-11-27T03:00:24.371Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "KC",
-        "NYG",
-        "NYJ"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeffery-simmons-i-didnt-simulate-snap-count-on-false-starts-lions-crying-about-a-them-problem",
-      "source_name": "Pro Football Talk",
-      "headline": "Jeffery Simmons: I didn't simulate snap count on false starts, Lions are \"crying\" about a them problem",
-      "published_at": "2026-11-27T02:48:15.000Z",
-      "observed_at": "2026-11-27T03:00:24.371Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-tomlin-on-current-steelers-situation-its-a-dumpster-fire",
       "source_name": "Pro Football Talk",
       "headline": "Mike Tomlin on current Steelers situation: \"It's a dumpster fire\"",
@@ -41893,6 +41824,70 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/bears-lb-devin-bush-reportedly-suffers-season-ending-torn-acl-injury",
+      "source_name": "FOX Sports",
+      "headline": "Bears Linebacker Devin Bush Reportedly Suffers Season-Ending Torn ACL Injury",
+      "published_at": "2026-12-14T17:59:48.000Z",
+      "observed_at": "2026-12-14T18:10:24.530Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "MIA"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-14-betting-recap-that-packers-vs-bills-game-nightmare",
+      "source_name": "FOX Sports",
+      "headline": "NFL Week 14 Betting Recap: 'That Packers vs. Bills Game Was A Nightmare'",
+      "published_at": "2026-12-14T17:52:43.000Z",
+      "observed_at": "2026-12-14T18:10:24.530Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "GB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ryan-coleman-williams-officially-declares-for-2027-nfl-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Ryan Coleman-Williams officially declares for 2027 NFL Draft",
+      "published_at": "2026-12-14T18:01:55.000Z",
+      "observed_at": "2026-12-14T18:10:24.530Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
