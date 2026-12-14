@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/packers-went-all-in-for-a-super-bowl-but-might-miss-playoffs-after-deflating-loss-to-rams",
-      "source_name": "NFL.com",
-      "headline": "Packers went all in for a Super Bowl but might miss playoffs after deflating loss to Rams",
-      "published_at": "2026-11-26T10:31:05.000Z",
-      "observed_at": "2026-11-26T17:20:20.337Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/blake-corum-supplants-kyren-williams-as-the-rams-top-tailback",
       "source_name": "Pro Football Talk",
       "headline": "Blake Corum supplants Kyren Williams as the Rams' top tailback",
@@ -41935,6 +41913,28 @@
         "GB"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-are-3-0-against-the-nfc-north-the-rest-of-the-nfl-is-4-31-against-the-nfc-north",
+      "source_name": "Pro Football Talk",
+      "headline": "Bills are 3-0 against the NFC North. The rest of the NFL is 4-31 against the NFC North.",
+      "published_at": "2026-12-14T09:55:08.000Z",
+      "observed_at": "2026-12-14T10:00:37.304Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CHI"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
