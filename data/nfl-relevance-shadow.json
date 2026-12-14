@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50599365/nfl-week-12-highlights-touchdowns-plays",
-      "source_name": "ESPN",
-      "headline": "Follow live: Rams host Packers in Thanksgiving Eve matchup",
-      "published_at": "2026-11-26T01:10:53.000Z",
-      "observed_at": "2026-11-26T01:30:28.627Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50596920/pittsburgh-steelers-aaron-rodgers-mike-mccarthy-next",
-      "source_name": "ESPN",
-      "headline": "How did things get so bad for Aaron Rodgers, Mike McCarthy, and what's next?",
-      "published_at": "2026-11-26T00:50:40.000Z",
-      "observed_at": "2026-11-26T01:30:28.627Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50597187/sources-confirm-aaron-rodgers-allegations-mike-mccarthy",
       "source_name": "ESPN",
       "headline": "Sources corroborate Rodgers' shocking McCarthy allegations: 'It's all true'",
@@ -41944,6 +41901,50 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/niners-clinch-nfc-west-playoff-berth-win-rams",
+      "source_name": "NFL.com",
+      "headline": "Niners clinch 1st NFC West title since 2023, are 1st team to secure playoff berth after win over Rams",
+      "published_at": "2026-12-14T12:20:16.000Z",
+      "observed_at": "2026-12-14T00:30:22.222Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-clinch-nfc-west-beat-rams-27-12",
+      "source_name": "Pro Football Talk",
+      "headline": "49ers clinch NFC West, beat Rams 27-12",
+      "published_at": "2026-12-14T00:21:29.000Z",
+      "observed_at": "2026-12-14T00:30:22.222Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
