@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-our-play-in-second-half-wednesday-night-was-inexcusable",
-      "source_name": "Pro Football Talk",
-      "headline": "Micah Parsons: Our play in second half Wednesday night was inexcusable",
-      "published_at": "2026-11-26T13:46:46.000Z",
-      "observed_at": "2026-11-26T13:50:20.571Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tony-romo-re-emerges-as-an-employee-of-a-gambling-company",
-      "source_name": "Pro Football Talk",
-      "headline": "Tony Romo re-emerges, as an employee of a gambling company",
-      "published_at": "2026-11-26T13:55:24.000Z",
-      "observed_at": "2026-11-26T14:00:37.475Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-clock-is-ticking-on-mike-mccarthys-time-with-the-steelers",
       "source_name": "Pro Football Talk",
       "headline": "The clock is ticking on Mike McCarthy's time with the Steelers",
@@ -41940,6 +41902,45 @@
         "GB"
       ],
       "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-14",
+      "source_name": "FOX Sports",
+      "headline": "NFL Playoff Picture: AFC & NFC Seeds Heading Into the Final Four Weeks",
+      "published_at": "2026-12-14T03:25:44.000Z",
+      "observed_at": "2026-12-14T03:40:20.701Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-td-pass-gives-packers-30-13-lead-in-third-quarter",
+      "source_name": "Pro Football Talk",
+      "headline": "Jordan Love TD pass gives Packers 30-13 lead in third quarter",
+      "published_at": "2026-12-14T03:28:42.000Z",
+      "observed_at": "2026-12-14T03:40:20.701Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "GB"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
