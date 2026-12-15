@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-returns-to-giants-practice-on-friday",
-      "source_name": "Pro Football Talk",
-      "headline": "Abdul Carter returns to Giants practice on Friday",
-      "published_at": "2026-11-27T17:55:45.000Z",
-      "observed_at": "2026-11-27T18:00:31.361Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-ruled-out-for-week-12-josh-johnson-to-start",
       "source_name": "Pro Football Talk",
       "headline": "Carson Beck ruled out for Week 12, Josh Johnson to start",
@@ -41873,6 +41852,25 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/college-football/oregon-dante-moore-2027-nfl-draft",
+      "source_name": "FOX Sports",
+      "headline": "QB Dante Moore Passes On NFL Draft Again, Will Return To Oregon For Fifth Season",
+      "published_at": "2026-12-15T00:37:51.000Z",
+      "observed_at": "2026-12-15T00:50:18.138Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "phrase_nfl_draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
