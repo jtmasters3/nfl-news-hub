@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/amid-aaron-rodgers-drama-mike-mccarthy-s-steelers-capture-signature-win-over-broncos",
-      "source_name": "NFL.com",
-      "headline": "Amid Aaron Rodgers drama, Mike McCarthy's Steelers capture signature win over Broncos",
-      "published_at": "2026-11-28T04:31:05.000Z",
-      "observed_at": "2026-11-28T18:00:26.077Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/bo-nix-broncos-continue-to-flop-in-tough-road-matchups-we-got-punched-in-the-mouth",
-      "source_name": "NFL.com",
-      "headline": "Bo Nix, Broncos continue to flop in tough road matchups: 'We got punched in the mouth'",
-      "published_at": "2026-11-28T03:31:05.000Z",
-      "observed_at": "2026-11-28T18:00:26.077Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/falcons-release-qb-tua-tagovailoa-after-agreement-to-part-ways",
       "source_name": "NFL.com",
       "headline": "Falcons release QB Tua Tagovailoa after agreeing to part ways",
@@ -41836,6 +41793,50 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-waive-wr-jared-wayne",
+      "source_name": "Pro Football Talk",
+      "headline": "Dolphins waive WR Jared Wayne",
+      "published_at": "2026-12-15T19:31:40.000Z",
+      "observed_at": "2026-12-15T19:40:18.915Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-will-wear-red-helmets-saturday-ditch-plans-to-wear-nickel-city-alternates",
+      "source_name": "Pro Football Talk",
+      "headline": "Bills will wear red helmets Saturday, ditch plans to wear \"Nickel City\" alternates",
+      "published_at": "2026-12-15T19:27:51.000Z",
+      "observed_at": "2026-12-15T19:40:18.915Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "LAC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
