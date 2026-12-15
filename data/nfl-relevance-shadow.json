@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bill-belichick-unc-become-bowl-eligible",
-      "source_name": "Pro Football Talk",
-      "headline": "Bill Belichick, UNC become bowl eligible",
-      "published_at": "2026-11-29T00:18:17.000Z",
-      "observed_at": "2026-11-29T00:30:22.335Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-release-wr-marquez-valdes-scantling-from-practice-squad",
       "source_name": "Pro Football Talk",
       "headline": "Steelers release WR Marquez Valdes-Scantling from practice squad",
@@ -41834,6 +41817,28 @@
         "NYJ"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cb-deommodore-lenoir-has-sprained-knee-not-ruled-out-for-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "49ers CB Deommodore Lenoir has sprained knee, not ruled out for Thursday",
+      "published_at": "2026-12-15T23:15:39.000Z",
+      "observed_at": "2026-12-15T23:20:22.624Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR",
+        "SF"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
