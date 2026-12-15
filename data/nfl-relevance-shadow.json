@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mason-rudolph-hits-dk-metcalf-for-touchdown-pass-as-steelers-take-14-0-lead-over-broncos",
-      "source_name": "Pro Football Talk",
-      "headline": "Mason Rudolph hits DK Metcalf for touchdown pass as Steelers take 14-0 lead over Broncos",
-      "published_at": "2026-11-27T20:39:27.000Z",
-      "observed_at": "2026-11-27T20:50:18.955Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "PIT"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-had-an-absolutely-fantastic-experience-coaching-with-mike-mccarthy",
       "source_name": "Pro Football Talk",
       "headline": "Dan Quinn had an \"absolutely fantastic experience\" coaching with Mike McCarthy",
@@ -41864,6 +41842,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win",
+      "source_name": "Pro Football Talk",
+      "headline": "Trevor Lawrence enters the concussion protocol after Monday night's win",
+      "published_at": "2026-12-15T05:49:11.000Z",
+      "observed_at": "2026-12-15T06:00:24.401Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
