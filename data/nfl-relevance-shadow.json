@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-sign-ls-rex-sunahara-to-four-year-extension",
-      "source_name": "Pro Football Talk",
-      "headline": "Browns sign LS Rex Sunahara to four-year extension",
-      "published_at": "2026-11-27T21:19:43.000Z",
-      "observed_at": "2026-11-27T21:30:30.310Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-throws-directly-to-jalen-ramsey-for-pick-six-as-steelers-dominate-the-first-half",
       "source_name": "Pro Football Talk",
       "headline": "Bo Nix throws directly to Jalen Ramsey for pick-six as Steelers dominate the first half",
@@ -41843,6 +41821,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/j-k-dobbins-runs-for-touchdown-in-jaguars-debut-says-he-was-done-dirty-by-broncos",
+      "source_name": "NFL.com",
+      "headline": "J.K. Dobbins runs for touchdown in Jaguars debut, says he was 'done dirty' by Broncos",
+      "published_at": "2026-12-15T01:35:00.000Z",
+      "observed_at": "2026-12-15T13:40:19.886Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN",
+        "JAX"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
