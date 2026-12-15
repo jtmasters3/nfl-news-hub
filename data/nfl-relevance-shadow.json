@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/chargers-qb-justin-herbert-set-miss-sundays-game-vs-patriots",
-      "source_name": "FOX Sports",
-      "headline": "Chargers QB Justin Herbert Set To Miss Sunday's Game vs. Patriots",
-      "published_at": "2026-11-28T01:20:40.000Z",
-      "observed_at": "2026-11-28T01:40:24.000Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "LAR",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50617060/qb-bo-nix-says-let-team-broncos-routed-steelers",
       "source_name": "ESPN",
       "headline": "After one of his worst games as a pro, Broncos' Nix says 'I let the team down'",
@@ -41821,6 +41798,26 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/college-football/story/_/id/50789493/clemson-db-ashton-hampton-declares-nfl-draft",
+      "source_name": "ESPN",
+      "headline": "Clemson DB Hampton, a potential top-10 pick, declares for NFL draft",
+      "published_at": "2026-12-15T16:38:32.000Z",
+      "observed_at": "2026-12-15T16:50:28.087Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
