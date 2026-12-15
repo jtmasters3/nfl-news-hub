@@ -2,72 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50616624/seahawks-sam-darnold-return-vs-49ers-2-game-absence",
-      "source_name": "ESPN",
-      "headline": "Darnold to start with 'manageable' pain as Seahawks fight to stay in West race",
-      "published_at": "2026-11-28T01:06:44.000Z",
-      "observed_at": "2026-11-28T01:20:25.475Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50615818/qb-dj-uiagalelei-start-chargers-justin-herbert-concussion-protocol",
-      "source_name": "ESPN",
-      "headline": "Chargers to start Uiagalelei at QB with Herbert in concussion protocol",
-      "published_at": "2026-11-28T01:06:44.000Z",
-      "observed_at": "2026-11-28T01:20:25.475Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "NE"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50614804/bengals-wr-higgins-dealing-sore-hamstring-says-taylor",
-      "source_name": "ESPN",
-      "headline": "Bengals WR Higgins dealing with 'sore' hamstring, says Taylor",
-      "published_at": "2026-11-28T01:06:44.000Z",
-      "observed_at": "2026-11-28T01:20:25.475Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "NO"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50615482/raiders-brock-bowers-questionable-snf-vs-browns-ankle-injury",
       "source_name": "ESPN",
       "headline": "TE Bowers (ankle) questionable for SNF; Raiders also banged-up on interior DL",
@@ -41823,6 +41757,65 @@
       "headline": "QB Stock Market Week 15: Shedeur Sanders Proved He Belongs. But Is He A Starter?",
       "published_at": "2026-12-15T15:52:29.000Z",
       "observed_at": "2026-12-15T16:00:35.787Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/lions-clark-suspended-one-game",
+      "source_name": "NFL.com",
+      "headline": "Lions' Clark suspended one game",
+      "published_at": "2026-12-15T04:03:57.000Z",
+      "observed_at": "2026-12-15T16:10:21.149Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "suspension",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-expect-jahmyr-gibbs-to-play-this-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Lions expect Jahmyr Gibbs to play this week",
+      "published_at": "2026-12-15T16:00:14.000Z",
+      "observed_at": "2026-12-15T16:10:21.149Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-sofi-stadium-face-nlrb-charge-over-immigration-disclosures-for-super-bowl-workers",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL, SoFi Stadium face NLRB charge over immigration disclosures for Super Bowl workers",
+      "published_at": "2026-12-15T15:56:10.000Z",
+      "observed_at": "2026-12-15T16:10:21.149Z",
       "decision": "keep",
       "classification": "ambiguous",
       "confidence": "low",
