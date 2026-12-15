@@ -2,30 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfb-odds-best-bets-falcons-vikings",
-      "source_name": "FOX Sports",
-      "headline": "2026 NFL, CFB Odds: Best Bets For Louisville-Kentucky, Falcons-Vikings",
-      "published_at": "2026-11-27T21:09:03.000Z",
-      "observed_at": "2026-11-27T21:20:19.654Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [
-        "college_football_phrase"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-bowers-questionable-for-sunday-night-vs-browns",
       "source_name": "Pro Football Talk",
       "headline": "Brock Bowers questionable for Sunday night vs. Browns",
@@ -41860,6 +41836,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game",
+      "source_name": "Pro Football Talk",
+      "headline": "Travis Hunter and DK Metcalf scuffled during the game, exchanged words after the game",
+      "published_at": "2026-12-15T09:25:13.000Z",
+      "observed_at": "2026-12-15T09:30:25.711Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
