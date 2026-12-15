@@ -2,67 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/injuries-quarterback-impacting-49ers-seahawks-matchup",
-      "source_name": "FOX Sports",
-      "headline": "Brock Purdy Out, Sam Darnold Back As 49ers And Seahawks Head Into Pivotal Matchup",
-      "published_at": "2026-11-27T23:16:23.000Z",
-      "observed_at": "2026-11-27T23:20:24.466Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/college-football/ohio-state-michigan-all-22-roster",
-      "source_name": "FOX Sports",
-      "headline": "Ohio State-Michigan All-22 Roster: Top Buckeyes And Wolverines Since 2000",
-      "published_at": "2026-11-27T23:14:32.000Z",
-      "observed_at": "2026-11-27T23:20:24.466Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/steelers-overwhelm-broncos-post-aaron-rodgers-era-3-takeaways-from-pittsburgh-win",
-      "source_name": "FOX Sports",
-      "headline": "Steelers Overwhelm Broncos In Post-Aaron Rodgers Era: 3 Takeaways From Pittsburgh's Win",
-      "published_at": "2026-11-27T22:55:16.000Z",
-      "observed_at": "2026-11-27T23:20:24.466Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/contenders-or-pretenders-judging-the-division-leading-bengals-giants-jaguars-and-panthers",
       "source_name": "NFL.com",
       "headline": "Contenders or pretenders? Judging the division-leading Bengals, Giants, Jaguars and Panthers",
@@ -41829,6 +41768,72 @@
       "detected_teams": [
         "CLE",
         "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/have-the-bengals-bought-into-offensive-balance-win-vs-chiefs-showed-new-dimension",
+      "source_name": "NFL.com",
+      "headline": "Have the Bengals bought into offensive balance? Win vs. Chiefs showed new dimension",
+      "published_at": "2026-12-15T11:46:06.000Z",
+      "observed_at": "2026-12-15T15:20:23.203Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/vikings-lb-blake-cashman-says-he-s-frustrated-with-contract-situation",
+      "source_name": "NFL.com",
+      "headline": "Vikings LB Blake Cashman says he's 'frustrated' with contract situation",
+      "published_at": "2026-12-15T03:12:00.000Z",
+      "observed_at": "2026-12-15T15:20:23.203Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-bobby-wagner-was-solid-in-his-debut",
+      "source_name": "Pro Football Talk",
+      "headline": "Dan Campbell: Bobby Wagner was solid in his debut",
+      "published_at": "2026-12-15T15:10:47.000Z",
+      "observed_at": "2026-12-15T15:20:23.203Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "TEN"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
