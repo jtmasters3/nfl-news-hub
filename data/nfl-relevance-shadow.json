@@ -2,51 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-make-lb-blake-cashman-questionable-with-a-back-injury",
-      "source_name": "Pro Football Talk",
-      "headline": "Vikings make LB Blake Cashman questionable with a back injury",
-      "published_at": "2026-11-28T19:23:46.000Z",
-      "observed_at": "2026-11-28T19:40:19.595Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-add-k-matthew-wright-to-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Titans add K Matthew Wright to practice squad",
-      "published_at": "2026-11-28T19:39:38.000Z",
-      "observed_at": "2026-11-28T19:50:18.271Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "TEN"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/falcons-release-tua-tagovailoa-statement-stats",
       "source_name": "FOX Sports",
       "headline": "Falcons Release Statement After Cutting QB Tua Tagovailoa",
@@ -41836,6 +41791,40 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-15-2026-nfl-season",
+      "source_name": "NFL.com",
+      "headline": "Playoff-clinching scenarios for Week 15 of 2026 NFL season",
+      "published_at": "2026-12-15T09:11:55.000Z",
+      "observed_at": "2026-12-15T21:20:22.384Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-mission-doesnt-change-at-4-9-were-fighting-for-our-lives",
+      "source_name": "Pro Football Talk",
+      "headline": "Nick Sirianni: Mission doesn't change at 4-9, we're \"fighting for our lives\"",
+      "published_at": "2026-12-15T21:08:07.000Z",
+      "observed_at": "2026-12-15T21:20:22.384Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
