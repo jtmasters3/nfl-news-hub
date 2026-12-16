@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-commanders-vs-cardinals-tv-channel-live-stream-time-nov-29-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Commanders vs. Cardinals: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-29T12:57:00.000Z",
-      "observed_at": "2026-11-29T13:10:19.338Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-seahawks-vs-49ers-tv-channel-live-stream-time-nov-29-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Seahawks vs. 49ers: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-29T12:56:18.000Z",
-      "observed_at": "2026-11-29T13:10:19.338Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-giants-vs-colts-tv-channel-live-stream-time-nov-29-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Giants vs. Colts: TV Channel, Live Stream, Time",
@@ -41833,6 +41789,44 @@
       "headline": "Protect College Sports Act passes the House, heads to reconciliation process",
       "published_at": "2026-12-16T02:04:13.000Z",
       "observed_at": "2026-12-16T02:10:18.423Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50793791/saints-shough-says-shoulder-responding-well-mum-return",
+      "source_name": "ESPN",
+      "headline": "Saints QB Shough says shoulder responding well, still mum on return",
+      "published_at": "2026-12-16T01:07:28.000Z",
+      "observed_at": "2026-12-16T02:20:28.668Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NO"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/late-week-14-window-on-fox-averages-26-478-million-viewers",
+      "source_name": "Pro Football Talk",
+      "headline": "Late Week 14 window on Fox averages 26.478 million viewers",
+      "published_at": "2026-12-16T02:18:03.000Z",
+      "observed_at": "2026-12-16T02:20:28.668Z",
       "decision": "keep",
       "classification": "ambiguous",
       "confidence": "low",
