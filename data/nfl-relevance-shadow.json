@@ -2,67 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/texans-blake-fisher-inactive-ravens-altercation-video",
-      "source_name": "NFL.com",
-      "headline": "Texans' Blake Fisher inactive vs. Ravens after video shows OT involved in altercation",
-      "published_at": "2026-11-29T05:30:36.000Z",
-      "observed_at": "2026-11-29T17:40:18.655Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL",
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/charles-woodson-aaron-rodgers-mike-mccarthy-ultimatum",
-      "source_name": "FOX Sports",
-      "headline": "Charles Woodson: Aaron Rodgers ‘Made It Personal’ In Rift With Mike McCarthy",
-      "published_at": "2026-11-29T17:27:03.000Z",
-      "observed_at": "2026-11-29T17:40:18.655Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-kirk-cousins-reunite-in-minnesota",
-      "source_name": "Pro Football Talk",
-      "headline": "Falcons, Kirk Cousins reunite in Minnesota",
-      "published_at": "2026-11-29T17:33:34.000Z",
-      "observed_at": "2026-11-29T17:40:18.655Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-rumors-mike-tomlin-kevin-oconnell-jets-mike-vrabel-patriots-seahawks-brown-deshaun-watson",
       "source_name": "FOX Sports",
       "headline": "Mike Tomlin To Return To Coaching? Mike Vrabel on Hot Seat? Jay Glazer Dispels Rumors",
@@ -41827,6 +41766,65 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50798430/bucky-irving-closing-chapter-post-sources-say-rb-not-expected-facility",
+      "source_name": "ESPN",
+      "headline": "Bucs' Irving 'closing a chapter' as sources call situation around star RB 'fluid'",
+      "published_at": "2026-12-16T13:32:23.000Z",
+      "observed_at": "2026-12-16T15:00:46.141Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TB"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/college-football/story/_/id/50798513/sources-ex-giants-hc-joe-judge-rejoins-lane-kiffin-lsu",
+      "source_name": "ESPN",
+      "headline": "Sources: Ex-Giants HC Judge leaves Ole Miss, rejoins Kiffin as LSU's new OC",
+      "published_at": "2026-12-16T13:32:23.000Z",
+      "observed_at": "2026-12-16T15:00:46.141Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/despite-passing-the-house-the-protect-college-sports-act-may-die-on-the-vine",
+      "source_name": "Pro Football Talk",
+      "headline": "Despite passing the House, the Protect College Sports Act may die on the vine",
+      "published_at": "2026-12-16T14:49:39.000Z",
+      "observed_at": "2026-12-16T15:00:46.141Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
