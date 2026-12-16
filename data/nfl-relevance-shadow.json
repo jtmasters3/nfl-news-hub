@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-take-7-3-lead-over-texans-on-justice-hill-td",
-      "source_name": "Pro Football Talk",
-      "headline": "Ravens take 7-3 lead over Texans on Justice Hill TD",
-      "published_at": "2026-11-29T18:30:00.000Z",
-      "observed_at": "2026-11-29T18:40:18.097Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL",
-        "HOU"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-anderson-is-questionable-to-return-with-an-eye-injury",
       "source_name": "Pro Football Talk",
       "headline": "Will Anderson is questionable to return with an eye injury",
@@ -41823,6 +41801,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/week-15-playoff-scenarios",
+      "source_name": "NFL.com",
+      "headline": "Week 15 playoff scenarios",
+      "published_at": "2026-12-16T04:11:18.000Z",
+      "observed_at": "2026-12-16T16:20:21.200Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
