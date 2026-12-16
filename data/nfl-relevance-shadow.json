@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-ravens-vs-texans-tv-channel-live-stream-time-nov-29-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Ravens vs. Texans: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-29T12:57:40.000Z",
-      "observed_at": "2026-11-29T13:10:19.338Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL",
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-commanders-vs-cardinals-tv-channel-live-stream-time-nov-29-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Commanders vs. Cardinals: TV Channel, Live Stream, Time",
@@ -41847,6 +41825,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-passes-the-house-heads-to-reconciliation-process",
+      "source_name": "Pro Football Talk",
+      "headline": "Protect College Sports Act passes the House, heads to reconciliation process",
+      "published_at": "2026-12-16T02:04:13.000Z",
+      "observed_at": "2026-12-16T02:10:18.423Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
