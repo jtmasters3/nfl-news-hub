@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50624170/sources-commanders-eye-week-14-brandon-aiyuk-debut",
-      "source_name": "ESPN",
-      "headline": "Sources: Commanders eye Week 14 game vs. Texans for Aiyuk debut",
-      "published_at": "2026-11-29T13:06:19.000Z",
-      "observed_at": "2026-11-29T13:30:29.509Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-saints-vs-bengals-tv-channel-live-stream-time-nov-29-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Saints vs. Bengals: TV Channel, Live Stream, Time",
@@ -41834,6 +41812,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-is-the-first-player-in-nfl-history-with-12-rushing-tds-in-eight-seasons",
+      "source_name": "Pro Football Talk",
+      "headline": "Derrick Henry is the first player in NFL history with 12 rushing TDs in eight seasons",
+      "published_at": "2026-12-16T08:46:12.000Z",
+      "observed_at": "2026-12-16T09:00:30.734Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
