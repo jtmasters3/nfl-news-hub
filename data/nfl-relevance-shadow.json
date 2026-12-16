@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-clinch-first-back-to-back-winning-seasons-since-2005-06",
-      "source_name": "Pro Football Talk",
-      "headline": "Bears clinch first back-to-back winning seasons since 2005-06",
-      "published_at": "2026-11-29T12:43:10.000Z",
-      "observed_at": "2026-11-29T12:50:27.522Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-jets-vs-dolphins-tv-channel-live-stream-time-nov-29-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Jets vs. Dolphins: TV Channel, Live Stream, Time",
@@ -41850,6 +41829,25 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-regains-a-pulse-but-theres-still-a-long-way-to-go",
+      "source_name": "Pro Football Talk",
+      "headline": "Protect College Sports Act regains a pulse, but there's still a long way to go",
+      "published_at": "2026-12-16T01:10:29.000Z",
+      "observed_at": "2026-12-16T01:20:17.875Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
