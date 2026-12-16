@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-week-12-inactives-players-ruled-out-sunday-2026-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 12 inactives: Players ruled out for Sunday's 10 games",
-      "published_at": "2026-11-29T04:40:28.000Z",
-      "observed_at": "2026-11-29T16:50:19.123Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-will-not-play-against-the-saints",
-      "source_name": "Pro Football Talk",
-      "headline": "Tee Higgins will not play against the Saints",
-      "published_at": "2026-11-29T16:33:15.000Z",
-      "observed_at": "2026-11-29T16:50:19.123Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "NO"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/can-steelers-turn-page-aaron-rodgers-jay-glazer-locker-room-mood",
       "source_name": "FOX Sports",
       "headline": "Can Steelers Turn The Page From Aaron Rodgers? Jay Glazer Provides An Update",
@@ -41823,6 +41784,46 @@
         "BUF",
         "CHI",
         "GB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/bryce-young-is-playing-his-best-football-what-does-that-mean-for-his-next-contract",
+      "source_name": "NFL.com",
+      "headline": "Bryce Young is playing his best football. What does that mean for his next contract?",
+      "published_at": "2026-12-16T11:16:06.000Z",
+      "observed_at": "2026-12-16T14:10:17.113Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/caleb-williams-ive-got-to-get-back-to-playing-point-guard",
+      "source_name": "Pro Football Talk",
+      "headline": "Caleb Williams: I've got to get back to playing point guard",
+      "published_at": "2026-12-16T14:03:39.000Z",
+      "observed_at": "2026-12-16T14:10:17.113Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
