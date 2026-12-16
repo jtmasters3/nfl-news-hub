@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/2026-nfl-season-week-12-what-we-learned-from-sunday-s-games",
-      "source_name": "NFL.com",
-      "headline": "2026 NFL season, Week 12: What We Learned from Sunday's games",
-      "published_at": "2026-11-29T09:38:36.000Z",
-      "observed_at": "2026-11-29T21:50:17.920Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/david-bailey-to-get-mri-on-knee",
-      "source_name": "Pro Football Talk",
-      "headline": "David Bailey to get MRI on knee",
-      "published_at": "2026-11-29T21:44:35.000Z",
-      "observed_at": "2026-11-29T21:50:17.920Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIA",
-        "NYJ"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-anderson-went-to-the-hospital-to-have-eye-injury-evaluated",
       "source_name": "Pro Football Talk",
       "headline": "Will Anderson went to the hospital to have eye injury evaluated",
@@ -41784,6 +41745,49 @@
         "NYJ"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50800830/clark-miss-lions-game-vs-vikings-suspension-upheld",
+      "source_name": "ESPN",
+      "headline": "Clark to miss Lions' game vs. Vikings after suspension upheld after appeal",
+      "published_at": "2026-12-16T18:39:05.000Z",
+      "observed_at": "2026-12-16T19:30:34.261Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/jerry-jones-interview-cowboys-coach-brian-schottenheimer-bill-belichick",
+      "source_name": "FOX Sports",
+      "headline": "Cowboys Owner Jerry Jones Talks Brian Schottenheimer's Future, Bill Belichick",
+      "published_at": "2026-12-16T19:22:06.000Z",
+      "observed_at": "2026-12-16T19:30:34.261Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
