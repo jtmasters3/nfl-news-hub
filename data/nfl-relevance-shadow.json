@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-patriots-vs-chargers-tv-channel-live-stream-time-nov-29-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Patriots vs. Chargers: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-29T12:53:26.000Z",
-      "observed_at": "2026-11-29T13:10:19.338Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-reportedly-threatened-to-expose-everything-before-being-benched",
       "source_name": "Pro Football Talk",
       "headline": "Aaron Rodgers reportedly threatened to \"expose everything\" before being benched",
@@ -41827,6 +41805,26 @@
       "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ohio-state-dbs-jaylen-mcclain-jermaine-mathews-declare-for-nfl-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Ohio State DBs Jaylen McClain, Jermaine Mathews declare for NFL draft",
+      "published_at": "2026-12-16T04:39:21.000Z",
+      "observed_at": "2026-12-16T04:40:20.905Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
