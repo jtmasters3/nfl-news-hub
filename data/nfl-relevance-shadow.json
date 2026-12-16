@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-is-expected-to-play-against-the-seahawks",
-      "source_name": "Pro Football Talk",
-      "headline": "Mike Evans is expected to play against the Seahawks",
-      "published_at": "2026-11-29T13:43:00.000Z",
-      "observed_at": "2026-11-29T13:50:20.318Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-rodgers-currently-has-no-suitors",
       "source_name": "Pro Football Talk",
       "headline": "Aaron Rodgers currently has no suitors",
@@ -41829,6 +41807,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-closing-a-chapter-in-apparent-retirement-announcement",
+      "source_name": "Pro Football Talk",
+      "headline": "Bucky Irving says he's \"closing a chapter\" in apparent retirement announcement",
+      "published_at": "2026-12-16T11:59:22.000Z",
+      "observed_at": "2026-12-16T12:10:17.631Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "retirement",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
