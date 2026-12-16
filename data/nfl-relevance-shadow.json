@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-jets-vs-dolphins-tv-channel-live-stream-time-nov-29-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Jets vs. Dolphins: TV Channel, Live Stream, Time",
-      "published_at": "2026-11-29T12:58:25.000Z",
-      "observed_at": "2026-11-29T13:10:19.338Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIA",
-        "NYJ"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-ravens-vs-texans-tv-channel-live-stream-time-nov-29-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Ravens vs. Texans: TV Channel, Live Stream, Time",
@@ -41848,6 +41826,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deion-sanders-fires-back-at-critics-after-shedeurs-2026-success",
+      "source_name": "Pro Football Talk",
+      "headline": "Deion Sanders fires back at critics after Shedeur's 2026 success",
+      "published_at": "2026-12-16T01:30:34.000Z",
+      "observed_at": "2026-12-16T01:40:26.544Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
