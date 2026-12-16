@@ -2,93 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50638924/xavier-gipson-sparks-giants-two-td-game-vs-colts",
-      "source_name": "ESPN",
-      "headline": "Twice-cut Gipson makes 2-TD statement for Giants: 'Won game for us'",
-      "published_at": "2026-11-30T00:18:03.000Z",
-      "observed_at": "2026-11-30T00:30:27.022Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50638978/saints-shough-sore-feeling-ok-injuring-shoulder",
-      "source_name": "ESPN",
-      "headline": "Saints QB Shough 'sore' but feeling OK after injuring shoulder",
-      "published_at": "2026-11-30T00:18:03.000Z",
-      "observed_at": "2026-11-30T00:30:27.022Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NO"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50638586/nfl-week-12-trolls",
-      "source_name": "ESPN",
-      "headline": "'Took over Indy': Giants' jabs at Colts headline Week 12 NFL trolls",
-      "published_at": "2026-11-29T23:55:29.000Z",
-      "observed_at": "2026-11-30T00:30:27.022Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "NYG",
-        "NYJ"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50603706/carolina-panthers-dave-canales-coach-2026-doesnt-waver",
-      "source_name": "ESPN",
-      "headline": "Damn the record. Damn the chaos. Panthers coach Dave Canales isn't wavering",
-      "published_at": "2026-11-29T23:33:40.000Z",
-      "observed_at": "2026-11-30T00:30:27.022Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-win-27-17-hand-cardinals-12th-consecutive-home-loss",
       "source_name": "Pro Football Talk",
       "headline": "Commanders win 27-17, hand Cardinals 12th consecutive home loss",
@@ -41775,6 +41688,89 @@
       "confidence": "high",
       "detected_teams": [
         "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-week-15-injury-report-2026-season",
+      "source_name": "NFL.com",
+      "headline": "NFL Week 15 injury report: Player statuses for all 16 games",
+      "published_at": "2026-12-16T09:54:46.000Z",
+      "observed_at": "2026-12-16T22:00:37.193Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-questionable-deommodore-lenoir-ruled-out-for-thursday-night",
+      "source_name": "Pro Football Talk",
+      "headline": "Mike Evans questionable, Deommodore Lenoir ruled out for Thursday night",
+      "published_at": "2026-12-16T21:55:07.000Z",
+      "observed_at": "2026-12-16T22:00:37.193Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "SF"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-sign-k-justin-tucker-to-53-man-roster",
+      "source_name": "Pro Football Talk",
+      "headline": "Chiefs sign K Justin Tucker to 53-man roster",
+      "published_at": "2026-12-16T21:53:36.000Z",
+      "observed_at": "2026-12-16T22:00:37.193Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-packers-averaged-23-9-million-on-sunday-night",
+      "source_name": "Pro Football Talk",
+      "headline": "Bills-Packers averaged 23.9 million on Sunday night",
+      "published_at": "2026-12-16T21:49:06.000Z",
+      "observed_at": "2026-12-16T22:00:37.193Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "GB"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
