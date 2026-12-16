@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50634590/week-12-sunday-games-takeaways-questions-2026",
-      "source_name": "ESPN",
-      "headline": "Big questions from Sunday's Week 12 games: How did Giants escape with a win? Can Jaguars overcome injuries?",
-      "published_at": "2026-11-29T23:15:16.000Z",
-      "observed_at": "2026-11-30T00:30:27.022Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "NYG"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayHighLows-50636092/nfl-week-12-fantasy-football-winners-losers-injuries-rankings-more",
-      "source_name": "ESPN",
-      "headline": "Week 12's winners and losers: Taylor, Robinson deliver while Chase, Allen fall flat",
-      "published_at": "2026-11-30T00:05:31.000Z",
-      "observed_at": "2026-11-30T00:30:27.022Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50638924/xavier-gipson-sparks-giants-two-td-game-vs-colts",
       "source_name": "ESPN",
       "headline": "Twice-cut Gipson makes 2-TD statement for Giants: 'Won game for us'",
@@ -41776,6 +41737,46 @@
         "DET"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/college-football/sammy-sportsbook-whispers-betting-bowls-anybodys-best-guess",
+      "source_name": "FOX Sports",
+      "headline": "Sammy' Sportsbook Whispers: Betting Bowls Is Anybody's Best Guess",
+      "published_at": "2026-12-16T21:41:30.000Z",
+      "observed_at": "2026-12-16T21:50:19.728Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jared-verse-denzel-boston-among-browns-out-of-practice",
+      "source_name": "Pro Football Talk",
+      "headline": "Jared Verse, Denzel Boston among Browns out of practice",
+      "published_at": "2026-12-16T21:41:48.000Z",
+      "observed_at": "2026-12-16T21:50:19.728Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
