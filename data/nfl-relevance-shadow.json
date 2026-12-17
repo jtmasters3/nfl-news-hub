@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders",
-      "source_name": "NFL.com",
-      "headline": "Browns quarterback Deshaun Watson carted off with apparent leg injury in loss to Raiders",
-      "published_at": "2026-11-30T04:27:53.000Z",
-      "observed_at": "2026-11-30T04:40:19.288Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "LV"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-fernando-mendoza-gets-first-win-raiders-defeat-browns-16-13",
       "source_name": "Pro Football Talk",
       "headline": "Sunday Night Football: Fernando Mendoza gets first win, Raiders defeat Browns 16-13",
@@ -41757,6 +41735,27 @@
         "MIN"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-denies-that-buyouts-impact-the-decision-to-keep-a-coach",
+      "source_name": "Pro Football Talk",
+      "headline": "Jerry Jones denies that buyouts impact the decision to keep a coach",
+      "published_at": "2026-12-17T10:01:00.000Z",
+      "observed_at": "2026-12-17T10:10:19.086Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
