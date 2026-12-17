@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-in-jon-grudens-case-against-nfl-believes-hes-being-gaslit-by-gruden",
-      "source_name": "Pro Football Talk",
-      "headline": "Judge in Jon Gruden's case against NFL believes he's being \"gaslit\" by Gruden",
-      "published_at": "2026-11-30T03:01:18.000Z",
-      "observed_at": "2026-11-30T03:10:17.347Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-jerry-jeudy-td-gives-browns-10-3-halftime-lead",
       "source_name": "Pro Football Talk",
       "headline": "Sunday Night Football: Jerry Jeudy TD gives Browns 10-3 halftime lead",
@@ -41753,6 +41736,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-jaguars-had-only-13-8-million-viewers-for-abc-espn-multicast",
+      "source_name": "Pro Football Talk",
+      "headline": "Steelers-Jaguars had only 13.8 million viewers for ABC/ESPN multicast",
+      "published_at": "2026-12-17T02:40:33.000Z",
+      "observed_at": "2026-12-17T02:50:19.226Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX",
+        "PIT"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
