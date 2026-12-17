@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-wr-xavier-gipson-first-player-with-punt-return-rushing-tds-in-same-game-since-2015",
-      "source_name": "Pro Football Talk",
-      "headline": "Giants WR Xavier Gipson first player with punt return, rushing TDs in same game since 2015",
-      "published_at": "2026-11-30T11:35:52.000Z",
-      "observed_at": "2026-11-30T11:40:18.379Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-strengthens-mvp-position-despite-subpar-day-and-jahmyr-gibbs-is-lurking",
-      "source_name": "Pro Football Talk",
-      "headline": "Joe Burrow strengthens MVP position despite subpar day (and Jahmyr Gibbs is lurking)",
-      "published_at": "2026-11-30T11:39:06.000Z",
-      "observed_at": "2026-11-30T11:50:19.664Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-i-didnt-surprise-myself-i-know-what-im-capable-of",
       "source_name": "Pro Football Talk",
       "headline": "Anthony Richardson: I didn't surprise myself, I know what I'm capable of",
@@ -41753,6 +41714,51 @@
       "non_nfl_evidence": [
         "league_nba"
       ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/titans-wr-carnell-tate-keeping-receipts-emerging-as-offensive-rookie-of-year-favorite",
+      "source_name": "NFL.com",
+      "headline": "Titans WR Carnell Tate keeping 'receipts,' emerging as Offensive Rookie of Year favorite",
+      "published_at": "2026-12-17T02:45:41.000Z",
+      "observed_at": "2026-12-17T15:00:30.769Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TEN"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-i-think-you-can-develop-a-clutch-gene",
+      "source_name": "Pro Football Talk",
+      "headline": "Bo Nix: I think you can develop a clutch gene",
+      "published_at": "2026-12-17T14:49:26.000Z",
+      "observed_at": "2026-12-17T15:00:30.769Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN",
+        "NYJ"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
       ]
