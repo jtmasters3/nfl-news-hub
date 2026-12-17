@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/neil-reynolds-week-12-wrap-up-2026",
-      "source_name": "NFL.com",
-      "headline": "Neil Reynolds' Week 12 Wrap Up",
-      "published_at": "2026-11-29T12:56:00.000Z",
-      "observed_at": "2026-11-30T14:10:19.741Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/drew-lock-should-replace-sam-darnold-falcons-kirk-cousins-michael-penix",
       "source_name": "FOX Sports",
       "headline": "Why Drew Lock Should Replace Sam Darnold; Falcons' QB Plan Looks Like A Failure",
@@ -41756,6 +41739,27 @@
       "nfl_evidence": [
         "phrase_nfl_draft",
         "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucky-irving-says-hes-not-a-football-player-anymore-on-social-media",
+      "source_name": "Pro Football Talk",
+      "headline": "Bucky Irving says he's \"not a football player anymore\" on social media",
+      "published_at": "2026-12-17T17:42:17.000Z",
+      "observed_at": "2026-12-17T17:50:19.726Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TB"
+      ],
+      "detected_category": "retirement",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
