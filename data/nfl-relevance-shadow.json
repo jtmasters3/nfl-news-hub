@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50641553/rhamondre-stevenson-4-tds-helps-patriots-end-skid",
-      "source_name": "ESPN",
-      "headline": "Pats take 'step in right direction' behind Stevenson's NFL-best 4-TD day",
-      "published_at": "2026-11-30T05:02:48.000Z",
-      "observed_at": "2026-11-30T06:40:29.895Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50642409/raiders-qb-fernando-mendoza-leads-second-half-comeback-vs-browns-first-win-starter",
-      "source_name": "ESPN",
-      "headline": "Mendoza leads Raiders' comeback for 1st win as starter: 'It's in his genetics'",
-      "published_at": "2026-11-30T06:52:16.000Z",
-      "observed_at": "2026-11-30T09:00:37.319Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-deshaun-watson-hospitalized-browns-fear-torn-acl-and-more-damage-in-his-knee",
       "source_name": "Pro Football Talk",
       "headline": "Report: Deshaun Watson hospitalized, Browns fear torn ACL and more damage in his knee",
@@ -41756,6 +41713,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50789151/fantasy-playbook-projections-lineup-locks-week-15-shadow",
+      "source_name": "ESPN",
+      "headline": "The Playbook: Lineup locks and projected scores for every Week 15 game",
+      "published_at": "2026-12-17T13:41:04.000Z",
+      "observed_at": "2026-12-17T13:50:47.405Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "fantasy",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/dj-moore-insists-bills-vs-bears-is-just-another-game-there-s-no-bad-blood",
+      "source_name": "NFL.com",
+      "headline": "DJ Moore insists Bills vs. Bears is just another game: 'There's no bad blood'",
+      "published_at": "2026-12-17T11:16:06.000Z",
+      "observed_at": "2026-12-17T13:50:47.405Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
