@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deshaun-watson-carted-off-the-field-with-apparent-leg-injury",
-      "source_name": "Pro Football Talk",
-      "headline": "Deshaun Watson carted off the field with apparent leg injury",
-      "published_at": "2026-11-30T04:22:08.000Z",
-      "observed_at": "2026-11-30T04:30:26.297Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/browns-quarterback-deshaun-watson-carted-off-with-apparent-leg-injury-in-loss-to-raiders",
       "source_name": "NFL.com",
       "headline": "Browns quarterback Deshaun Watson carted off with apparent leg injury in loss to Raiders",
@@ -41744,6 +41727,33 @@
       "confidence": "high",
       "detected_teams": [
         "DET",
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-15",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 15",
+      "published_at": "2026-12-17T09:00:35.000Z",
+      "observed_at": "2026-12-17T09:10:19.336Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CAR",
+        "CHI",
+        "DEN",
+        "DET",
+        "JAX",
         "MIN"
       ],
       "detected_category": "league_news",
