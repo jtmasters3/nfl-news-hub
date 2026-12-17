@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfc-leading-49ers-prove-themselves-in-fiery-win-over-seahawks-we-had-to-fight",
-      "source_name": "NFL.com",
-      "headline": "NFC-leading 49ers prove themselves in fiery win over Seahawks: 'We had to fight'",
-      "published_at": "2026-11-30T05:16:05.000Z",
-      "observed_at": "2026-11-30T14:20:26.578Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/could-mike-macdonald-bench-sam-darnold-seahawks-coach-says-we-need-to-evaluate",
-      "source_name": "NFL.com",
-      "headline": "Could Mike Macdonald bench Sam Darnold? Seahawks coach says 'we need to evaluate'",
-      "published_at": "2026-11-30T03:01:04.000Z",
-      "observed_at": "2026-11-30T14:20:26.578Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/how-the-lions-can-get-back-in-division-title-position-analyzing-the-nfc-north-race",
       "source_name": "NFL.com",
       "headline": "How the Lions can get back in division title position: Analyzing the NFC North race",
@@ -41755,6 +41712,44 @@
       "detected_teams": [
         "BUF",
         "GB"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-announces-2026-inspire-change-changemakers",
+      "source_name": "NFL.com",
+      "headline": "NFL announces 2026 Inspire Change Changemakers",
+      "published_at": "2026-12-17T06:15:17.000Z",
+      "observed_at": "2026-12-17T18:20:33.751Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-remains-out-of-jaguars-practice-on-thursday",
+      "source_name": "Pro Football Talk",
+      "headline": "Trevor Lawrence remains out of Jaguars practice on Thursday",
+      "published_at": "2026-12-17T18:15:34.000Z",
+      "observed_at": "2026-12-17T18:20:33.751Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
