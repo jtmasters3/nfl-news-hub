@@ -2,85 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-171-points-allowed-in-last-four-games-is-most-in-four-game-stretch-since-the-2021-jets",
-      "source_name": "Pro Football Talk",
-      "headline": "Titans' 171 points allowed in last four games is most in four-game stretch since the 2021 Jets",
-      "published_at": "2026-11-30T15:21:24.000Z",
-      "observed_at": "2026-11-30T15:30:22.016Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "NYJ",
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/jamie-foxx-to-host-nfl-honors-live-on-netflix-on-saturday-feb-13",
-      "source_name": "NFL.com",
-      "headline": "Jamie Foxx to host 'NFL Honors' LIVE on Netflix on Saturday, Feb. 13",
-      "published_at": "2026-11-30T03:34:01.000Z",
-      "observed_at": "2026-11-30T15:40:18.422Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-panthers-bucs-lakers-rockets-more-nov-30",
-      "source_name": "FOX Sports",
-      "headline": "How To Bet Today's Best Games: Panthers-Bucs, Lakers-Rockets, More — Nov. 30",
-      "published_at": "2026-11-30T15:39:16.000Z",
-      "observed_at": "2026-11-30T15:50:19.322Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "TB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50643841/fantasy-football-waivers-free-agent-pickups-nfl-week-13",
-      "source_name": "ESPN",
-      "headline": "Free agents: Can you trust Joe Milton to repeat Week 12's success?",
-      "published_at": "2026-11-30T15:30:15.000Z",
-      "observed_at": "2026-11-30T16:20:27.330Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/espn/betting/story/_/id/50644668/nfl-week-13-betting-odds-props-early-picks-predictions",
       "source_name": "ESPN",
       "headline": "Early betting tips for NFL Week 13: Will Cowboys keep it competitive in Seattle?",
@@ -41752,6 +41673,91 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2026-inspire-change-changemakers-announced",
+      "source_name": "NFL.com",
+      "headline": "2026 Inspire Change Changemakers announced",
+      "published_at": "2026-12-17T07:38:35.000Z",
+      "observed_at": "2026-12-17T19:50:19.033Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/college-football/lanorris-sellers-nfl-draft-pick-qb-south-carolina",
+      "source_name": "FOX Sports",
+      "headline": "LaNorris Sellers Explains Why Mixed NFL Draft Feedback Kept Him At South Carolina",
+      "published_at": "2026-12-17T19:48:07.000Z",
+      "observed_at": "2026-12-17T19:50:19.033Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-odds-no-1-pick",
+      "source_name": "FOX Sports",
+      "headline": "2027 NFL Draft No. 1 Pick Odds: Drew Mestemaker Pulls Away From Jeremiah Smith",
+      "published_at": "2026-12-17T19:44:49.000Z",
+      "observed_at": "2026-12-17T19:50:19.033Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dandre-swift-has-no-injury-designation-set-to-play-saturday-vs-bills",
+      "source_name": "Pro Football Talk",
+      "headline": "D'Andre Swift has no injury designation, set to play Saturday vs. Bills",
+      "published_at": "2026-12-17T19:34:44.000Z",
+      "observed_at": "2026-12-17T19:50:19.033Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CHI"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
