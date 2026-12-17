@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/kyle-juszczyk-accuses-nick-emmanwori-of-making-vulgar-comments-about-his-wife-49ers-seahawks",
-      "source_name": "NFL.com",
-      "headline": "Kyle Juszczyk accuses Nick Emmanwori of making vulgar comments about his wife during 49ers' win",
-      "published_at": "2026-11-30T02:01:08.000Z",
-      "observed_at": "2026-11-30T14:10:19.741Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/neil-reynolds-week-12-wrap-up-2026",
       "source_name": "NFL.com",
       "headline": "Neil Reynolds' Week 12 Wrap Up",
@@ -41758,6 +41736,26 @@
       "detected_category": "trade",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-big-board-2-0-major-shakeup-among-top-qbs-ahead-bowl-season",
+      "source_name": "FOX Sports",
+      "headline": "2027 NFL Draft Big Board 2.0: Major Shakeup Among Top QBs Ahead Of Bowl Season",
+      "published_at": "2026-12-17T16:57:53.000Z",
+      "observed_at": "2026-12-17T17:10:21.676Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
