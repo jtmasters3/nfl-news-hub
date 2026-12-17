@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/broncos-dl-coach-jamar-cain-dies-at-age-of-46",
-      "source_name": "NFL.com",
-      "headline": "Broncos DL coach Jamar Cain dies at age of 46",
-      "published_at": "2026-11-30T07:18:54.000Z",
-      "observed_at": "2026-11-30T19:30:23.405Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/thirty-two-players-nominated-2026-art-rooney-sportsmanship-award",
-      "source_name": "NFL.com",
-      "headline": "Thirty-two players nominated for 2026 Art Rooney Sportsmanship Award",
-      "published_at": "2026-11-30T07:40:21.000Z",
-      "observed_at": "2026-11-30T19:50:19.462Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/falcons-daniel-jones-signing",
       "source_name": "NFL.com",
       "headline": "NFL Network: Falcons signing ex-Colts QB Daniel Jones",
@@ -41776,6 +41738,48 @@
         "SEA"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/colin-cowherd-argues-jerry-jones-patience-makes-cowboys-job-nfls-best-opening",
+      "source_name": "FOX Sports",
+      "headline": "Jerry Jones’ Patience Could Make Cowboys Job The NFL’s Best Potential Opening",
+      "published_at": "2026-12-17T23:10:23.000Z",
+      "observed_at": "2026-12-17T23:30:23.841Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/shedeur-sanders-browns-quarterback-playoffs",
+      "source_name": "FOX Sports",
+      "headline": "Shedeur Sanders Is Enjoying His Growth, And He's Adding To The Browns' Surprise Story",
+      "published_at": "2026-12-17T23:08:28.000Z",
+      "observed_at": "2026-12-17T23:30:23.841Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
