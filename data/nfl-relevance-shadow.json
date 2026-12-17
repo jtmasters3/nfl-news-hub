@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jamie-foxx-will-host-this-seasons-nfl-honors-which-will-be-streamed-on-netflix",
-      "source_name": "Pro Football Talk",
-      "headline": "Jamie Foxx will host this season's NFL Honors, which will be streamed on Netflix",
-      "published_at": "2026-11-30T16:30:20.000Z",
-      "observed_at": "2026-11-30T16:40:17.433Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colorado-announces-deion-sanders-will-return-for-2027",
       "source_name": "Pro Football Talk",
       "headline": "Colorado announces Deion Sanders will return for 2027",
@@ -41760,6 +41743,27 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-on-hamstring-injury-i-think-ill-be-alright",
+      "source_name": "Pro Football Talk",
+      "headline": "Patrick Mahomes on hamstring injury: I think I'll be alright",
+      "published_at": "2026-12-17T20:28:48.000Z",
+      "observed_at": "2026-12-17T20:40:21.695Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
