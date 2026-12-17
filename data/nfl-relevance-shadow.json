@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-emmanwori-responds-to-kyle-juszczyk-saying-his-trash-talk-crossed-the-line",
-      "source_name": "Pro Football Talk",
-      "headline": "Nick Emmanwori responds to Kyle Juszczyk saying his trash talk crossed the line",
-      "published_at": "2026-11-30T02:31:21.000Z",
-      "observed_at": "2026-11-30T02:40:23.700Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/judge-in-jon-grudens-case-against-nfl-believes-hes-being-gaslit-by-gruden",
       "source_name": "Pro Football Talk",
       "headline": "Judge in Jon Gruden's case against NFL believes he's being \"gaslit\" by Gruden",
@@ -41758,6 +41736,23 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50803326/beyonce-jay-z-super-bowl-lxi",
+      "source_name": "ESPN",
+      "headline": "'Crazy in Love' at Super Bowl LXI? Beyoncé could join Jay-Z at halftime",
+      "published_at": "2026-12-17T02:11:19.000Z",
+      "observed_at": "2026-12-17T02:30:34.451Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
