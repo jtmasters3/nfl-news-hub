@@ -2,40 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/replay-review-whiffed-on-key-fernando-mendoza-fumble",
-      "source_name": "Pro Football Talk",
-      "headline": "Replay review whiffed on key Fernando Mendoza fumble",
-      "published_at": "2026-11-30T16:14:40.000Z",
-      "observed_at": "2026-11-30T16:20:27.330Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-13-wr-konata-mumpfield-qb-cam-ward-among-top-targets",
-      "source_name": "NFL.com",
-      "headline": "2026 NFL fantasy football waiver wire, Week 13: WR Konata Mumpfield, QB Cam Ward among top targets",
-      "published_at": "2026-11-30T04:31:41.000Z",
-      "observed_at": "2026-11-30T16:40:17.433Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jamie-foxx-will-host-this-seasons-nfl-honors-which-will-be-streamed-on-netflix",
       "source_name": "Pro Football Talk",
       "headline": "Jamie Foxx will host this season's NFL Honors, which will be streamed on Netflix",
@@ -41758,6 +41724,42 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-15-picks-best-bets-every-game-wills-wagers",
+      "source_name": "FOX Sports",
+      "headline": "2026-27 NFL Week 15 Picks: Best Bets For Every Game — Will's Wagers",
+      "published_at": "2026-12-17T20:02:29.000Z",
+      "observed_at": "2026-12-17T20:30:24.671Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-tech-qb-thomas-castellanos-sues-ncaa-for-cfp-eligibility",
+      "source_name": "Pro Football Talk",
+      "headline": "Texas Tech QB Thomas Castellanos sues NCAA for CFP eligibility",
+      "published_at": "2026-12-17T20:25:41.000Z",
+      "observed_at": "2026-12-17T20:30:24.671Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "college_ncaa"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
       ]
     }
   ]
