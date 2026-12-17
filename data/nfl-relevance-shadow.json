@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-juszczyk-nick-emmanwori-crossed-the-line-with-trash-talk",
-      "source_name": "Pro Football Talk",
-      "headline": "Kyle Juszczyk: Nick Emmanwori crossed the line with trash talk",
-      "published_at": "2026-11-30T02:03:06.000Z",
-      "observed_at": "2026-11-30T02:10:21.716Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/49ers-defense-puts-show-tom-bradys-lfg-player-game-led-way",
       "source_name": "FOX Sports",
       "headline": "49ers Defense Puts On A Show vs. Seahawks; Tom Brady's LFG Player Of The Game Led The Way",
@@ -41774,6 +41752,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-wild-card-game-remains-up-for-grabs",
+      "source_name": "Pro Football Talk",
+      "headline": "Monday night wild-card game remains up for grabs",
+      "published_at": "2026-12-17T00:09:31.000Z",
+      "observed_at": "2026-12-17T00:20:23.188Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
