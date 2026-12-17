@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-12-2026",
-      "source_name": "FOX Sports",
-      "headline": "Monday Morning NFL Top 10 Rankings: We Have A New No. 1; Bears Move Into Top 3",
-      "published_at": "2026-11-30T14:44:33.000Z",
-      "observed_at": "2026-11-30T15:00:28.625Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "CHI",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-gets-his-200th-win",
       "source_name": "Pro Football Talk",
       "headline": "John Harbaugh gets his 200th win",
@@ -41751,6 +41728,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-c-bryan-hudson-out-for-season-with-ankle-injury",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants C Bryan Hudson out for season with ankle injury",
+      "published_at": "2026-12-17T18:39:17.000Z",
+      "observed_at": "2026-12-17T18:50:25.430Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
