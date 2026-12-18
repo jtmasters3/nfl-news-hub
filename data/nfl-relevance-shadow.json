@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tua-tagovailoa-clears-waivers-becomes-a-free-agent",
-      "source_name": "Pro Football Talk",
-      "headline": "Tua Tagovailoa clears waivers, becomes a free agent",
-      "published_at": "2026-11-30T22:30:57.000Z",
-      "observed_at": "2026-11-30T22:40:20.788Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/demeco-ryans-testing-positive-on-will-anderson-optimistic-about-this-week",
       "source_name": "Pro Football Talk",
       "headline": "DeMeco Ryans: Testing positive on Will Anderson, optimistic about this week",
@@ -41778,6 +41759,27 @@
         "DAL"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-donald-comeback-hasnt-been-what-i-expected-just-want-to-finish-strong",
+      "source_name": "Pro Football Talk",
+      "headline": "Aaron Donald: Comeback hasn't been what I expected, just want to finish strong",
+      "published_at": "2026-12-18T12:06:00.000Z",
+      "observed_at": "2026-12-18T12:10:39.184Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR"
+      ],
+      "detected_category": "retirement",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
