@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/operations-art-rooney-sportsmanship-award-nominees",
-      "source_name": "NFL.com",
-      "headline": "Operations - Art Rooney Sportsmanship Award Nominees",
-      "published_at": "2026-11-30T07:48:11.000Z",
-      "observed_at": "2026-11-30T20:00:28.688Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/jaguars-lose-lt-walker-little-and-cb-jarrian-jones-to-seasonending-knee-injuries",
       "source_name": "FOX Sports",
       "headline": "Jaguars Lose LT Walker Little, CB Jarrian Jones To Season-Ending Knee Injuries",
@@ -41777,6 +41760,28 @@
       "headline": "Follow live: Chargers look to spoil 49ers' pursuit of first-round bye on TNF",
       "published_at": "2026-12-18T01:15:18.000Z",
       "observed_at": "2026-12-18T01:20:42.040Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-mccaffrey-scores-50-yard-td-after-chargers-fumble-opening-possession",
+      "source_name": "Pro Football Talk",
+      "headline": "Christian McCaffrey scores 50-yard TD after Chargers fumble opening possession",
+      "published_at": "2026-12-18T01:32:49.000Z",
+      "observed_at": "2026-12-18T01:40:21.915Z",
       "decision": "keep",
       "classification": "nfl",
       "confidence": "high",
