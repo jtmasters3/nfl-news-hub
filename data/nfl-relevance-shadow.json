@@ -2,48 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/broncos-mourn-the-death-of-defensive-line-coach-jamar-cain-at-46",
-      "source_name": "FOX Sports",
-      "headline": "Broncos Announce Sudden Death Of Defensive Line Coach Jamar Cain At 46",
-      "published_at": "2026-11-30T20:42:11.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/aaron-rodgers-unprecedented-ultimatum-resulted-his-departure",
-      "source_name": "FOX Sports",
-      "headline": "Inside Aaron Rodgers’ Unprecedented Ultimatum That Resulted In His Departure",
-      "published_at": "2026-11-30T20:40:25.000Z",
-      "observed_at": "2026-11-30T21:00:28.769Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-jack-campbell-is-still-improving",
       "source_name": "Pro Football Talk",
       "headline": "Dan Campbell: Jack Campbell is still improving",
@@ -41791,6 +41749,45 @@
       "classification": "nfl",
       "confidence": "high",
       "detected_teams": [
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-takes-job-as-high-school-defensive-coordinator",
+      "source_name": "Pro Football Talk",
+      "headline": "C.J. Gardner-Johnson takes job as high-school defensive coordinator",
+      "published_at": "2026-12-18T03:18:01.000Z",
+      "observed_at": "2026-12-18T03:20:44.076Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-third-touchdown-pass-gives-49ers-28-7-lead-over-chargers",
+      "source_name": "Pro Football Talk",
+      "headline": "Brock Purdy's third touchdown pass gives 49ers 28-7 lead over Chargers",
+      "published_at": "2026-12-18T03:08:13.000Z",
+      "observed_at": "2026-12-18T03:20:44.076Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
         "SF"
       ],
       "detected_category": "league_news",
