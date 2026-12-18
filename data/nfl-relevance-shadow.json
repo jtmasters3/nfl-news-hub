@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-13",
-      "source_name": "FOX Sports",
-      "headline": "2026 NFL Power Rankings Week 13: Examining The Biggest Question Facing Each Team",
-      "published_at": "2026-12-01T04:43:34.000Z",
-      "observed_at": "2026-12-01T05:00:27.439Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/baker-mayfield-the-field-was-horrible-i-wasnt-able-to-get-great-footing-on-monday-night",
       "source_name": "Pro Football Talk",
       "headline": "Baker Mayfield: The field was horrible, I wasn't able to get great footing on Monday night",
@@ -41775,6 +41758,27 @@
         "MIN"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-is-good-to-go-for-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "Joe Burrow is good to go for Sunday",
+      "published_at": "2026-12-18T17:53:55.000Z",
+      "observed_at": "2026-12-18T18:00:38.500Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
