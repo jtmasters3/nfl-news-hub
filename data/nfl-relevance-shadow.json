@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-trevor-lawrence-jonathan-taylor-among-nominees-for-art-rooney-sportsmanship-award",
-      "source_name": "Pro Football Talk",
-      "headline": "Josh Allen, Trevor Lawrence, Jonathan Taylor among nominees for Art Rooney Sportsmanship Award",
-      "published_at": "2026-11-30T19:41:54.000Z",
-      "observed_at": "2026-11-30T19:50:19.462Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-shedeur-sanders-has-grown-leaps-and-bounds-i-expect-him-to-play-well",
       "source_name": "Pro Football Talk",
       "headline": "Todd Monken: Shedeur Sanders has grown leaps and bounds, I expect him to play well",
@@ -41776,6 +41759,28 @@
       "detected_teams": [
         "LAC",
         "LAR",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-mike-evans-deebo-samuel-active-for-49ers-chargers",
+      "source_name": "Pro Football Talk",
+      "headline": "Thursday Night Football: Mike Evans, Deebo Samuel active for 49ers-Chargers",
+      "published_at": "2026-12-17T23:56:49.000Z",
+      "observed_at": "2026-12-18T00:10:22.333Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
         "SF"
       ],
       "detected_category": "league_news",
