@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/big-bets-report-1-million-wager-vaporized-bears-big-win-over-lions",
-      "source_name": "FOX Sports",
-      "headline": "Big Bets Report: $1 Million Wager Vaporized With Bears' Big Win Over Lions",
-      "published_at": "2026-12-01T00:17:53.000Z",
-      "observed_at": "2026-12-01T00:30:23.189Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-rb-kimani-vidal-will-miss-a-couple-weeks-with-sprained-knee",
-      "source_name": "Pro Football Talk",
-      "headline": "Chargers RB Kimani Vidal will miss a couple weeks with sprained knee",
-      "published_at": "2026-12-01T00:24:59.000Z",
-      "observed_at": "2026-12-01T00:30:23.189Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50648210/seahawks-decide-stick-qb-darnold-mnf-vs-cowboys",
       "source_name": "ESPN",
       "headline": "Seahawks decide to stick with QB Darnold next week vs. Cowboys",
@@ -41783,6 +41740,45 @@
       "confidence": "high",
       "detected_teams": [
         "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50799342/fantasy-football-lineup-sit-start-nfl-week-15",
+      "source_name": "ESPN",
+      "headline": "What to know for Week 15: To ride with the streamers who got you here, or not?",
+      "published_at": "2026-12-18T13:37:35.000Z",
+      "observed_at": "2026-12-18T14:01:00.210Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-experience-from-2023-helps-me-stay-focused-amid-mvp-talk",
+      "source_name": "Pro Football Talk",
+      "headline": "Brock Purdy: Experience from 2023 helps me stay focused amid MVP talk",
+      "published_at": "2026-12-18T13:48:09.000Z",
+      "observed_at": "2026-12-18T14:01:00.210Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "SF"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
