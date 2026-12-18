@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50646627/receiving-record-jaxon-smith-njigba-calvin-johnson",
-      "source_name": "ESPN",
-      "headline": "How close is Jaxon Smith-Njigba to breaking Calvin Johnson's NFL single-season receiving record?",
-      "published_at": "2026-12-01T01:06:37.000Z",
-      "observed_at": "2026-12-01T01:40:31.499Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50043976/jacksonville-jaguars-travis-hunter-stats-snaps-tracker",
       "source_name": "ESPN",
       "headline": "Tracking Jaguars CB/WR Travis Hunter's 2026 season",
@@ -41786,6 +41769,27 @@
         "SF"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/bears-jeffery-simmons-relishes-bright-lights-up-next-josh-allen-on-saturday-night",
+      "source_name": "NFL.com",
+      "headline": "Bears' Jeffery Simmons relishes bright lights. Up next: Josh Allen on Saturday night",
+      "published_at": "2026-12-18T11:46:07.000Z",
+      "observed_at": "2026-12-18T15:00:34.407Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
