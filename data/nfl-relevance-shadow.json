@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Power Rankings, Week 13: Steelers rise after dumping Aaron Rodgers; Broncos, Cowboys plummet",
-      "published_at": "2026-12-01T03:58:36.000Z",
-      "observed_at": "2026-12-01T16:10:19.326Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "DEN",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-on-aaron-rodgers-drama-i-think-things-stay-in-house",
       "source_name": "Pro Football Talk",
       "headline": "Troy Aikman on Aaron Rodgers drama: \"I think things stay in-house\"",
@@ -41809,6 +41786,25 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/first-time-pro-bowlers-jordan-love-david-bailey-travis-hunter-among-10-players-who-deserve-honor",
+      "source_name": "NFL.com",
+      "headline": "First-time Pro Bowlers? Jordan Love, David Bailey, Travis Hunter among 10 players who deserve honor",
+      "published_at": "2026-12-18T11:05:17.000Z",
+      "observed_at": "2026-12-18T23:10:22.664Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
