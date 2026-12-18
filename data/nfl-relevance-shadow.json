@@ -2,69 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-on-aaron-rodgers-drama-i-think-things-stay-in-house",
-      "source_name": "Pro Football Talk",
-      "headline": "Troy Aikman on Aaron Rodgers drama: \"I think things stay in-house\"",
-      "published_at": "2026-12-01T16:07:27.000Z",
-      "observed_at": "2026-12-01T16:20:19.803Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50654574/sources-giants-waiving-safety-jason-pinnock",
-      "source_name": "ESPN",
-      "headline": "Sources: Giants waiving safety Pinnock after he was healthy scratch Sunday",
-      "published_at": "2026-12-01T16:02:45.000Z",
-      "observed_at": "2026-12-01T16:30:33.725Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorbsy-has-accepted-an-invitation-to-the-senior-bowl",
-      "source_name": "Pro Football Talk",
-      "headline": "Brendan Sorbsy has accepted an invitation to the Senior Bowl",
-      "published_at": "2026-12-01T16:23:30.000Z",
-      "observed_at": "2026-12-01T16:30:33.725Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-macdonald-at-his-best-sam-darnold-is-a-pretty-dang-good-qb-who-led-us-to-a-championship",
       "source_name": "Pro Football Talk",
       "headline": "Mike Macdonald: At his best, Sam Darnold is a pretty dang good QB who led us to a championship",
@@ -41805,6 +41742,67 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50821308/parsons-puts-packers-struggles-players-not-coaches",
+      "source_name": "ESPN",
+      "headline": "Parsons puts Packers' recent struggles on the players, not coaches",
+      "published_at": "2026-12-18T22:51:03.000Z",
+      "observed_at": "2026-12-18T23:30:46.994Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+      "source_name": "ESPN",
+      "headline": "Inactives watch: Gibbs, Burrow good to go, Lawrence out, Hockenson questionable",
+      "published_at": "2026-12-18T23:15:00.000Z",
+      "observed_at": "2026-12-18T23:30:46.994Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/47809892/2026-super-bowl-lxi-odds-nfl-sports-betting-season-win-totals-playoffs",
+      "source_name": "ESPN",
+      "headline": "Super Bowl odds: 49ers, Bills solidify positions, Bears are biggest book liability",
+      "published_at": "2026-12-15T22:13:37.000Z",
+      "observed_at": "2026-12-18T23:30:46.994Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CHI",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
