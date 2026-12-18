@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lawyer-says-jim-mora-is-considering-legal-action-against-colorado-state",
-      "source_name": "Pro Football Talk",
-      "headline": "Lawyer says Jim Mora is considering legal action against Colorado State",
-      "published_at": "2026-12-01T04:36:26.000Z",
-      "observed_at": "2026-12-01T04:50:28.813Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-13",
       "source_name": "FOX Sports",
       "headline": "2026 NFL Power Rankings Week 13: Examining The Biggest Question Facing Each Team",
@@ -41771,6 +41754,27 @@
         "CIN"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-likely-to-return-sunday-vs-vikings-but-isiah-pachecos-ankle-is-a-concern",
+      "source_name": "Pro Football Talk",
+      "headline": "Jahmyr Gibbs likely to return Sunday vs. Vikings, but Isiah Pacheco's ankle is a concern",
+      "published_at": "2026-12-18T17:46:59.000Z",
+      "observed_at": "2026-12-18T17:50:27.334Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
