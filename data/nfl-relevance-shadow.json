@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/twelve-nfl-teams-could-feature-new-starting-qb-2027",
-      "source_name": "FOX Sports",
-      "headline": "Twelve NFL Teams Most Likely To Feature A New Starting QB In 2027",
-      "published_at": "2026-12-01T15:07:33.000Z",
-      "observed_at": "2026-12-01T15:20:20.819Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/who-is-the-bills-real-mvp-why-josh-allen-isn-t-atop-the-list",
       "source_name": "NFL.com",
       "headline": "Who is the Bills' real MVP? Why Josh Allen isn't atop the list",
@@ -41803,6 +41784,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-questionable-to-play-in-green-bay",
+      "source_name": "Pro Football Talk",
+      "headline": "Malik Willis questionable to play in Green Bay",
+      "published_at": "2026-12-18T21:25:26.000Z",
+      "observed_at": "2026-12-18T21:30:26.647Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB",
+        "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
