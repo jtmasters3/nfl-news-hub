@@ -2,83 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/qb-stock-market-week-13-its-thin-clutch-line-between-love-williams",
-      "source_name": "FOX Sports",
-      "headline": "QB Stock Market Week 13: It's A Thin (Clutch) Line Between Love And Williams",
-      "published_at": "2026-12-01T14:45:44.000Z",
-      "observed_at": "2026-12-01T15:00:38.687Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ashton-jeanty-is-the-only-player-with-500-yards-both-rushing-and-receiving-in-2026",
-      "source_name": "Pro Football Talk",
-      "headline": "Ashton Jeanty is the only player with 500+ yards both rushing and receiving in 2026",
-      "published_at": "2026-12-01T14:51:29.000Z",
-      "observed_at": "2026-12-01T15:00:38.687Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-to-sign-ol-cody-ford-to-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Jaguars to sign OL Cody Ford to practice squad",
-      "published_at": "2026-12-01T15:08:31.000Z",
-      "observed_at": "2026-12-01T15:10:23.420Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/pressure-is-hounding-sam-darnold-in-the-pocket-now-it-s-mounting-off-the-field-too",
-      "source_name": "NFL.com",
-      "headline": "Pressure is hounding Sam Darnold in the pocket. Now it's mounting off the field, too",
-      "published_at": "2026-12-01T01:46:06.000Z",
-      "observed_at": "2026-12-01T15:20:20.819Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/twelve-nfl-teams-could-feature-new-starting-qb-2027",
       "source_name": "FOX Sports",
       "headline": "Twelve NFL Teams Most Likely To Feature A New Starting QB In 2027",
@@ -41799,6 +41722,87 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50820509/rams-mcvay-downplays-speculation-future-la",
+      "source_name": "ESPN",
+      "headline": "Rams' McVay downplays speculation over his future: 'There's no news there'",
+      "published_at": "2026-12-18T21:07:06.000Z",
+      "observed_at": "2026-12-18T21:20:30.541Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50820622/49ers-mike-evans-deebo-samuel-likely-not-long-term",
+      "source_name": "ESPN",
+      "headline": "Niners optimistic that injured Evans, Samuel won't miss extended time",
+      "published_at": "2026-12-18T21:07:06.000Z",
+      "observed_at": "2026-12-18T21:20:30.541Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50820580/bengals-rb-samaje-perine-questionable-hip-injury",
+      "source_name": "ESPN",
+      "headline": "Bengals RB Perine questionable vs. Panthers with hip injury",
+      "published_at": "2026-12-18T21:07:06.000Z",
+      "observed_at": "2026-12-18T21:20:30.541Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "CIN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck",
+      "source_name": "Pro Football Talk",
+      "headline": "Troy Aikman's Sports Broadcasting Hall of Fame speech snubs Joe Buck",
+      "published_at": "2026-12-18T21:11:20.000Z",
+      "observed_at": "2026-12-18T21:20:30.541Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
