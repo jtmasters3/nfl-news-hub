@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/week-14-schedule-change",
-      "source_name": "NFL.com",
-      "headline": "Week 14 schedule change",
-      "published_at": "2026-12-01T06:50:00.000Z",
-      "observed_at": "2026-12-01T19:00:29.116Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-tyler-shough-out-indefinitely-with-ac-joint-sprain",
       "source_name": "Pro Football Talk",
       "headline": "Report: Tyler Shough out indefinitely with AC joint sprain",
@@ -41807,6 +41790,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+      "source_name": "ESPN",
+      "headline": "Our NFL Week 15 crystal ball: Five analysts make predictions, from upsets to TD scorers",
+      "published_at": "2026-12-19T13:09:58.000Z",
+      "observed_at": "2026-12-19T13:40:46.090Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "WAS"
+      ],
+      "detected_category": "fantasy",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
