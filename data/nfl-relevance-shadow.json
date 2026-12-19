@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-bears-have-confidence-not-complacency",
-      "source_name": "Pro Football Talk",
-      "headline": "Ben Johnson: Bears have confidence, not complacency",
-      "published_at": "2026-12-01T20:19:20.000Z",
-      "observed_at": "2026-12-01T20:30:27.197Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-defensive-player-year-odds",
       "source_name": "FOX Sports",
       "headline": "2026-27 NFL DPOY Odds: Houston's Will Anderson Jr. Favored",
@@ -41819,6 +41798,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-19",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Saturday, Dec. 19",
+      "published_at": "2026-12-19T06:23:37.000Z",
+      "observed_at": "2026-12-19T18:30:28.400Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
