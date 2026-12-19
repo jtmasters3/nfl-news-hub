@@ -2,53 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-wake-forest-over-miami-jaguars-bears",
-      "source_name": "FOX Sports",
-      "headline": "Favorite 'Dogs: Back Wake Forest Over Miami, Jaguars At Bears",
-      "published_at": "2026-12-01T21:27:38.000Z",
-      "observed_at": "2026-12-01T21:30:23.612Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "JAX",
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [
-        "college_football_phrase"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-waive-dl-andrew-billings-wr-devin-duvernay",
-      "source_name": "Pro Football Talk",
-      "headline": "Cardinals waive DL Andrew Billings, WR Devin Duvernay",
-      "published_at": "2026-12-01T21:16:47.000Z",
-      "observed_at": "2026-12-01T21:30:23.612Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-waive-de-nate-lynn",
       "source_name": "Pro Football Talk",
       "headline": "Jets waive DE Nate Lynn",
@@ -41814,6 +41767,52 @@
         "BUF"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/week-15-saturday-inactives-seahawks-eagles-bears-bills",
+      "source_name": "NFL.com",
+      "headline": "Week 15 Saturday inactives: Seahawks-Eagles; Bears-Bills",
+      "published_at": "2026-12-19T08:33:13.000Z",
+      "observed_at": "2026-12-19T20:40:28.156Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CHI",
+        "PHI",
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-chiefs-signed-justin-tucker-to-53-man-roster-because-giants-tried-to-sign-him",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Chiefs signed Justin Tucker to 53-man roster because Giants tried to sign him",
+      "published_at": "2026-12-19T20:30:15.000Z",
+      "observed_at": "2026-12-19T20:40:28.156Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "NYG"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
