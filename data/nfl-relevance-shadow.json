@@ -2,26 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jauan-jennings-clears-waivers-free-to-sign-with-any-team",
-      "source_name": "Pro Football Talk",
-      "headline": "Jauan Jennings clears waivers, free to sign with any team",
-      "published_at": "2026-12-01T21:45:55.000Z",
-      "observed_at": "2026-12-01T22:00:27.663Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "medium",
-      "detected_teams": [],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "phrase_signs_with",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_weak_uncontradicted_transaction_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/free-agent-lb-bobby-wagner-visiting-lions",
       "source_name": "Pro Football Talk",
       "headline": "Free agent LB Bobby Wagner visiting Lions",
@@ -41818,6 +41798,28 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/denzel-boston-clears-concussion-protocol-remains-questionable-for-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "Denzel Boston clears concussion protocol, remains questionable for Sunday",
+      "published_at": "2026-12-19T21:54:35.000Z",
+      "observed_at": "2026-12-19T22:00:29.666Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE",
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
