@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-joe-milton-made-every-type-of-play-you-could-make-on-thanksgiving",
-      "source_name": "Pro Football Talk",
-      "headline": "Nick Sirianni: Joe Milton made every type of play you could make on Thanksgiving",
-      "published_at": "2026-12-01T17:26:20.000Z",
-      "observed_at": "2026-12-01T17:40:20.924Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-sign-dt-esezi-otomewo-to-active-roster",
       "source_name": "Pro Football Talk",
       "headline": "Steelers sign DT Esezi Otomewo to active roster",
@@ -41799,6 +41782,27 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-opens-the-door-to-working-out-kickers",
+      "source_name": "Pro Football Talk",
+      "headline": "Kyle Shanahan opens the door to working out kickers",
+      "published_at": "2026-12-19T00:28:13.000Z",
+      "observed_at": "2026-12-19T00:40:21.573Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
