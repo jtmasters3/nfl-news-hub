@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-tyler-shough-out-indefinitely-with-ac-joint-sprain",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: Tyler Shough out indefinitely with AC joint sprain",
-      "published_at": "2026-12-01T19:04:01.000Z",
-      "observed_at": "2026-12-01T19:10:19.381Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-open-21-day-practice-window-for-te-hayden-large",
-      "source_name": "Pro Football Talk",
-      "headline": "Bears open 21-day practice window for TE Hayden Large",
-      "published_at": "2026-12-01T19:02:37.000Z",
-      "observed_at": "2026-12-01T19:10:19.381Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-kenneth-walker-did-a-nice-job-in-practice-this-week",
       "source_name": "Pro Football Talk",
       "headline": "Andy Reid: Kenneth Walker did a nice job in practice this week",
@@ -41805,6 +41767,50 @@
         "WAS"
       ],
       "detected_category": "fantasy",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-bears-vs-bills-tv-channel-live-stream-time-dec-19-2026",
+      "source_name": "FOX Sports",
+      "headline": "How to Watch Bears vs. Bills: TV Channel, Live Stream, Time",
+      "published_at": "2026-12-19T13:53:04.000Z",
+      "observed_at": "2026-12-19T14:00:29.312Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-seahawks-vs-eagles-tv-channel-live-stream-time-dec-19-2026",
+      "source_name": "FOX Sports",
+      "headline": "How to Watch Seahawks vs. Eagles: TV Channel, Live Stream, Time",
+      "published_at": "2026-12-19T13:50:43.000Z",
+      "observed_at": "2026-12-19T14:00:29.312Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI",
+        "SEA"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
