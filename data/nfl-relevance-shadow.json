@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/34-potential-house-amendments-could-spell-doom-for-protect-college-sports-act",
-      "source_name": "Pro Football Talk",
-      "headline": "34 potential House amendments could spell doom for Protect College Sports Act",
-      "published_at": "2026-12-01T18:13:38.000Z",
-      "observed_at": "2026-12-01T18:20:20.095Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-moves-chiefs-bengals-to-1-p-m-et-on-sunday-of-week-14",
       "source_name": "Pro Football Talk",
       "headline": "NFL moves Chiefs-Bengals to 1 p.m. ET on Sunday of Week 14",
@@ -41806,6 +41789,28 @@
         "SEA"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-leads-all-nfl-defensive-ends-in-snaps-played-qb-hurries",
+      "source_name": "Pro Football Talk",
+      "headline": "Maxx Crosby leads all NFL defensive ends in snaps played, QB hurries",
+      "published_at": "2026-12-19T10:36:41.000Z",
+      "observed_at": "2026-12-19T10:50:21.890Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "LV"
+      ],
+      "detected_category": "trade",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
