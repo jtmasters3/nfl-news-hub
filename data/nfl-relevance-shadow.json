@@ -2,70 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-defensive-player-year-odds",
-      "source_name": "FOX Sports",
-      "headline": "2026-27 NFL DPOY Odds: Houston's Will Anderson Jr. Favored",
-      "published_at": "2026-12-01T20:29:10.000Z",
-      "observed_at": "2026-12-01T20:40:23.163Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-expect-steve-avila-tyler-higbee-to-play-thursday",
-      "source_name": "Pro Football Talk",
-      "headline": "Rams expect Steve Avila, Tyler Higbee to play Thursday",
-      "published_at": "2026-12-01T20:35:44.000Z",
-      "observed_at": "2026-12-01T20:40:23.163Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-again-list-kenneth-walker-as-full-participant-for-tuesdays-practice",
-      "source_name": "Pro Football Talk",
-      "headline": "Chiefs again list Kenneth Walker as full participant for Tuesday's practice",
-      "published_at": "2026-12-01T20:32:54.000Z",
-      "observed_at": "2026-12-01T20:40:23.163Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-put-deshaun-watson-on-injured-reserve",
       "source_name": "Pro Football Talk",
       "headline": "Browns put Deshaun Watson on injured reserve",
@@ -41815,6 +41751,67 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/patriots-tommy-devito-questionable-expected-to-play-chiefs",
+      "source_name": "NFL.com",
+      "headline": "Patriots' Tommy DeVito questionable, but expected to play vs. Chiefs after limited week of practice",
+      "published_at": "2026-12-19T06:48:05.000Z",
+      "observed_at": "2026-12-19T18:50:27.168Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "NE"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-comeback-player-year",
+      "source_name": "FOX Sports",
+      "headline": "2026 NFL Comeback Player Of The Year Odds: Mahomes Favored Over Kittle, Warner",
+      "published_at": "2026-12-17T21:19:59.000Z",
+      "observed_at": "2026-12-19T18:50:27.168Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-sign-kicker-spencer-shrader-to-contract-extension",
+      "source_name": "Pro Football Talk",
+      "headline": "Colts sign kicker Spencer Shrader to contract extension",
+      "published_at": "2026-12-19T18:39:08.000Z",
+      "observed_at": "2026-12-19T18:50:27.168Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND"
+      ],
+      "detected_category": "contract",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:contract"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
