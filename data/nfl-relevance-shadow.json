@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/its-currently-impossible-to-police-the-things-players-say-to-each-other-during-games",
-      "source_name": "Pro Football Talk",
-      "headline": "It's currently impossible to police the things players say to each other during games",
-      "published_at": "2026-12-01T18:42:03.000Z",
-      "observed_at": "2026-12-01T18:50:21.796Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-will-activate-rb-jonathon-brooks-from-injured-reserve-this-week",
       "source_name": "Pro Football Talk",
       "headline": "Panthers will activate RB Jonathon Brooks from injured reserve this week",
@@ -41816,6 +41794,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left",
+      "source_name": "Pro Football Talk",
+      "headline": "Four division titles could be clinched, with three weeks left",
+      "published_at": "2026-12-19T12:30:10.000Z",
+      "observed_at": "2026-12-19T12:40:41.397Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
