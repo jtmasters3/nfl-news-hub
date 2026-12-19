@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-1",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Latest league updates from Tuesday, Dec. 1",
-      "published_at": "2026-12-01T06:13:22.000Z",
-      "observed_at": "2026-12-01T18:20:20.095Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/34-potential-house-amendments-could-spell-doom-for-protect-college-sports-act",
       "source_name": "Pro Football Talk",
       "headline": "34 potential House amendments could spell doom for Protect College Sports Act",
@@ -41801,6 +41784,28 @@
         "KC"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/eagles-vs-seahawks-prediction-odds-pick-nfl-week-15",
+      "source_name": "FOX Sports",
+      "headline": "Eagles vs. Seahawks Prediction, Odds, Pick For NFL Week 15",
+      "published_at": "2026-12-19T10:00:23.000Z",
+      "observed_at": "2026-12-19T10:30:29.389Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI",
+        "SEA"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
