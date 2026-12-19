@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/week-13-nfl-mvp-tracker-jahmyr-gibbs-fred-warner-among-non-qbs-worthy-of-award",
-      "source_name": "NFL.com",
-      "headline": "Week 13 NFL MVP tracker: Jahmyr Gibbs, Fred Warner among non-QBs worthy of award",
-      "published_at": "2026-12-01T09:22:16.000Z",
-      "observed_at": "2026-12-01T21:30:23.612Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-wake-forest-over-miami-jaguars-bears",
       "source_name": "FOX Sports",
       "headline": "Favorite 'Dogs: Back Wake Forest Over Miami, Jaguars At Bears",
@@ -41810,6 +41793,27 @@
         "NE"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-cook-iii-can-set-record-for-consecutive-games-with-rushing-td",
+      "source_name": "Pro Football Talk",
+      "headline": "James Cook III can set record for consecutive games with rushing TD",
+      "published_at": "2026-12-19T20:26:49.000Z",
+      "observed_at": "2026-12-19T20:30:29.061Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
