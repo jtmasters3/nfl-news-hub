@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50656755/broncos-defense-big-plays-third-running-back-tight-end",
-      "source_name": "ESPN",
-      "headline": "Does Broncos' defense have an Achilles heel? Why big plays have been a problem",
-      "published_at": "2026-12-02T12:39:22.000Z",
-      "observed_at": "2026-12-02T13:00:38.679Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50660984/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-      "source_name": "ESPN",
-      "headline": "Matchup rankings for Week 13: Upgrade San Darnold, downgrade Rhamondre Stevenson",
-      "published_at": "2026-12-02T12:42:13.000Z",
-      "observed_at": "2026-12-02T13:00:38.679Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/rams-trent-mcduffie-no-bad-blood-chiefs-patrick-mahomes",
       "source_name": "NFL.com",
       "headline": "Rams' Trent McDuffie has 'no bad blood' with Chiefs: Facing Patrick Mahomes is why you play this game",
@@ -41870,6 +41832,49 @@
         "CHI"
       ],
       "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allens-fourth-td-throw-has-bills-back-up-by-10",
+      "source_name": "Pro Football Talk",
+      "headline": "Josh Allen's fourth TD throw has Bills back up by 10",
+      "published_at": "2026-12-20T04:15:16.000Z",
+      "observed_at": "2026-12-20T04:20:21.047Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dandre-swifts-td-run-has-bears-back-to-within-24-21",
+      "source_name": "Pro Football Talk",
+      "headline": "D'Andre Swift's TD run has Bears back to within 24-21",
+      "published_at": "2026-12-20T04:07:03.000Z",
+      "observed_at": "2026-12-20T04:20:21.047Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
