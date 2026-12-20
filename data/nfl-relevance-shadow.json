@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/thirty-two-nominees-announced-for-paul-j-tagliabue-academic-excellence-award",
-      "source_name": "NFL.com",
-      "headline": "Thirty-two nominees announced for Paul J. Tagliabue Academic Excellence Award",
-      "published_at": "2026-12-02T03:31:15.000Z",
-      "observed_at": "2026-12-02T15:40:18.977Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/one-week-later-its-more-clear-than-ever-that-the-aaron-rodgers-mike-mccarthy-reunion-was-destined-to-fail",
       "source_name": "Pro Football Talk",
       "headline": "One week later, it's more clear than ever that the Aaron Rodgers-Mike McCarthy reunion was destined to fail",
@@ -41887,6 +41870,28 @@
         "CHI"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/jets-vs-cardinals-prediction-odds-pick-nfl-week-15",
+      "source_name": "FOX Sports",
+      "headline": "Jets vs. Cardinals Prediction, Odds, Pick For NFL Week 15",
+      "published_at": "2026-12-20T09:05:49.000Z",
+      "observed_at": "2026-12-20T09:30:28.347Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ARI",
+        "NYJ"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
