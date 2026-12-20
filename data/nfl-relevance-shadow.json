@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-brian-schottenheimer-gives-us-best-chance-now-well-see-how-it-looks-after-season",
-      "source_name": "Pro Football Talk",
-      "headline": "Jerry Jones: Brian Schottenheimer gives us best chance now, we'll see how it looks after season",
-      "published_at": "2026-12-02T15:05:51.000Z",
-      "observed_at": "2026-12-02T15:10:21.592Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/chiefs-vs-rams-three-must-know-storylines-for-thursday-s-week-13-prime-time-game",
       "source_name": "NFL.com",
       "headline": "Chiefs vs. Rams: Three must-know storylines for Thursday's Week 13 prime-time game",
@@ -41880,6 +41863,28 @@
       "detected_teams": [
         "GB",
         "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/bengals-vs-panthers-prediction-odds-pick-nfl-week-15",
+      "source_name": "FOX Sports",
+      "headline": "Bengals vs. Panthers Prediction, Odds, Pick For NFL Week 15",
+      "published_at": "2026-12-20T06:00:53.000Z",
+      "observed_at": "2026-12-20T06:40:21.001Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "CIN"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
