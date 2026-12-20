@@ -2,89 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-to-return-to-practice-on-wednesday",
-      "source_name": "Pro Football Talk",
-      "headline": "Brock Purdy to return to practice on Wednesday",
-      "published_at": "2026-12-02T19:36:25.000Z",
-      "observed_at": "2026-12-02T19:40:23.620Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/how-fernando-mendoza-and-the-raiders-plan-to-spend-their-bye-week",
-      "source_name": "NFL.com",
-      "headline": "How Fernando Mendoza and the Raiders plan to spend their bye week",
-      "published_at": "2026-12-02T01:16:05.000Z",
-      "observed_at": "2026-12-02T19:50:27.677Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-designate-rb-tank-bigsby-for-return-sign-s-cole-wisniewski-to-active-roster",
-      "source_name": "Pro Football Talk",
-      "headline": "Eagles designate RB Tank Bigsby for return, sign S Cole Wisniewski to active roster",
-      "published_at": "2026-12-02T19:56:34.000Z",
-      "observed_at": "2026-12-02T20:00:36.276Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-to-sign-nick-mullens-off-of-jaguars-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Seahawks to sign Nick Mullens off of Jaguars practice squad",
-      "published_at": "2026-12-02T19:50:17.000Z",
-      "observed_at": "2026-12-02T20:00:36.276Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "SEA"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jk-dobbins-excused-from-practice-as-he-and-broncos-prepare-to-part-ways",
       "source_name": "Pro Football Talk",
       "headline": "JK Dobbins excused from practice as he and Broncos prepare to part ways",
@@ -41888,6 +41805,93 @@
       "detected_teams": [
         "IND",
         "TEN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tetairoa-mcmillan-panthers-lead-bengals-24-13-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Tetairoa McMillan, Panthers lead Bengals 31-13 at halftime",
+      "published_at": "2026-12-20T19:54:55.000Z",
+      "observed_at": "2026-12-20T20:00:31.177Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "CIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-tie-commanders-7-7-on-andy-dalton-td-pass",
+      "source_name": "Pro Football Talk",
+      "headline": "Falcons tie Commanders 7-7 on Andy Dalton TD pass",
+      "published_at": "2026-12-20T19:53:55.000Z",
+      "observed_at": "2026-12-20T20:00:31.177Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "WAS"
+      ],
+      "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-lead-texans-13-3-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Jaguars lead Texans 13-3 at halftime",
+      "published_at": "2026-12-20T19:51:08.000Z",
+      "observed_at": "2026-12-20T20:00:31.177Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "JAX"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-is-active-as-the-cardinals-backup-qb",
+      "source_name": "Pro Football Talk",
+      "headline": "Carson Beck is active as the Cardinals' backup QB",
+      "published_at": "2026-12-20T19:47:18.000Z",
+      "observed_at": "2026-12-20T20:00:31.177Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ARI"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
