@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50657914/aaron-rodgers-mike-mccarthy-pittsburgh-steelers",
-      "source_name": "ESPN",
-      "headline": "'Back to a dark place': How the Rodgers-McCarthy reunion imploded again",
-      "published_at": "2026-12-02T12:18:26.000Z",
-      "observed_at": "2026-12-02T13:00:38.679Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50654288/week-13-buzz-fantasy-predictions-graziano-fowler-2026",
       "source_name": "ESPN",
       "headline": "Latest Week 13 buzz: What now for Browns, Seahawks? Which QBs could get paid in 2027?",
@@ -41870,6 +41853,28 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-dominate-first-half-but-lead-bills-only-14-9-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Bears dominate first half but lead Bills only 14-9 at halftime",
+      "published_at": "2026-12-20T02:56:55.000Z",
+      "observed_at": "2026-12-20T03:10:36.855Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "CHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
