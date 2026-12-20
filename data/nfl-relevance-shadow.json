@@ -2,48 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/after-landing-with-commanders-brandon-aiyuk-says-everything-worked-out-as-he-wanted",
-      "source_name": "NFL.com",
-      "headline": "After landing with Commanders, Brandon Aiyuk says 'everything worked out' as he wanted",
-      "published_at": "2026-12-02T10:01:06.000Z",
-      "observed_at": "2026-12-03T00:00:29.597Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-heyward-on-aaron-rodgers-i-wish-the-situation-did-not-happen",
-      "source_name": "Pro Football Talk",
-      "headline": "Cam Heyward on Aaron Rodgers: \"I wish the situation did not happen\"",
-      "published_at": "2026-12-02T23:55:00.000Z",
-      "observed_at": "2026-12-03T00:00:29.597Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50667468/commanders-brandon-aiyuk-say-paid-11m-no-11",
       "source_name": "ESPN",
       "headline": "Aiyuk 'grateful' to get his No. 11, leaves $1.1M payment for it unconfirmed",
@@ -41911,6 +41869,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50841379/pickens-benched-1st-series-disciplinary-reasons",
+      "source_name": "ESPN",
+      "headline": "Source: Cowboys' Pickens benched for 1st series for disciplinary reasons",
+      "published_at": "2026-12-20T22:13:26.000Z",
+      "observed_at": "2026-12-20T22:40:25.096Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/40699880/fantasy-football-injuries-position-battles-nfl-news-analysis",
+      "source_name": "ESPN",
+      "headline": "Fantasy football buzz: Leading scorers through Sunday's early games",
+      "published_at": "2026-12-20T22:32:12.000Z",
+      "observed_at": "2026-12-20T22:40:25.096Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "fantasy",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
