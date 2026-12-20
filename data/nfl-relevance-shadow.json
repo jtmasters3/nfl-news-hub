@@ -2,48 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50654288/week-13-buzz-fantasy-predictions-graziano-fowler-2026",
-      "source_name": "ESPN",
-      "headline": "Latest Week 13 buzz: What now for Browns, Seahawks? Which QBs could get paid in 2027?",
-      "published_at": "2026-12-02T12:20:58.000Z",
-      "observed_at": "2026-12-02T13:00:38.679Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "SEA"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50654092/2027-nfl-free-agents-ranking-top-25-predictions-buzz",
-      "source_name": "ESPN",
-      "headline": "Early look at the offseason's free agent class: Who are the top 25 players that could be available?",
-      "published_at": "2026-12-02T12:21:03.000Z",
-      "observed_at": "2026-12-02T13:00:38.679Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50657594/commanders-nfc-east-contenders-reasons-defense-daniels",
       "source_name": "ESPN",
       "headline": "How the Commanders have gotten in position for a possible playoff run again",
@@ -41866,6 +41824,48 @@
       "confidence": "high",
       "detected_teams": [
         "BUF",
+        "CHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moores-second-td-gives-bills-17-14-lead",
+      "source_name": "Pro Football Talk",
+      "headline": "DJ Moore's second TD gives Bills 17-14 lead",
+      "published_at": "2026-12-20T03:34:04.000Z",
+      "observed_at": "2026-12-20T03:40:24.672Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-have-five-healthy-dbs-remaining-in-second-half",
+      "source_name": "Pro Football Talk",
+      "headline": "Bears have five healthy DBs remaining in second half",
+      "published_at": "2026-12-20T03:26:45.000Z",
+      "observed_at": "2026-12-20T03:40:24.672Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
         "CHI"
       ],
       "detected_category": "league_news",
