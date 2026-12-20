@@ -2,90 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/giants-claim-von-miller-nfl-s-active-sack-leader-off-waivers-from-rival-cowboys",
-      "source_name": "NFL.com",
-      "headline": "Giants claim Von Miller, NFL's active sack leader, off waivers from rival Cowboys",
-      "published_at": "2026-12-02T10:13:11.000Z",
-      "observed_at": "2026-12-02T22:20:25.044Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyler-shough-not-going-on-ir-but-hes-unsure-if-hell-return-in-2026",
-      "source_name": "Pro Football Talk",
-      "headline": "Tyler Shough not going on IR, but he's unsure if he'll return in 2026",
-      "published_at": "2026-12-02T22:07:24.000Z",
-      "observed_at": "2026-12-02T22:20:25.044Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "NO"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-claim-von-miller-off-waivers",
-      "source_name": "Pro Football Talk",
-      "headline": "Giants claim Von Miller off waivers",
-      "published_at": "2026-12-02T22:07:18.000Z",
-      "observed_at": "2026-12-02T22:20:25.044Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "NYG"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-win-totals-over-unders-all-32-squads",
-      "source_name": "FOX Sports",
-      "headline": "2026 NFL Win Totals: Over/Unders For All 32 Teams After Week 12",
-      "published_at": "2026-12-02T22:23:30.000Z",
-      "observed_at": "2026-12-02T22:30:23.446Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/j-j-mccarthy-jaxson-dart-colin-cowherd-sees-giants-qb-dilemma-brewing",
       "source_name": "FOX Sports",
       "headline": "J.J. McCarthy Or Jaxson Dart? Colin Cowherd Sees Giants QB Dilemma Brewing",
@@ -41901,6 +41817,98 @@
       "detected_teams": [
         "HOU",
         "JAX"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/panthers-clinch-nfc-south-win-bengals-buccaneers-loss",
+      "source_name": "NFL.com",
+      "headline": "Panthers earn back-to-back NFC South titles with blowout win over Bengals, Buccaneers' loss",
+      "published_at": "2026-12-20T09:21:08.000Z",
+      "observed_at": "2026-12-20T21:30:43.600Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "CIN",
+        "NO",
+        "TB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-rout-bengals-45-20-clinch-nfc-south",
+      "source_name": "Pro Football Talk",
+      "headline": "Panthers rout Bengals 45-20, clinch NFC South",
+      "published_at": "2026-12-20T21:21:39.000Z",
+      "observed_at": "2026-12-20T21:30:43.600Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "CIN",
+        "NO",
+        "TB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-eliminated-from-playoff-contention-with-32-20-loss-to-saints",
+      "source_name": "Pro Football Talk",
+      "headline": "Buccaneers eliminated from playoff contention with 32-20 loss to Saints",
+      "published_at": "2026-12-20T21:21:30.000Z",
+      "observed_at": "2026-12-20T21:30:43.600Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NO",
+        "TB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-hold-on-for-20-14-win-over-colts",
+      "source_name": "Pro Football Talk",
+      "headline": "Titans hold on for 20-14 win over Colts",
+      "published_at": "2026-12-20T21:19:17.000Z",
+      "observed_at": "2026-12-20T21:30:43.600Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND",
+        "TEN"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
