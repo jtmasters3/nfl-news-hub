@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/jk-dobbins-broncos-release-veteran-rb",
-      "source_name": "NFL.com",
-      "headline": "Report: Broncos to waive veteran RB J.K. Dobbins",
-      "published_at": "2026-12-02T08:12:57.000Z",
-      "observed_at": "2026-12-02T20:20:19.632Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "suspension",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/san-francisco-49ers-playoff-clinching-scenario-new-york-giants",
-      "source_name": "FOX Sports",
-      "headline": "How The 49ers Can Clinch A Playoff Spot In Week 13 Against The Giants",
-      "published_at": "2026-12-02T20:16:59.000Z",
-      "observed_at": "2026-12-02T20:30:30.451Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/robert-saleh-wont-hand-play-calling-to-dc-gus-bradley-im-going-to-see-it-through",
       "source_name": "Pro Football Talk",
       "headline": "Robert Saleh won't hand play-calling to DC Gus Bradley: \"I'm going to see it through\"",
@@ -41895,6 +41852,45 @@
         "NYG"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/jay-glazer-which-coordinators-top-head-coaching-candidates",
+      "source_name": "FOX Sports",
+      "headline": "Jay Glazer Reveals Which Coordinators Will Be Top Head Coach Candidates",
+      "published_at": "2026-12-20T20:14:56.000Z",
+      "observed_at": "2026-12-20T20:20:21.719Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-olb-myles-garrett-cowboys-wr-kavontae-turpin-are-active",
+      "source_name": "Pro Football Talk",
+      "headline": "Rams OLB Myles Garrett, Cowboys WR KaVontae Turpin are active",
+      "published_at": "2026-12-20T20:13:52.000Z",
+      "observed_at": "2026-12-20T20:20:21.719Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "LAR"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
