@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-qb-rankings-index-week-13-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "NFL QB rankings, Week 13: Caleb Williams surges to No. 1; Joe Burrow, Patrick Mahomes exit top tier",
-      "published_at": "2026-12-02T05:48:00.000Z",
-      "observed_at": "2026-12-02T18:10:22.437Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-open-isiah-pachecos-21-day-practice-window",
       "source_name": "Pro Football Talk",
       "headline": "Lions open Isiah Pacheco's 21-day practice window",
@@ -41879,6 +41862,27 @@
       "confidence": "high",
       "detected_teams": [
         "GB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-risks-starting-his-career-1-16-only-the-third-qb-to-do-that-since-1950",
+      "source_name": "Pro Football Talk",
+      "headline": "Spencer Rattler risks starting his career 1-16, only the third QB to do that since 1950",
+      "published_at": "2026-12-20T17:27:28.000Z",
+      "observed_at": "2026-12-20T17:40:21.089Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NO"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
