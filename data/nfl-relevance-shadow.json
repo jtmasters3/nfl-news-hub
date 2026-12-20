@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/haloti-ngata-was-the-greatest-enforcer-in-ravens-history-and-a-gentle-giant-off-the-field",
-      "source_name": "NFL.com",
-      "headline": "Haloti Ngata was the 'greatest enforcer' in Ravens history -- and a 'gentle giant' off the field",
-      "published_at": "2026-12-02T10:16:06.000Z",
-      "observed_at": "2026-12-02T14:40:19.834Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-primetime-documentary-will-debut-on-february-11",
-      "source_name": "Pro Football Talk",
-      "headline": "NFL Primetime documentary will debut on February 11",
-      "published_at": "2026-12-02T14:32:07.000Z",
-      "observed_at": "2026-12-02T14:40:19.834Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-brian-schottenheimer-gives-us-best-chance-now-well-see-how-it-looks-after-season",
       "source_name": "Pro Football Talk",
       "headline": "Jerry Jones: Brian Schottenheimer gives us best chance now, we'll see how it looks after season",
@@ -41876,6 +41838,50 @@
         "SEA"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/falcons-vs-commanders-prediction-odds-pick-nfl-week-15",
+      "source_name": "FOX Sports",
+      "headline": "Falcons vs. Commanders Prediction, Odds, Pick For NFL Week 15",
+      "published_at": "2026-12-20T06:00:44.000Z",
+      "observed_at": "2026-12-20T06:20:39.399Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/packers-vs-dolphins-prediction-odds-pick-nfl-week-15",
+      "source_name": "FOX Sports",
+      "headline": "Packers vs. Dolphins Prediction, Odds, Pick For NFL Week 15",
+      "published_at": "2026-12-20T06:00:13.000Z",
+      "observed_at": "2026-12-20T06:20:39.399Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB",
+        "MIA"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
