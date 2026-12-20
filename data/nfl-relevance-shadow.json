@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-13-of-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "Playoff-clinching scenarios for Week 13 of 2026 NFL season",
-      "published_at": "2026-12-02T05:57:42.000Z",
-      "observed_at": "2026-12-02T18:10:22.437Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-qb-rankings-index-week-13-2026-nfl-season",
       "source_name": "NFL.com",
       "headline": "NFL QB rankings, Week 13: Caleb Williams surges to No. 1; Joe Burrow, Patrick Mahomes exit top tier",
@@ -41875,6 +41858,27 @@
       "confidence": "high",
       "detected_teams": [
         "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-is-on-pace-for-packers-single-season-passing-yardage-record",
+      "source_name": "Pro Football Talk",
+      "headline": "Jordan Love is on pace for Packers' single-season passing yardage record",
+      "published_at": "2026-12-20T17:14:43.000Z",
+      "observed_at": "2026-12-20T17:20:24.127Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
