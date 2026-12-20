@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 13 injury report: Player statuses for all 14 games",
-      "published_at": "2026-12-02T06:49:58.000Z",
-      "observed_at": "2026-12-02T19:00:33.805Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyren-williams-tyler-higbee-among-rams-without-a-game-status-for-thursday-vs-chiefs",
-      "source_name": "Pro Football Talk",
-      "headline": "Kyren Williams, Tyler Higbee among Rams without a game status for Thursday vs. Chiefs",
-      "published_at": "2026-12-02T18:56:22.000Z",
-      "observed_at": "2026-12-02T19:00:33.805Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-wr-antonio-williams-out-weeks-not-months-after-meniscus-surgery",
       "source_name": "Pro Football Talk",
       "headline": "Commanders WR Antonio Williams out \"weeks, not months\" after meniscus surgery",
@@ -41880,6 +41841,50 @@
       "detected_teams": [
         "IND",
         "TEN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-force-fumble-increase-lead-to-14-0",
+      "source_name": "Pro Football Talk",
+      "headline": "Titans force fumble, increase lead to 14-0",
+      "published_at": "2026-12-20T18:22:16.000Z",
+      "observed_at": "2026-12-20T18:30:38.311Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND",
+        "TEN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-take-early-7-0-lead-on-bengals",
+      "source_name": "Pro Football Talk",
+      "headline": "Panthers take early 7-0 lead on Bengals",
+      "published_at": "2026-12-20T18:21:26.000Z",
+      "observed_at": "2026-12-20T18:30:38.311Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "CIN"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
