@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/long-expected-mlb-lockout-is-coming-tonight",
-      "source_name": "Pro Football Talk",
-      "headline": "Long-expected MLB lockout is coming tonight",
-      "published_at": "2026-12-02T02:07:30.000Z",
-      "observed_at": "2026-12-02T02:20:19.037Z",
-      "decision": "reject",
-      "classification": "other_sport",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [
-        "league_mlb"
-      ],
-      "reason_codes": [
-        "other_sport_marker_no_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-strongly-denies-colorado-states-allegations",
       "source_name": "Pro Football Talk",
       "headline": "Jim Mora strongly denies Colorado State's allegations",
@@ -41834,6 +41815,28 @@
       "headline": "Seahawks beat Eagles 25-17, maintain position as NFC's No. 7 seed",
       "published_at": "2026-12-20T01:02:03.000Z",
       "observed_at": "2026-12-20T01:10:24.965Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI",
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/seahawks-eagles-takeaways-sam-darnold-joe-milton",
+      "source_name": "FOX Sports",
+      "headline": "Seattle Wins Again, But Was It Impressive? 3 Takeaways From Seahawks' Victory vs. Eagles",
+      "published_at": "2026-12-20T01:21:41.000Z",
+      "observed_at": "2026-12-20T01:30:28.299Z",
       "decision": "keep",
       "classification": "nfl",
       "confidence": "high",
