@@ -2,104 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sec-wont-be-kicking-out-lsu-after-all",
-      "source_name": "Pro Football Talk",
-      "headline": "SEC won't be kicking out LSU, after all",
-      "published_at": "2026-12-03T21:13:37.000Z",
-      "observed_at": "2026-12-03T21:20:24.144Z",
-      "decision": "reject",
-      "classification": "college_football",
-      "confidence": "medium",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [
-        "conference_sec"
-      ],
-      "reason_codes": [
-        "college_marker_no_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/saints-owner-gayle-benson-kellen-moore-mickey-loomis-safe-2026-season",
-      "source_name": "NFL.com",
-      "headline": "Saints owner Gayle Benson says Kellen Moore, Mickey Loomis will stay for rest of 2026 season",
-      "published_at": "2026-12-03T09:19:50.000Z",
-      "observed_at": "2026-12-03T21:30:24.786Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NO"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-clears-waivers-making-him-free-to-sign-with-any-team",
-      "source_name": "Pro Football Talk",
-      "headline": "J.K. Dobbins clears waivers, making him free to sign with any team",
-      "published_at": "2026-12-03T21:23:19.000Z",
-      "observed_at": "2026-12-03T21:30:24.786Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "medium",
-      "detected_teams": [],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "phrase_signs_with",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_weak_uncontradicted_transaction_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-13-picks-best-bets-every-game-wills-wagers",
-      "source_name": "FOX Sports",
-      "headline": "2026-27 NFL Week 13 Picks: Best Bets For Every Game — Will's Wagers",
-      "published_at": "2026-12-03T21:37:00.000Z",
-      "observed_at": "2026-12-03T21:50:20.493Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-upgraded-to-full-participant-tee-higgins-limited-on-thursday",
-      "source_name": "Pro Football Talk",
-      "headline": "Joe Burrow upgraded to full participant, Tee Higgins limited on Thursday",
-      "published_at": "2026-12-03T21:55:04.000Z",
-      "observed_at": "2026-12-03T22:00:27.626Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-kavontae-turpin-sat-out-practice-thursday-but-og-tyler-booker-returned-to-limited-work",
       "source_name": "Pro Football Talk",
       "headline": "WR KaVontae Turpin sat out practice Thursday, but OG Tyler Booker returned to limited work",
@@ -41975,6 +41877,112 @@
       "confidence": "high",
       "detected_teams": [
         "PIT"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50845192/2026-nfl-week-16-schedule-odds-point-spreads-totals",
+      "source_name": "ESPN",
+      "headline": "NFL Week 16 odds for every game: 49ers favored at Chiefs, Broncos home 'dogs to Bills",
+      "published_at": "2026-12-21T16:28:16.000Z",
+      "observed_at": "2026-12-21T16:50:37.487Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "DEN",
+        "KC",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-21",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Monday, Dec. 21",
+      "published_at": "2026-12-21T04:40:16.000Z",
+      "observed_at": "2026-12-21T16:50:37.487Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-made-a-heads-up-play-by-going-down-to-run-out-the-clock-rather-than-scoring",
+      "source_name": "Pro Football Talk",
+      "headline": "Cam Skattebo made a heads-up play by going down to run out the clock rather than scoring",
+      "published_at": "2026-12-21T16:45:18.000Z",
+      "observed_at": "2026-12-21T16:50:37.487Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE",
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-to-open-davante-adams-practice-window-hope-hell-play-on-christmas",
+      "source_name": "Pro Football Talk",
+      "headline": "Rams to open Davante Adams' practice window, hope he'll play on Christmas",
+      "published_at": "2026-12-21T16:44:11.000Z",
+      "observed_at": "2026-12-21T16:50:37.487Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-second-half-vs-browns-was-a-glimpse-of-who-we-are",
+      "source_name": "Pro Football Talk",
+      "headline": "J.J. McCarthy: Second half vs. Browns was a glimpse of who we are",
+      "published_at": "2026-12-21T16:36:27.000Z",
+      "observed_at": "2026-12-21T16:50:37.487Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE",
+        "NYG"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
