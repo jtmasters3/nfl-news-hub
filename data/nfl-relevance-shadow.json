@@ -2,51 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-im-excited-to-see-shedeur-sanders-play",
-      "source_name": "Pro Football Talk",
-      "headline": "Todd Monken: I'm excited to see Shedeur Sanders play",
-      "published_at": "2026-12-03T16:12:50.000Z",
-      "observed_at": "2026-12-03T16:20:19.601Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "LV"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/players-of-the-month-november-2026-joe-burrow-jahmyr-gibbs",
-      "source_name": "NFL.com",
-      "headline": "Bengals QB Joe Burrow, Lions RB Jahmyr Gibbs highlight November Players of the Month",
-      "published_at": "2026-12-03T05:00:06.000Z",
-      "observed_at": "2026-12-03T17:10:20.468Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "DET",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeffery-simmons-named-the-nfc-defensive-player-of-the-month",
       "source_name": "Pro Football Talk",
       "headline": "Jeffery Simmons named the NFC defensive player of the month",
@@ -41983,6 +41938,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
+      "source_name": "FOX Sports",
+      "headline": "2026 NFL Odds Week 16: Lines, Spreads, Results For All 16 Games",
+      "published_at": "2026-12-21T04:31:49.000Z",
+      "observed_at": "2026-12-21T04:43:14.386Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-lions-defense-bullies-kirk-cousins-detroit-beats-minnesota-27-24",
+      "source_name": "Pro Football Talk",
+      "headline": "Sunday Night Football: Lions defense bullies Kirk Cousins, Detroit beats Minnesota 27-24",
+      "published_at": "2026-12-21T04:34:28.000Z",
+      "observed_at": "2026-12-21T04:43:14.386Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
