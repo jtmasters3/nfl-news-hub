@@ -2,40 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50656499/fantasy-football-playoffs-strategy-tips-pickups",
-      "source_name": "ESPN",
-      "headline": "Fantasy football playoffs are coming! How to set yourself up for a championship run",
-      "published_at": "2026-12-03T12:43:13.000Z",
-      "observed_at": "2026-12-03T13:00:39.708Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50669294/fantasy-football-pickups-upside-playoffs",
-      "source_name": "ESPN",
-      "headline": "8 players to stash ahead of the fantasy playoffs",
-      "published_at": "2026-12-03T12:43:13.000Z",
-      "observed_at": "2026-12-03T13:00:39.708Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/roll-tape-seahawks-problems-start-do-not-end-sam-darnold",
       "source_name": "FOX Sports",
       "headline": "Roll The Tape: The Seahawks' Problems Start — But Do Not End — With Sam Darnold",
@@ -41958,6 +41924,51 @@
       "detected_teams": [
         "DAL",
         "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/through-sickness-and-lost-teeth-packers-grind-out-win-over-dolphins-now-comes-real-test-vs-bears",
+      "source_name": "NFL.com",
+      "headline": "Through sickness and lost teeth, Packers grind out win over Dolphins. Now comes real test vs. Bears",
+      "published_at": "2026-12-21T12:31:05.000Z",
+      "observed_at": "2026-12-21T00:50:27.126Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "GB",
+        "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bo-nix-delivers-again-late-in-fourth-quarter-broncos-beat-raiders-31-30",
+      "source_name": "Pro Football Talk",
+      "headline": "Bo Nix delivers again late in fourth quarter, Broncos beat Raiders 31-30",
+      "published_at": "2026-12-21T00:38:42.000Z",
+      "observed_at": "2026-12-21T00:50:27.126Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN",
+        "LV"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
