@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50675534/fantasy-football-lineup-sit-start-nfl-week-13",
-      "source_name": "ESPN",
-      "headline": "Should you start Sam Darnold, Rome Odunze and Kyle Pitts Sr. in Week 13?",
-      "published_at": "2026-12-04T12:50:10.000Z",
-      "observed_at": "2026-12-04T13:20:30.295Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13",
       "source_name": "ESPN",
       "headline": "Last-minute pickups for Week 13: Lemon, Perine among top candidates",
@@ -41987,6 +41970,27 @@
         "SEA"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dave-canales-no-thought-to-resting-starters-now-will-look-at-whole-scenario-each-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Dave Canales: No thought to resting starters now, will look at whole scenario each week",
+      "published_at": "2026-12-21T23:06:05.000Z",
+      "observed_at": "2026-12-21T23:10:24.598Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
