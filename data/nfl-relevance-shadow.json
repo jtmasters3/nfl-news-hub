@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ex-packer-equanimeous-st-brown-believes-aaron-rodgers-about-mike-mccarthy",
-      "source_name": "Pro Football Talk",
-      "headline": "Ex-Packer Equanimeous St. Brown believes Aaron Rodgers about Mike McCarthy",
-      "published_at": "2026-12-03T11:02:01.000Z",
-      "observed_at": "2026-12-03T11:10:33.499Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-wont-say-whether-he-paid-1-1-million-for-no-11",
       "source_name": "Pro Football Talk",
       "headline": "Brandon Aiyuk won't say whether he paid $1.1 million for No. 11",
@@ -41935,6 +41918,28 @@
       "detected_teams": [
         "DET",
         "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-stomp-cardinals-35-14-for-third-straight-road-win",
+      "source_name": "Pro Football Talk",
+      "headline": "Jets stomp Cardinals 35-14 for third straight road win",
+      "published_at": "2026-12-21T00:12:25.000Z",
+      "observed_at": "2026-12-21T00:20:22.699Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ARI",
+        "NYJ"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
