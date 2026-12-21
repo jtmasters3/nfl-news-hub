@@ -2,62 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-unveils-official-lineup-of-super-bowl-lxi-events-across-los-angeles",
-      "source_name": "NFL.com",
-      "headline": "NFL unveils official lineup of Super Bowl LXI events across Los Angeles",
-      "published_at": "2026-12-03T07:01:34.000Z",
-      "observed_at": "2026-12-03T19:10:34.770Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-tucker-makes-his-return-to-the-nfl-tonight",
-      "source_name": "Pro Football Talk",
-      "headline": "Justin Tucker makes his return to the NFL tonight",
-      "published_at": "2026-12-03T18:59:32.000Z",
-      "observed_at": "2026-12-03T19:10:34.770Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-3",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Latest league updates from Thursday, Dec. 3",
-      "published_at": "2026-12-03T07:12:50.000Z",
-      "observed_at": "2026-12-03T19:20:19.323Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tee-higgins-returns-to-practice-on-thursday",
       "source_name": "Pro Football Talk",
       "headline": "Tee Higgins returns to practice on Thursday",
@@ -41963,6 +41907,69 @@
         "WAS"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/anatomy-of-a-collapse-how-the-commanders-once-again-fell-apart-in-crunch-time",
+      "source_name": "NFL.com",
+      "headline": "Anatomy of a collapse: How the Commanders, once again, fell apart in crunch time",
+      "published_at": "2026-12-21T12:01:06.000Z",
+      "observed_at": "2026-12-21T14:00:39.526Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/dan-campbell-still-steadily-leading-the-lions-has-himself-a-coach-of-the-year-case",
+      "source_name": "NFL.com",
+      "headline": "Dan Campbell, still steadily leading the Lions, has himself a Coach of the Year case",
+      "published_at": "2026-12-21T11:16:06.000Z",
+      "observed_at": "2026-12-21T14:00:39.526Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/cowboys-endure-another-lost-season-now-comes-a-decision-on-brian-schottenheimer",
+      "source_name": "NFL.com",
+      "headline": "Cowboys endure another lost season. Now comes a decision on Brian Schottenheimer",
+      "published_at": "2026-12-21T11:16:06.000Z",
+      "observed_at": "2026-12-21T14:00:39.526Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
