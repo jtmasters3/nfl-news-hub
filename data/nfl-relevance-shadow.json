@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/kansas-city-chiefs-harrison-butker-justin-tucker-suspension",
-      "source_name": "FOX Sports",
-      "headline": "Chiefs Turn To Controversial Justin Tucker Against Rams After Benching Butker",
-      "published_at": "2026-12-03T17:59:13.000Z",
-      "observed_at": "2026-12-03T18:10:19.680Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC",
-        "LAC",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-campbell-lions-still-control-our-destiny-even-after-loss-to-bears",
       "source_name": "Pro Football Talk",
       "headline": "Dan Campbell: Lions still control our destiny even after loss to Bears",
@@ -41985,6 +41962,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aubreys-bad-season-continues-with-another-missed-extra-point",
+      "source_name": "Pro Football Talk",
+      "headline": "Brandon Aubrey's bad season continues with another missed extra point",
+      "published_at": "2026-12-21T12:41:25.000Z",
+      "observed_at": "2026-12-21T12:50:36.300Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
