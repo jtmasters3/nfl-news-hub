@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-wr-jalen-reagor-to-53-man-roster",
-      "source_name": "Pro Football Talk",
-      "headline": "Dolphins sign WR Jalen Reagor to 53-man roster",
-      "published_at": "2026-12-03T17:06:11.000Z",
-      "observed_at": "2026-12-03T17:20:20.920Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIA"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/lions-rb-jahmyr-gibbs-hears-mvp-chatter-says-anybody-should-be-able-to-win",
       "source_name": "NFL.com",
       "headline": "Lions RB Jahmyr Gibbs hears MVP chatter, says 'anybody should be able to win' award",
@@ -41979,6 +41957,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/overreaction-monday-bo-nix-josh-allen-broncos-bills-lions-seahawks",
+      "source_name": "FOX Sports",
+      "headline": "Overreaction Monday: Bo Nix Is The NFL's Most Clutch QB? Josh Allen Is The Best QB?",
+      "published_at": "2026-12-21T05:07:55.000Z",
+      "observed_at": "2026-12-21T05:30:30.061Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
