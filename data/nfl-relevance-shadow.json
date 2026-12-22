@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-wr-devonta-smith-is-questionable",
-      "source_name": "Pro Football Talk",
-      "headline": "Eagles WR DeVonta Smith is questionable",
-      "published_at": "2026-12-04T21:04:06.000Z",
-      "observed_at": "2026-12-04T21:10:24.302Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-malik-nabers-listed-as-questionable-after-missing-practice-all-week",
-      "source_name": "Pro Football Talk",
-      "headline": "Abdul Carter, Malik Nabers listed as questionable after missing practice all week",
-      "published_at": "2026-12-04T21:09:38.000Z",
-      "observed_at": "2026-12-04T21:20:18.665Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50686648/49ers-qb-purdy-ankle-good-go-vs-giants-says-shanahan",
       "source_name": "ESPN",
       "headline": "49ers QB Purdy (ankle) 'good to go' vs. Giants, says Shanahan",
@@ -41989,6 +41945,46 @@
         "KC",
         "LAC",
         "LAR",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-uses-chip-in-football-for-spotting-the-ball-but-only-on-punts-out-of-bounds",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL uses chip in football for spotting the ball, but only on punts out of bounds",
+      "published_at": "2026-12-22T16:36:47.000Z",
+      "observed_at": "2026-12-22T16:40:31.790Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-to-start-for-falcons-on-sunday-vs-buccaneers",
+      "source_name": "Pro Football Talk",
+      "headline": "Daniel Jones to start for Falcons on Sunday vs. Buccaneers",
+      "published_at": "2026-12-22T16:32:53.000Z",
+      "observed_at": "2026-12-22T16:40:31.790Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "TB",
         "WAS"
       ],
       "detected_category": "league_news",
