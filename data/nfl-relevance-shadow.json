@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-is-on-track-for-most-starting-quarterbacks-through-13-weeks-of-a-season",
-      "source_name": "Pro Football Talk",
-      "headline": "NFL is on track for most starting quarterbacks through 13 weeks of a season",
-      "published_at": "2026-12-05T03:51:44.000Z",
-      "observed_at": "2026-12-05T04:00:23.634Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-could-finish-this-season-with-the-best-red-zone-touchdown-rate-ever",
       "source_name": "Pro Football Talk",
       "headline": "49ers could finish this season with the best red zone touchdown rate ever",
@@ -41968,6 +41951,27 @@
       "detected_teams": [
         "CHI",
         "GB"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-place-cole-van-lanen-on-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Jaguars place Cole Van Lanen on injured reserve",
+      "published_at": "2026-12-22T21:06:23.000Z",
+      "observed_at": "2026-12-22T21:10:21.718Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
