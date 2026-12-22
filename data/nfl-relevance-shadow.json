@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/jamarr-chase-bounce-back-game-bengals-browns-standard",
-      "source_name": "NFL.com",
-      "headline": "Ja'Marr Chase looking for bounce-back game vs. Browns after 1-catch outing not up to 'standard'",
-      "published_at": "2026-12-04T02:56:10.000Z",
-      "observed_at": "2026-12-04T15:00:33.574Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/seahawks-banged-up-o-line-knows-it-needs-to-improve-and-quickly",
       "source_name": "NFL.com",
       "headline": "Seahawks' banged-up O-line knows it needs to improve -- and quickly",
@@ -42008,6 +41986,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-take-their-first-lead-on-kenneth-walkers-second-td",
+      "source_name": "Pro Football Talk",
+      "headline": "Chiefs take their first lead on Kenneth Walker's second TD",
+      "published_at": "2026-12-22T02:10:10.000Z",
+      "observed_at": "2026-12-22T02:20:26.974Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
