@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-and-players-union-launch-independent-investigation-into-handling-of-jalen-hurts-diagnosis",
-      "source_name": "FOX Sports",
-      "headline": "NFL, NFLPA Launch Investigation Into Eagles' Handling Of Jalen Hurts",
-      "published_at": "2026-12-04T17:34:16.000Z",
-      "observed_at": "2026-12-04T17:50:18.686Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_nflpa"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-to-start-for-cardinals-carson-beck-ruled-out",
       "source_name": "Pro Football Talk",
       "headline": "Kedon Slovis to start for Cardinals, Carson Beck ruled out",
@@ -42017,6 +41995,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-16-2026-nfl-power-rankings",
+      "source_name": "Pro Football Talk",
+      "headline": "PFT's Week 16 2026 NFL power rankings",
+      "published_at": "2026-12-22T14:16:00.000Z",
+      "observed_at": "2026-12-22T14:20:43.604Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
