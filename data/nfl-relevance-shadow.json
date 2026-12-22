@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/celebrating-jahmyr-gibbs-the-rb-s-rise-to-stardom-and-layers-of-support-along-the-way",
-      "source_name": "NFL.com",
-      "headline": "Celebrating Jahmyr Gibbs: The RB's rise to stardom and layers of support along the way",
-      "published_at": "2026-12-05T10:46:05.000Z",
-      "observed_at": "2026-12-05T19:30:27.112Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/vikings-panthers-predictions-can-bryce-young-master-brian-flores-defense",
       "source_name": "NFL.com",
       "headline": "Vikings-Panthers predictions: Can Bryce Young master Brian Flores' defense?",
@@ -41984,6 +41967,27 @@
         "ARI"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-15-quarterback-notebook-tommy-devito-drake-maye-patrick-mahomes",
+      "source_name": "FOX Sports",
+      "headline": "Tommy DeVito Has The Patriots Thinking Playoffs, But Should He Start Over Drake Maye?",
+      "published_at": "2026-12-22T23:32:28.000Z",
+      "observed_at": "2026-12-22T23:50:25.636Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
