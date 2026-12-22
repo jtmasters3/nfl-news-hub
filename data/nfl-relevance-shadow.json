@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protestors-delay-manchester-united-match",
-      "source_name": "Pro Football Talk",
-      "headline": "Protestors delay Manchester United match",
-      "published_at": "2026-12-05T15:37:29.000Z",
-      "observed_at": "2026-12-05T15:40:18.503Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/bill-belichick-nfl-coaching-rumors-north-carolina",
       "source_name": "FOX Sports",
       "headline": "Bill Belichick Reportedly Drawing NFL Interest; What Teams Could Hire UNC Coach?",
@@ -41979,6 +41962,28 @@
         "CAR"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mike-mcglinchey-has-high-ankle-sprain-but-not-ruled-out-for-christmas-vs-bills",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Mike McGlinchey has high-ankle sprain, but not ruled out for Christmas vs. Bills",
+      "published_at": "2026-12-22T21:58:10.000Z",
+      "observed_at": "2026-12-22T22:00:32.264Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "DEN"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
