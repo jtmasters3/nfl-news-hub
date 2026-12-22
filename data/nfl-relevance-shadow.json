@@ -2,70 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-could-finish-this-season-with-the-best-red-zone-touchdown-rate-ever",
-      "source_name": "Pro Football Talk",
-      "headline": "49ers could finish this season with the best red zone touchdown rate ever",
-      "published_at": "2026-12-05T09:15:01.000Z",
-      "observed_at": "2026-12-05T09:20:17.378Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-are-16-5-point-underdogs-for-the-second-time-two-biggest-lines-this-season",
-      "source_name": "Pro Football Talk",
-      "headline": "Dolphins are 16.5-point underdogs for the second time, two biggest lines this season",
-      "published_at": "2026-12-05T11:08:57.000Z",
-      "observed_at": "2026-12-05T11:20:19.488Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cardinals-will-be-eliminated-this-week-with-a-loss-or-a-tie",
-      "source_name": "Pro Football Talk",
-      "headline": "Cardinals will be eliminated this week with a loss or a tie",
-      "published_at": "2026-12-05T12:28:19.000Z",
-      "observed_at": "2026-12-05T12:40:18.472Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50678575/week-13-predictions-upsets-fantasy-sleepers-stats-2026",
       "source_name": "ESPN",
       "headline": "Predictions for NFL Week 13: What to expect from Micah Parsons, Josh Allen, more",
@@ -41976,6 +41912,68 @@
       "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-head-coach-hot-seat-rankings-brian-schottenheimer-cowboys-nick-sirianni-eagles-matt-lafleur-packers-mike-mccarthy-steelers",
+      "source_name": "FOX Sports",
+      "headline": "NFL Head Coach Hot Seat Rankings: Is Schottenheimer Done? Is Sirianni Not Far After?",
+      "published_at": "2026-12-22T21:15:16.000Z",
+      "observed_at": "2026-12-22T21:20:25.947Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/why-colin-cowherd-says-takes-more-than-patrick-mahomes-end-chiefs-dynasty",
+      "source_name": "FOX Sports",
+      "headline": "Is The Chiefs' Dynasty Over? Colin Cowherd Sees Shades Of Brady's Patriots",
+      "published_at": "2026-12-22T21:12:10.000Z",
+      "observed_at": "2026-12-22T21:20:25.947Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-sign-dt-jaden-crumedy-from-practice-squad",
+      "source_name": "Pro Football Talk",
+      "headline": "Texans sign DT Jaden Crumedy from practice squad",
+      "published_at": "2026-12-22T21:11:23.000Z",
+      "observed_at": "2026-12-22T21:20:25.947Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
