@@ -2,69 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfb-odds-best-bets-ucla-indiana-jaguars-bears",
-      "source_name": "FOX Sports",
-      "headline": "2026 NFL, CFB Odds: Best Bets For UCLA-Indiana, Jaguars-Bears",
-      "published_at": "2026-12-04T23:56:43.000Z",
-      "observed_at": "2026-12-05T00:20:21.568Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "JAX"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [
-        "conference_big_ten"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-did-not-travel-with-team-friday-is-questionable-for-personal-reasons",
-      "source_name": "Pro Football Talk",
-      "headline": "Brock Purdy did not travel with team Friday, is questionable for personal reasons",
-      "published_at": "2026-12-05T00:10:12.000Z",
-      "observed_at": "2026-12-05T00:20:21.568Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/brock-purdy-not-traveling-with-49ers-questionable-to-play-sunday-vs-giants",
-      "source_name": "NFL.com",
-      "headline": "QB Brock Purdy (personal) not traveling with 49ers, questionable to play Sunday vs Giants",
-      "published_at": "2026-12-05T12:24:33.000Z",
-      "observed_at": "2026-12-05T00:30:22.633Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/super-bowl-lxi-s-true-contenders-one-of-these-five-teams-will-hoist-the-lombardi-trophy-in-february",
       "source_name": "NFL.com",
       "headline": "Super Bowl LXI's true contenders: One of these five teams will hoist the Lombardi Trophy in February",
@@ -41967,6 +41904,69 @@
       ],
       "reason_codes": [
         "other_sport_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50860765/jerry-jones-talks-cowboys-being-eliminated-schottenheimer",
+      "source_name": "ESPN",
+      "headline": "Jones: Knew risk with Schottenheimer but felt 'we could pull one out of the hat'",
+      "published_at": "2026-12-22T19:51:48.000Z",
+      "observed_at": "2026-12-22T20:00:53.696Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/panthers-bryce-young-nfl-playoff-picture",
+      "source_name": "FOX Sports",
+      "headline": "The Panthers Are Surging. Just How Good Have They Been, And What Does It Mean?",
+      "published_at": "2026-12-22T19:40:47.000Z",
+      "observed_at": "2026-12-22T20:00:53.696Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-alec-pierce-has-started-running-routes-remains-unlikely-to-play-again-in-2026",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Alec Pierce has started running routes, remains unlikely to play again in 2026",
+      "published_at": "2026-12-22T19:57:36.000Z",
+      "observed_at": "2026-12-22T20:00:53.696Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
