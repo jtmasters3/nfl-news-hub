@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/theres-a-growing-sense-that-joe-buck-troy-aikman-wont-make-it-to-the-super-bowl",
-      "source_name": "Pro Football Talk",
-      "headline": "There's a growing sense that Joe Buck, Troy Aikman won't make it to the Super Bowl",
-      "published_at": "2026-12-04T15:12:06.000Z",
-      "observed_at": "2026-12-04T15:20:19.888Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-week-13-bold-predictions-patriots-sweep-bills-titans-disrupt-commanders-playoff-push",
       "source_name": "NFL.com",
       "headline": "NFL Week 13 bold predictions: Patriots sweep Bills! Titans disrupt Commanders' playoff push",
@@ -42002,6 +41985,28 @@
         "KC"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/patriots-chiefs-on-monday-night-football-what-we-learned-from-new-england-s-23-20-win",
+      "source_name": "NFL.com",
+      "headline": "Patriots-Chiefs on 'Monday Night Football': What We Learned from New England's 23-20 win",
+      "published_at": "2026-12-22T04:23:27.000Z",
+      "observed_at": "2026-12-22T04:30:31.166Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "NE"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
