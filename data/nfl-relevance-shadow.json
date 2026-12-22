@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active",
-      "source_name": "ESPN",
-      "headline": "Inactives watch: Burrow probable, Tuten out, Purdy in and more players to watch",
-      "published_at": "2026-12-04T23:51:11.000Z",
-      "observed_at": "2026-12-05T00:00:32.189Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfb-odds-best-bets-ucla-indiana-jaguars-bears",
       "source_name": "FOX Sports",
       "headline": "2026 NFL, CFB Odds: Best Bets For UCLA-Indiana, Jaguars-Bears",
@@ -41965,6 +41948,25 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-plays-on-five-straight-days-for-the-first-time-ever",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL plays on five straight days, for the first time ever",
+      "published_at": "2026-12-22T19:40:55.000Z",
+      "observed_at": "2026-12-22T19:50:27.929Z",
+      "decision": "reject",
+      "classification": "other_sport",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "league_nba"
+      ],
+      "reason_codes": [
+        "other_sport_marker_no_nfl_evidence"
       ]
     }
   ]
