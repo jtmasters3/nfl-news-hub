@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50679746/injured-jaguars-enter-big-game-vs-bears-week-13",
-      "source_name": "ESPN",
-      "headline": "Measuring stick game for banged-up Jaguars against 9-2 Bears?",
-      "published_at": "2026-12-04T17:18:57.000Z",
-      "observed_at": "2026-12-04T19:10:40.108Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "JAX"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-questionable-for-sunday-with-back-injury",
-      "source_name": "Pro Football Talk",
-      "headline": "Michael Penix Jr. questionable for Sunday with back injury",
-      "published_at": "2026-12-04T18:58:29.000Z",
-      "observed_at": "2026-12-04T19:10:40.108Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "DET"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-week-13-fantasy-sleepers-qb-sam-darnold-wr-khalil-shakir-have-favorable-matchups",
       "source_name": "NFL.com",
       "headline": "NFL Week 13 fantasy sleepers: QB Sam Darnold, WR Khalil Shakir have favorable matchups",
@@ -41988,6 +41944,45 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-tuesday-dec-22",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Tuesday, Dec. 22",
+      "published_at": "2026-12-22T03:31:22.000Z",
+      "observed_at": "2026-12-22T15:40:26.700Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-chase-browns-week-16-status-in-doubt-due-to-ankle-sprain",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Chase Brown's Week 16 status in doubt due to ankle sprain",
+      "published_at": "2026-12-22T15:32:56.000Z",
+      "observed_at": "2026-12-22T15:40:26.700Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "CIN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
