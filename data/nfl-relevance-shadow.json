@@ -2,51 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kedon-slovis-to-start-for-cardinals-carson-beck-ruled-out",
-      "source_name": "Pro Football Talk",
-      "headline": "Kedon Slovis to start for Cardinals, Carson Beck ruled out",
-      "published_at": "2026-12-04T17:42:09.000Z",
-      "observed_at": "2026-12-04T17:50:18.686Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI",
-        "PHI"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zac-taylor-joe-burrow-tee-higgins-are-expected-to-play-vs-browns",
-      "source_name": "Pro Football Talk",
-      "headline": "Zac Taylor: Joe Burrow, Tee Higgins are expected to play vs. Browns",
-      "published_at": "2026-12-04T17:40:32.000Z",
-      "observed_at": "2026-12-04T17:50:18.686Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/hammond-mayor-dubs-illinois-stadium-bill-a-nothing-burger",
       "source_name": "Pro Football Talk",
       "headline": "Hammond mayor dubs Illinois stadium bill a \"nothing burger\"",
@@ -42012,6 +41967,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/eighteen-nfl-teams-remain-in-playoff-race-with-three-weeks-remaining-in-regular-season",
+      "source_name": "NFL.com",
+      "headline": "Eighteen NFL teams remain in playoff race with three weeks remaining in regular season",
+      "published_at": "2026-12-22T02:28:00.000Z",
+      "observed_at": "2026-12-22T14:40:23.250Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eight-afc-teams-alive-in-playoff-race-with-three-games-to-play-is-fewest-since-1984",
+      "source_name": "Pro Football Talk",
+      "headline": "Eight AFC teams alive in playoff race with three games to play is the fewest since 1984",
+      "published_at": "2026-12-22T14:33:42.000Z",
+      "observed_at": "2026-12-22T14:40:23.250Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
