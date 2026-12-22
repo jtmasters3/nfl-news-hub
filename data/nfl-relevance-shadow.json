@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-nflpa-launch-joint-investigation-regarding-jalen-hurtss-medical-diagnosis",
-      "source_name": "Pro Football Talk",
-      "headline": "NFL, NFLPA launch joint investigation regarding Jalen Hurts's medical diagnosis",
-      "published_at": "2026-12-04T17:01:53.000Z",
-      "observed_at": "2026-12-04T17:10:18.265Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "phrase_nflpa"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/jalen-hurts-nfl-nflpa-launch-joint-independent-review-blood-clot-diagnosis",
       "source_name": "NFL.com",
       "headline": "NFL, NFLPA launch joint independent review of Jalen Hurts' blood clot diagnosis",
@@ -42010,6 +41991,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/big-hit-on-patrick-mahomes-gave-chiefs-a-last-ditch-field-goal-attampt",
+      "source_name": "Pro Football Talk",
+      "headline": "Big hit on Patrick Mahomes gave Chiefs a last-ditch field-goal attampt",
+      "published_at": "2026-12-22T11:39:41.000Z",
+      "observed_at": "2026-12-22T11:50:24.941Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
