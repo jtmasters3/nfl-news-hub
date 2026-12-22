@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/bills-even-the-score-patriots-early-season-loss-has-our-number",
-      "source_name": "NFL.com",
-      "headline": "Bills 'want to even the score' vs. Patriots after early season loss: 'This team has our number'",
-      "published_at": "2026-12-04T02:34:00.000Z",
-      "observed_at": "2026-12-04T14:40:19.550Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-67-tds-in-60-career-games-jahmyr-gibbs-is-off-to-the-best-start-in-nfl-history",
       "source_name": "Pro Football Talk",
       "headline": "With 67 TDs in 60 career games, Jahmyr Gibbs is off to the best start in NFL history",
@@ -42003,6 +41981,27 @@
         "NE"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Mason Rudolph has \"extensive\" hamstring injury, could miss rest of regular season",
+      "published_at": "2026-12-22T01:39:25.000Z",
+      "observed_at": "2026-12-22T01:50:27.144Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
