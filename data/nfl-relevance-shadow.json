@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/super-bowl-lxi-s-true-contenders-one-of-these-five-teams-will-hoist-the-lombardi-trophy-in-february",
-      "source_name": "NFL.com",
-      "headline": "Super Bowl LXI's true contenders: One of these five teams will hoist the Lombardi Trophy in February",
-      "published_at": "2026-12-05T12:43:28.000Z",
-      "observed_at": "2026-12-05T00:50:20.917Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-mora-sues-colorado-state",
       "source_name": "Pro Football Talk",
       "headline": "Jim Mora sues Colorado State",
@@ -41959,6 +41942,27 @@
       "confidence": "high",
       "detected_teams": [
         "IND"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/c-j-gardner-johnson-expects-to-do-great-things-with-bears",
+      "source_name": "Pro Football Talk",
+      "headline": "C.J. Gardner-Johnson expects to do \"great things\" with Bears",
+      "published_at": "2026-12-22T20:24:05.000Z",
+      "observed_at": "2026-12-22T20:30:29.119Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
