@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bucs-to-activate-wr-jalen-mcmillan-for-week-13",
-      "source_name": "Pro Football Talk",
-      "headline": "Bucs to activate WR Jalen McMillan for Week 13",
-      "published_at": "2026-12-05T18:14:17.000Z",
-      "observed_at": "2026-12-05T18:20:18.284Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "TB"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/justin-herbert-clears-concussion-protocol-will-start-for-chargers-vs-buccaneers",
       "source_name": "NFL.com",
       "headline": "NFL Network: Justin Herbert clears concussion protocol, will start for Chargers vs. Buccaneers",
@@ -41990,6 +41967,30 @@
       "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-sign-ot-alan-herron-off-saints-practice-squad",
+      "source_name": "Pro Football Talk",
+      "headline": "Dolphins sign OT Alan Herron off Saints' practice squad",
+      "published_at": "2026-12-22T22:42:59.000Z",
+      "observed_at": "2026-12-22T22:50:25.544Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA",
+        "NO"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
