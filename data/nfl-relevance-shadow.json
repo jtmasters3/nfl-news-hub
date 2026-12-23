@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-can-be-the-first-player-ever-with-2-000-scrimmage-yards-through-12-games",
-      "source_name": "Pro Football Talk",
-      "headline": "Jahmyr Gibbs can be the first player ever with 2,000 scrimmage yards through 12 games",
-      "published_at": "2026-12-06T09:33:25.000Z",
-      "observed_at": "2026-12-06T09:40:22.456Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-elevate-former-cowboys-first-round-pick-mazi-smith-to-active-roster",
-      "source_name": "Pro Football Talk",
-      "headline": "Packers elevate former Cowboys first-round pick Mazi Smith to active roster",
-      "published_at": "2026-12-06T10:44:30.000Z",
-      "observed_at": "2026-12-06T10:50:19.727Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-daniel-jones-turned-down-offer-to-leave-falcons-practice-squad-for-seahawks",
       "source_name": "Pro Football Talk",
       "headline": "Report: Daniel Jones turned down offer to leave Falcons' practice squad for Seahawks",
@@ -41968,6 +41929,49 @@
         "PHI"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/panthers-playmaking-trio-of-bryce-young-chuba-hubbard-tetairoa-mcmillan-chases-history",
+      "source_name": "NFL.com",
+      "headline": "Panthers playmaking trio of Bryce Young, Chuba Hubbard, Tetairoa McMillan chases history",
+      "published_at": "2026-12-23T11:16:07.000Z",
+      "observed_at": "2026-12-23T15:20:27.915Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/the-road-to-the-super-bowl-runs-through-denver-can-the-bills-reroute-it",
+      "source_name": "NFL.com",
+      "headline": "The road to the Super Bowl runs through Denver. Can the Bills reroute it?",
+      "published_at": "2026-12-23T11:16:07.000Z",
+      "observed_at": "2026-12-23T15:20:27.915Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "DEN"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
