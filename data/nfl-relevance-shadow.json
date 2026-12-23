@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-scores-rushing-td-as-jaguars-lead-6-0-in-the-rain-in-chicago",
-      "source_name": "Pro Football Talk",
-      "headline": "Trevor Lawrence scores rushing TD as Jaguars lead 6-0 in the rain in Chicago",
-      "published_at": "2026-12-06T18:37:39.000Z",
-      "observed_at": "2026-12-06T18:40:18.763Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "JAX"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-fumble-away-interception-giants-lead-10-6",
-      "source_name": "Pro Football Talk",
-      "headline": "49ers fumble away interception, Giants lead 10-6",
-      "published_at": "2026-12-06T18:37:09.000Z",
-      "observed_at": "2026-12-06T18:40:18.763Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/penei-sewell-carted-to-locker-room-with-knee-injury-questionable-to-return",
       "source_name": "Pro Football Talk",
       "headline": "Penei Sewell carted to locker room with knee injury, questionable to return",
@@ -41956,6 +41912,44 @@
         "PIT"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/tom-bradys-nfl-power-rankings-49ers-bills-bears-lions-broncos-seahawks",
+      "source_name": "FOX Sports",
+      "headline": "Tom Brady's NFL Power Rankings: Which Team Has Black Magic, According To The GOAT?",
+      "published_at": "2026-12-23T20:47:58.000Z",
+      "observed_at": "2026-12-23T21:00:34.000Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/fred-warner-mike-evans-deebo-samuel-among-49ers-who-wont-practice-on-wednesday",
+      "source_name": "Pro Football Talk",
+      "headline": "Fred Warner, Mike Evans, Deebo Samuel among 49ers who won't practice on Wednesday",
+      "published_at": "2026-12-23T20:48:02.000Z",
+      "observed_at": "2026-12-23T21:00:34.000Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
