@@ -2,47 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michigan-job-becomes-vacant-again-with-the-firing-of-kyle-whittingham",
-      "source_name": "Pro Football Talk",
-      "headline": "Michigan job becomes vacant again, with the firing of Kyle Whittingham",
-      "published_at": "2026-12-06T15:47:26.000Z",
-      "observed_at": "2026-12-06T16:00:26.287Z",
-      "decision": "reject",
-      "classification": "college_football",
-      "confidence": "medium",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [
-        "college_football_phrase"
-      ],
-      "reason_codes": [
-        "college_marker_no_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49er-and-giants-meet-for-only-fourth-time-with-both-teams-four-games-over-500",
-      "source_name": "Pro Football Talk",
-      "headline": "49er and Giants meet for only fourth time with both teams four games over .500",
-      "published_at": "2026-12-06T16:14:15.000Z",
-      "observed_at": "2026-12-06T16:20:17.162Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
       "source_name": "NFL.com",
       "headline": "NFL Week 13 inactives: Players ruled out for Sunday's 12 games",
@@ -41967,6 +41926,47 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-unc-is-finalizing-a-deal-to-make-austin-thomas-the-new-g-m",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: UNC is finalizing a deal to make Austin Thomas the new G.M.",
+      "published_at": "2026-12-23T17:59:36.000Z",
+      "observed_at": "2026-12-23T18:00:46.029Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/indiana-wr-charlie-becker-declares-for-2027-nfl-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Indiana WR Charlie Becker declares for 2027 NFL Draft",
+      "published_at": "2026-12-23T17:45:29.000Z",
+      "observed_at": "2026-12-23T18:00:46.029Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
