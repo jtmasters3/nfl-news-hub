@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-commanders-vs-titans-tv-channel-live-stream-time-dec-6-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Commanders vs. Titans: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-06T13:19:47.000Z",
-      "observed_at": "2026-12-06T13:30:24.004Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-jaguars-vs-bears-tv-channel-live-stream-time-dec-6-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Jaguars vs. Bears: TV Channel, Live Stream, Time",
@@ -41972,6 +41950,26 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/which-2026-nfl-draft-picks-have-impressed-the-most-so-far-in-their-rookie-seasons",
+      "source_name": "NFL.com",
+      "headline": "Which 2026 NFL Draft picks have impressed the most so far in their rookie seasons?",
+      "published_at": "2026-12-23T12:16:06.000Z",
+      "observed_at": "2026-12-23T16:00:39.850Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
