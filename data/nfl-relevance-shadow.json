@@ -2,47 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-week-13-inactives-players-ruled-out-sunday-2026-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 13 inactives: Players ruled out for Sunday's 12 games",
-      "published_at": "2026-12-06T04:43:26.000Z",
-      "observed_at": "2026-12-06T16:50:19.831Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-jaguars-bears-49ers-giants-more-dec-6",
-      "source_name": "FOX Sports",
-      "headline": "How To Bet Today's Best Games: Jaguars-Bears, 49ers-Giants, More — Dec. 6",
-      "published_at": "2026-12-06T16:39:00.000Z",
-      "observed_at": "2026-12-06T16:50:19.831Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "JAX",
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-make-tee-higgins-inactive-against-browns",
       "source_name": "Pro Football Talk",
       "headline": "Bengals make Tee Higgins inactive against Browns",
@@ -41967,6 +41926,44 @@
       "nfl_evidence": [
         "phrase_nfl_draft",
         "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-qb-rankings-index-week-16-2026-nfl-season",
+      "source_name": "NFL.com",
+      "headline": "NFL QB rankings, Week 16: Tommy DeVito, Fernando Mendoza rocket past Dak Prescott",
+      "published_at": "2026-12-23T06:05:00.000Z",
+      "observed_at": "2026-12-23T18:10:27.447Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-wont-have-brandon-cisse-this-week-hope-hes-back-before-end-of-season",
+      "source_name": "Pro Football Talk",
+      "headline": "Packers won't have Brandon Cisse this week, hope he's back before end of season",
+      "published_at": "2026-12-23T18:00:54.000Z",
+      "observed_at": "2026-12-23T18:10:27.447Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
