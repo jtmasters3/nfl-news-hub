@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-throws-three-interceptions-caleb-williams-three-tds-bears-beat-jaguars",
-      "source_name": "Pro Football Talk",
-      "headline": "Trevor Lawrence throws three interceptions, Caleb Williams three TDs, Bears beat Jaguars",
-      "published_at": "2026-12-06T21:12:33.000Z",
-      "observed_at": "2026-12-06T21:20:19.166Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "JAX"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-move-to-9-3-beat-falcons-20-12",
-      "source_name": "Pro Football Talk",
-      "headline": "Lions move to 9-3, beat Falcons 20-12",
-      "published_at": "2026-12-06T21:21:40.000Z",
-      "observed_at": "2026-12-06T21:30:23.757Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "DET"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-throws-4-tds-49ers-beat-giants-33-22",
       "source_name": "Pro Football Talk",
       "headline": "Brock Purdy throws 4 TDs, 49ers beat Giants 33-22",
@@ -41951,6 +41907,44 @@
       "confidence": "high",
       "detected_teams": [
         "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/amon-ra-st-brown-feels-better-but-says-it-s-too-early-to-know-if-he-ll-play-monday",
+      "source_name": "NFL.com",
+      "headline": "Amon-Ra St. Brown feels better but says it's too early to know if he'll play Monday",
+      "published_at": "2026-12-23T08:01:06.000Z",
+      "observed_at": "2026-12-23T23:40:22.606Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-dont-know-what-future-holds-but-playing-well-sunday-helps-everybody",
+      "source_name": "Pro Football Talk",
+      "headline": "Daniel Jones: Don't know what future holds, but playing well Sunday helps everybody",
+      "published_at": "2026-12-23T23:31:41.000Z",
+      "observed_at": "2026-12-23T23:40:22.606Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
