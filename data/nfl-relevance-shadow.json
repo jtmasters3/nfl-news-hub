@@ -2,72 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-texans-vs-steelers-tv-channel-live-stream-time-dec-6-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Texans vs. Steelers: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-06T13:23:46.000Z",
-      "observed_at": "2026-12-06T13:40:19.602Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-panthers-vs-vikings-tv-channel-live-stream-time-dec-6-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Panthers vs. Vikings: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-06T13:22:45.000Z",
-      "observed_at": "2026-12-06T13:40:19.602Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-bills-vs-patriots-tv-channel-live-stream-time-dec-6-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Bills vs. Patriots: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-06T13:22:38.000Z",
-      "observed_at": "2026-12-06T13:40:19.602Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-dolphins-vs-broncos-tv-channel-live-stream-time-dec-6-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Dolphins vs. Broncos: TV Channel, Live Stream, Time",
@@ -41962,6 +41896,65 @@
         "PHI"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/week-17-schedule-change",
+      "source_name": "NFL.com",
+      "headline": "Week 17 schedule change",
+      "published_at": "2026-12-23T04:20:29.000Z",
+      "observed_at": "2026-12-23T16:30:27.165Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-these-are-all-playoff-games-now-weve-got-to-go-win-them",
+      "source_name": "Pro Football Talk",
+      "headline": "Joe Burrow: These are all playoff games now, we've got to go win them",
+      "published_at": "2026-12-23T16:26:26.000Z",
+      "observed_at": "2026-12-23T16:30:27.165Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-face-delayed-opening-of-new-stadium-due-to-funding-issue",
+      "source_name": "Pro Football Talk",
+      "headline": "Browns face delayed opening of new stadium due to funding issue",
+      "published_at": "2026-12-23T16:25:00.000Z",
+      "observed_at": "2026-12-23T16:30:27.165Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
