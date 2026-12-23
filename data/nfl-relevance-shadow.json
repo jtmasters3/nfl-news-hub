@@ -2,72 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-jaguars-vs-bears-tv-channel-live-stream-time-dec-6-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Jaguars vs. Bears: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-06T13:19:40.000Z",
-      "observed_at": "2026-12-06T13:30:24.004Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "JAX"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-49ers-vs-giants-tv-channel-live-stream-time-dec-6-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch 49ers vs. Giants: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-06T13:19:33.000Z",
-      "observed_at": "2026-12-06T13:30:24.004Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-packers-vs-saints-tv-channel-live-stream-time-dec-6-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Packers vs. Saints: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-06T13:18:53.000Z",
-      "observed_at": "2026-12-06T13:30:24.004Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB",
-        "NO"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-texans-vs-steelers-tv-channel-live-stream-time-dec-6-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Texans vs. Steelers: TV Channel, Live Stream, Time",
@@ -41970,6 +41904,66 @@
       "nfl_evidence": [
         "phrase_nfl_draft",
         "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-23",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Jaguars' Trevor Lawrence (concussion) to participate in practice",
+      "published_at": "2026-12-23T04:02:27.000Z",
+      "observed_at": "2026-12-23T16:10:23.134Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/neil-reynolds-week-16-power-rankings-2026",
+      "source_name": "NFL.com",
+      "headline": "Neil Reynolds' Week 16 Power rankings",
+      "published_at": "2026-12-22T02:32:00.000Z",
+      "observed_at": "2026-12-23T16:10:23.134Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-eagles-tickets-on-christmas-eve-are-as-cheap-as-19",
+      "source_name": "Pro Football Talk",
+      "headline": "Texans-Eagles tickets on Christmas Eve are as cheap as $19",
+      "published_at": "2026-12-23T16:00:42.000Z",
+      "observed_at": "2026-12-23T16:10:23.134Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "PHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
