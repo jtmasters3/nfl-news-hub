@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/abdul-carter-out-for-giants-malik-nabers-will-play",
-      "source_name": "Pro Football Talk",
-      "headline": "Abdul Carter out for Giants, Malik Nabers will play",
-      "published_at": "2026-12-06T16:39:44.000Z",
-      "observed_at": "2026-12-06T16:50:19.831Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50703237/bengals-wr-tee-higgins-last-minute-scratch-browns",
       "source_name": "ESPN",
       "headline": "Bengals WR Higgins a last-minute scratch vs. Browns; 2nd straight game out",
@@ -41967,6 +41945,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-16-playoff-clinching-scenarios",
+      "source_name": "FOX Sports",
+      "headline": "NFL Week 16 Playoff Clinching Scenarios: Who Can Punch Their Ticket?",
+      "published_at": "2026-12-23T18:40:18.000Z",
+      "observed_at": "2026-12-23T18:50:25.204Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
