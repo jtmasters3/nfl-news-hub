@@ -2,90 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-eagles-vs-cardinals-tv-channel-live-stream-time-dec-6-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Eagles vs. Cardinals: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-06T13:22:17.000Z",
-      "observed_at": "2026-12-06T13:40:19.602Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gio-lopezs-transfer-to-wake-forest-from-bill-belichicks-unc-pays-off",
-      "source_name": "Pro Football Talk",
-      "headline": "Gio Lopez's transfer to Wake Forest from Bill Belichick's UNC pays off",
-      "published_at": "2026-12-06T13:34:34.000Z",
-      "observed_at": "2026-12-06T13:40:19.602Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50691775/deshaun-watson-set-2nd-surgery-march-lcl-repair",
-      "source_name": "ESPN",
-      "headline": "Sources: Watson set for March surgery after LCL repair, but QB's future in doubt",
-      "published_at": "2026-12-06T12:50:21.000Z",
-      "observed_at": "2026-12-06T14:20:24.628Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50697224/sources-seahawks-tried-sign-daniel-jones-falcons",
-      "source_name": "ESPN",
-      "headline": "Sources: Seahawks tried to sign Jones, but QB chose to stay with Falcons",
-      "published_at": "2026-12-06T12:50:21.000Z",
-      "observed_at": "2026-12-06T14:20:24.628Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "SEA"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50701416/sources-falcons-qb-michael-penix-jr-set-start-vs-lions",
       "source_name": "ESPN",
       "headline": "Sources: Falcons QB Penix set to start after midweek back injury",
@@ -41954,6 +41870,89 @@
         "JAX"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50867307/eagles-qb-joe-milton-season-due-ankle-injury",
+      "source_name": "ESPN",
+      "headline": "Sources: Eagles QB Milton's season over due to high ankle sprain",
+      "published_at": "2026-12-23T16:42:12.000Z",
+      "observed_at": "2026-12-23T16:50:43.051Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50866527/facts-feelings-fantasy-advice-week-16",
+      "source_name": "ESPN",
+      "headline": "Facts vs. Feelings: Six players who will deliver this week",
+      "published_at": "2026-12-23T16:19:10.000Z",
+      "observed_at": "2026-12-23T16:50:43.051Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jim-harbaugh-on-draft-implications-of-playing-dolphins-we-want-to-win-like-every-game",
+      "source_name": "Pro Football Talk",
+      "headline": "Jim Harbaugh on draft implications of playing Dolphins: We want to win, like every game",
+      "published_at": "2026-12-23T16:44:16.000Z",
+      "observed_at": "2026-12-23T16:50:43.051Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "MIA"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-miltons-high-ankle-sprain-will-sideline-him-for-the-rest-of-the-season",
+      "source_name": "Pro Football Talk",
+      "headline": "Joe Milton's high-ankle sprain will sideline him for the rest of the season",
+      "published_at": "2026-12-23T16:40:38.000Z",
+      "observed_at": "2026-12-23T16:50:43.051Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
