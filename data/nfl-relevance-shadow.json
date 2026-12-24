@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/rough-day-for-falcons-another-qb-injury-another-lost-season-another-search-for-answers",
-      "source_name": "NFL.com",
-      "headline": "Rough day for Falcons: Another QB injury, another lost season, another search for answers",
-      "published_at": "2026-12-07T12:46:04.000Z",
-      "observed_at": "2026-12-07T01:10:18.950Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/how-brock-purdy-and-jenna-purdy-delivered-again-to-cap-a-weekend-unlike-any-other",
-      "source_name": "NFL.com",
-      "headline": "How Brock Purdy -- and Jenna Purdy -- delivered again to cap a weekend unlike any other",
-      "published_at": "2026-12-07T01:01:05.000Z",
-      "observed_at": "2026-12-07T01:10:18.950Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/what-another-bears-comeback-win-says-about-ben-johnson-s-team-we-don-t-flinch",
       "source_name": "NFL.com",
       "headline": "What another Bears comeback win says about Ben Johnson's team: 'We don't flinch'",
@@ -41921,6 +41883,48 @@
       ],
       "reason_codes": [
         "college_marker_no_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/bo-nix-s-last-game-vs-bills-had-euphoria-and-heartbreak-the-rematch-is-part-of-his-climb-back",
+      "source_name": "NFL.com",
+      "headline": "Bo Nix's last game vs. Bills had euphoria and heartbreak. The rematch is part of his climb back",
+      "published_at": "2026-12-24T02:16:05.000Z",
+      "observed_at": "2026-12-24T15:20:27.757Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/raiders-are-eliminated-maxx-crosby-wants-to-play-though-injury-should-he",
+      "source_name": "NFL.com",
+      "headline": "Raiders are eliminated. Maxx Crosby wants to play though injury. Should he?",
+      "published_at": "2026-12-24T01:16:05.000Z",
+      "observed_at": "2026-12-24T15:20:27.757Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LV"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
