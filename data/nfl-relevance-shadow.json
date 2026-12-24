@@ -2,30 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfc-north-teams-are-a-combined-28-6-against-the-rest-of-the-nfl",
-      "source_name": "Pro Football Talk",
-      "headline": "NFC North teams are a combined 28-6 against the rest of the NFL",
-      "published_at": "2026-12-07T09:47:58.000Z",
-      "observed_at": "2026-12-07T10:00:31.758Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "DET",
-        "GB",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/lions-rb-jahmyr-gibbs-avoids-major-ankle-injury-despite-hearing-a-bunch-of-cracks",
       "source_name": "NFL.com",
       "headline": "Lions RB Jahmyr Gibbs avoids major ankle injury despite hearing 'a bunch of cracks'",
@@ -41915,6 +41891,28 @@
         "CAR"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-rule-kyle-van-noy-out-for-saturday",
+      "source_name": "Pro Football Talk",
+      "headline": "Vikings rule Kyle Van Noy out for Saturday",
+      "published_at": "2026-12-24T21:02:29.000Z",
+      "observed_at": "2026-12-24T21:10:25.076Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "WAS"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
