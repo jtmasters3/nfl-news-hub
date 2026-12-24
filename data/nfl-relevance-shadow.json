@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-cfb-weekend-recap-upsets-swing-pendulum-back-books",
-      "source_name": "FOX Sports",
-      "headline": "NFL, CFB Weekend Recap: Upsets Swing The Pendulum Back To The Books",
-      "published_at": "2026-12-07T13:51:59.000Z",
-      "observed_at": "2026-12-07T14:00:32.185Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-cowboys-seahawks-dec-7",
       "source_name": "FOX Sports",
       "headline": "How To Bet Today's Best Games: Cowboys at Seahawks — Dec. 7",
@@ -41930,6 +41913,29 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-elevate-ilb-red-murdock-olb-johnny-walker-jr-from-practice-squad",
+      "source_name": "Pro Football Talk",
+      "headline": "Broncos elevate ILB Red Murdock, OLB Johnny Walker Jr. from practice squad",
+      "published_at": "2026-12-24T22:19:32.000Z",
+      "observed_at": "2026-12-24T22:30:41.851Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
