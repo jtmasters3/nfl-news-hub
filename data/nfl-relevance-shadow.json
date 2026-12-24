@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-michael-pittman-marvin-harrison-jr-both-active-for-steelers-texans",
-      "source_name": "Pro Football Talk",
-      "headline": "Sunday Night Football: Michael Pittman, Marvin Harrison Jr. both active for Steelers-Texans",
-      "published_at": "2026-12-07T00:05:17.000Z",
-      "observed_at": "2026-12-07T00:10:21.627Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "PIT"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-get-back-on-track-with-dominant-win-over-dolphins",
-      "source_name": "Pro Football Talk",
-      "headline": "Broncos get back on track with dominant win over Dolphins",
-      "published_at": "2026-12-07T00:02:33.000Z",
-      "observed_at": "2026-12-07T00:10:21.627Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-take-24-23-lead-early-in-fourth-quarter",
       "source_name": "Pro Football Talk",
       "headline": "Bills take 24-23 lead early in fourth quarter",
@@ -41928,6 +41884,45 @@
         "NYJ"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-quarterbacks-offensive-linemen-christmas-gifts-josh-allen-joe-burrow",
+      "source_name": "FOX Sports",
+      "headline": "Golf Carts, Crystals & More: Josh Allen, Joe Burrow Among QBs To Give O-Linemen Gifts",
+      "published_at": "2026-12-24T14:13:54.000Z",
+      "observed_at": "2026-12-24T14:30:30.471Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-texans-vs-eagles-tv-channel-live-stream-time-dec-24-2026",
+      "source_name": "FOX Sports",
+      "headline": "How to Watch Texans vs. Eagles: TV Channel, Live Stream, Time",
+      "published_at": "2026-12-24T14:11:53.000Z",
+      "observed_at": "2026-12-24T14:30:30.471Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "PHI"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
