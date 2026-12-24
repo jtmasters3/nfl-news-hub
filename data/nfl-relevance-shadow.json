@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/brock-purdy-mvp-49ers-giants-takeaways",
-      "source_name": "FOX Sports",
-      "headline": "Brock Purdy The Clear MVP Frontrunner? 3 Takeaways From 49ers' Win Over Giants",
-      "published_at": "2026-12-06T21:42:16.000Z",
-      "observed_at": "2026-12-06T21:50:17.407Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-tie-patriots-7-7-on-khalil-shakir-td",
-      "source_name": "Pro Football Talk",
-      "headline": "Bills tie Patriots 7-7 on Khalil Shakir TD",
-      "published_at": "2026-12-06T21:45:08.000Z",
-      "observed_at": "2026-12-06T21:50:17.407Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "NE"
-      ],
-      "detected_category": "trade",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-db-malik-mustapha-has-a-broken-forearm",
       "source_name": "Pro Football Talk",
       "headline": "49ers DB Malik Mustapha has a broken forearm",
@@ -41953,6 +41909,49 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-doesnt-rule-out-adding-a-kicker-to-the-practice-squad-given-eddy-pineiros-struggles",
+      "source_name": "Pro Football Talk",
+      "headline": "Kyle Shanahan doesn't rule out adding a kicker to the practice squad, given Eddy Piñeiro's struggles",
+      "published_at": "2026-12-24T01:16:30.000Z",
+      "observed_at": "2026-12-24T01:20:29.880Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-amon-ra-st-brown-says-its-too-early-to-know-if-he-will-play-monday",
+      "source_name": "Pro Football Talk",
+      "headline": "Lions WR Amon-Ra St. Brown says it's too early to know if he will play Monday",
+      "published_at": "2026-12-24T01:11:11.000Z",
+      "observed_at": "2026-12-24T01:20:29.880Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
