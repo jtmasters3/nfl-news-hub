@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jalen-carter-pick-six-gives-eagles-28-14-lead-in-second-quarter",
-      "source_name": "Pro Football Talk",
-      "headline": "Jalen Carter pick-six gives Eagles 28-14 lead in second quarter",
-      "published_at": "2026-12-06T22:17:01.000Z",
-      "observed_at": "2026-12-06T22:30:23.616Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50706420/browns-carson-schwesinger-ankle-carted-vs-bengals",
       "source_name": "ESPN",
       "headline": "Browns' Schwesinger carted off with ankle injury, leaves stadium in ambulance",
@@ -41948,6 +41927,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pft-live-takes-a-break-but-multiple-episodes-of-pftpm-are-coming",
+      "source_name": "Pro Football Talk",
+      "headline": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
+      "published_at": "2026-12-24T02:21:35.000Z",
+      "observed_at": "2026-12-24T02:30:29.940Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
