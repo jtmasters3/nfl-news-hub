@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50679596/week-13-nfl-fashion",
-      "source_name": "ESPN",
-      "headline": "Rain or shine: NFL stars deliver stylish Week 13 arrivals",
-      "published_at": "2026-12-07T00:38:02.000Z",
-      "observed_at": "2026-12-07T02:10:24.898Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50709059/packers-love-watson-golden-explosives-1000-yards",
-      "source_name": "ESPN",
-      "headline": "Love's explosive passes to Golden, Watson push each to 1,000 yards",
-      "published_at": "2026-12-07T01:29:12.000Z",
-      "observed_at": "2026-12-07T02:10:24.898Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50709168/bears-defense-ben-johnson-caleb-williams",
       "source_name": "ESPN",
       "headline": "Bears find way to 'crack the code' in seventh straight win",
@@ -41920,6 +41882,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
+      "source_name": "FOX Sports",
+      "headline": "2026-27 NFL Week 16 Picks: Best Bets For Every Game — Will's Wagers",
+      "published_at": "2026-12-24T16:31:11.000Z",
+      "observed_at": "2026-12-24T16:40:24.988Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nflpa-names-quinshon-judkins-their-community-mvp-for-week-16",
+      "source_name": "Pro Football Talk",
+      "headline": "NFLPA names Quinshon Judkins their Community MVP for Week 16",
+      "published_at": "2026-12-24T16:23:16.000Z",
+      "observed_at": "2026-12-24T16:40:24.988Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nflpa"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
