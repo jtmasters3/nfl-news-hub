@@ -2,67 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-has-career-high-225-receiving-yards",
-      "source_name": "Pro Football Talk",
-      "headline": "Justin Jefferson has career-high 225 receiving yards",
-      "published_at": "2026-12-07T00:20:47.000Z",
-      "observed_at": "2026-12-07T00:30:22.126Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-stuff-josh-allen-at-the-goal-line-beat-bills-26-24",
-      "source_name": "Pro Football Talk",
-      "headline": "Patriots stuff Josh Allen at the goal line, beat Bills 26-24",
-      "published_at": "2026-12-07T00:41:24.000Z",
-      "observed_at": "2026-12-07T00:50:18.785Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-smoke-panthers-30-17-to-move-to-9-3",
-      "source_name": "Pro Football Talk",
-      "headline": "Vikings smoke Panthers 30-17 to move to 9-3",
-      "published_at": "2026-12-07T00:36:23.000Z",
-      "observed_at": "2026-12-07T00:50:18.785Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/rough-day-for-falcons-another-qb-injury-another-lost-season-another-search-for-answers",
       "source_name": "NFL.com",
       "headline": "Rough day for Falcons: Another QB injury, another lost season, another search for answers",
@@ -41925,6 +41864,63 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/espn/betting/story/_/id/50865388/nfl-bets-nfc-north-playoff-race-bears-lions-vikings",
+      "source_name": "ESPN",
+      "headline": "Who will win the NFC North? Best bets to take the division",
+      "published_at": "2026-12-24T14:49:30.000Z",
+      "observed_at": "2026-12-24T15:10:45.188Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/patrick-mahomes-body-is-sore-chiefs-qb-says-it-s-no-excuse-for-his-recent-play",
+      "source_name": "NFL.com",
+      "headline": "Patrick Mahomes' body is sore. Chiefs QB says it's no excuse for his recent play",
+      "published_at": "2026-12-24T12:16:05.000Z",
+      "observed_at": "2026-12-24T15:10:45.188Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-saturday-games-once-again-beat-cfp-in-viewership",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL Saturday games once again beat CFP in viewership",
+      "published_at": "2026-12-24T15:04:10.000Z",
+      "observed_at": "2026-12-24T15:10:45.188Z",
+      "decision": "reject",
+      "classification": "college_football",
+      "confidence": "medium",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "college_football_phrase"
+      ],
+      "reason_codes": [
+        "college_marker_no_nfl_evidence"
       ]
     }
   ]
