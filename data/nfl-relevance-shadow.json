@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-mcvay-myles-garrett-is-expected-to-play-sunday-vs-49ers",
-      "source_name": "Pro Football Talk",
-      "headline": "Sean McVay: Myles Garrett is expected to play Sunday vs. 49ers",
-      "published_at": "2026-12-07T18:14:33.000Z",
-      "observed_at": "2026-12-07T18:20:19.896Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR",
-        "SF"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-week-13-sunday-aftermath-joe-brady-justin-jefferson-shedeur-sanders",
       "source_name": "NFL.com",
       "headline": "NFL Week 13 Sunday aftermath: Analyzing Joe Brady's 4th-down decision; Shedeur Sanders wows",
@@ -41934,6 +41912,25 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-christmas-day-nfl-nba-dec-25",
+      "source_name": "FOX Sports",
+      "headline": "How To Bet Today's Best Games: Christmas Day In The NFL, NBA — Dec. 25",
+      "published_at": "2026-12-25T16:07:24.000Z",
+      "observed_at": "2026-12-25T16:20:25.525Z",
+      "decision": "reject",
+      "classification": "other_sport",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [
+        "league_nba"
+      ],
+      "reason_codes": [
+        "other_sport_marker_no_nfl_evidence"
       ]
     }
   ]
