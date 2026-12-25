@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/2027-nfl-draft-underclassmen-tracker-which-college-football-players-intend-to-enter",
-      "source_name": "NFL.com",
-      "headline": "2027 NFL Draft underclassmen tracker: Which college football players intend to enter?",
-      "published_at": "2026-12-07T11:05:00.000Z",
-      "observed_at": "2026-12-07T23:20:17.845Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [
-        "college_football_phrase"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-to-be-without-malik-mustapha-cj-west-for-multiple-weeks",
       "source_name": "Pro Football Talk",
       "headline": "49ers to be without Malik Mustapha, CJ West for multiple weeks",
@@ -41921,6 +41899,28 @@
         "GB"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-close-within-10-9-after-dj-moore-fumble",
+      "source_name": "Pro Football Talk",
+      "headline": "Broncos close within 10-9 after DJ Moore fumble",
+      "published_at": "2026-12-25T23:45:37.000Z",
+      "observed_at": "2026-12-25T23:50:25.538Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "DEN"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
