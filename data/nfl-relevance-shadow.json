@@ -2,30 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-favored-by-17-5-over-dolphins-biggest-nfl-point-spread-in-two-years",
-      "source_name": "Pro Football Talk",
-      "headline": "Bears favored by 17.5 over Dolphins, biggest NFL point spread in two years",
-      "published_at": "2026-12-07T16:37:15.000Z",
-      "observed_at": "2026-12-07T16:40:17.821Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [
-        "college_football_phrase"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-ryan-coleman-williams-will-not-play-alabamas-bowl-game-will-train-for-nfl-draft",
       "source_name": "Pro Football Talk",
       "headline": "Report: Ryan Coleman-Williams will not play Alabama's bowl game, will train for NFL draft",
@@ -41935,6 +41911,29 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-texans-first-win-over-eagles-vikings-are-the-last-team-houston-hasnt-beaten",
+      "source_name": "Pro Football Talk",
+      "headline": "After Texans' first win over Eagles, Vikings are the last team Houston hasn't beaten",
+      "published_at": "2026-12-25T13:06:41.000Z",
+      "observed_at": "2026-12-25T13:20:26.158Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "MIN",
+        "PHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
