@@ -2,30 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/von-miller-is-happy-to-be-wanted-and-utilized",
-      "source_name": "Pro Football Talk",
-      "headline": "Von Miller is happy to be \"wanted and utilized\"",
-      "published_at": "2026-12-07T14:34:06.000Z",
-      "observed_at": "2026-12-07T14:40:19.556Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "NYG"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_waived_by",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/monday-morning-nfl-top-10-rankings-week-13-2026",
       "source_name": "FOX Sports",
       "headline": "Monday Morning NFL Top 10 Rankings: Bears Break Into Top 2; AFC North Pair Moves In",
@@ -41934,6 +41910,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-lb-jeremiah-trotter-jr-ruled-out-with-knee-injury",
+      "source_name": "Pro Football Talk",
+      "headline": "Eagles LB Jeremiah Trotter Jr. ruled out with knee injury",
+      "published_at": "2026-12-25T02:16:07.000Z",
+      "observed_at": "2026-12-25T02:20:22.082Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
