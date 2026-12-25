@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/2027-pro-bowl-vote-now-open",
-      "source_name": "NFL.com",
-      "headline": "2027 Pro Bowl Vote now open",
-      "published_at": "2026-12-07T03:00:00.000Z",
-      "observed_at": "2026-12-07T15:20:19.939Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-used-kicker-punter-long-snapper-for-victory-formation",
       "source_name": "Pro Football Talk",
       "headline": "Ben Johnson used kicker, punter, long snapper for victory formation",
@@ -41923,6 +41906,27 @@
       "confidence": "high",
       "detected_teams": [
         "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/university-of-new-mexico-finds-cowboys-game-plan-before-bowl-game-at-the-ford-center",
+      "source_name": "Pro Football Talk",
+      "headline": "University of New Mexico finds Cowboys' game plan before bowl game at The Ford Center",
+      "published_at": "2026-12-25T03:18:33.000Z",
+      "observed_at": "2026-12-25T03:30:35.120Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
