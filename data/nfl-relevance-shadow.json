@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/rams-wr-davante-adams-likely-to-miss-7th-straight-game-de-myles-garrett-remains-on-track-to-play",
-      "source_name": "FOX Sports",
-      "headline": "Davante Adams Likely Out Again For Rams; Myles Garrett On Track To Play vs. 49ers",
-      "published_at": "2026-12-07T19:18:12.000Z",
-      "observed_at": "2026-12-07T19:33:49.932Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "LAR",
-        "SF"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-open-21-day-window-for-lb-marcelino-mccrary-ball",
       "source_name": "Pro Football Talk",
       "headline": "Jets open 21-day window for LB Marcelino McCrary-Ball",
@@ -41934,6 +41911,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-has-gotten-calls-from-commissioner-roger-goodell-over-in-game-commentary",
+      "source_name": "Pro Football Talk",
+      "headline": "Troy Aikman has gotten calls from Commissioner Roger Goodell over in-game commentary",
+      "published_at": "2026-12-25T17:56:14.000Z",
+      "observed_at": "2026-12-25T18:00:36.900Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
