@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/los-angeles-chargers-mike-mcdaniel-fired",
-      "source_name": "FOX Sports",
-      "headline": "Chargers Reportedly Fire Offensive Coordinator Mike McDaniel",
-      "published_at": "2026-12-07T17:35:29.000Z",
-      "observed_at": "2026-12-07T17:50:20.797Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "LAR"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/michael-penix-jr-shoulder-is-already-out-for-week-14-at-browns",
       "source_name": "Pro Football Talk",
       "headline": "Michael Penix Jr. (shoulder) is already out for Week 14 at Browns",
@@ -41939,6 +41917,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/from-1971-to-2026-tripleheader-for-the-ages-a-look-at-history-and-future-of-nfl-on-christmas",
+      "source_name": "NFL.com",
+      "headline": "From 1971 to 2026 tripleheader for the ages, a look at history and future of NFL on Christmas",
+      "published_at": "2026-12-25T03:22:09.000Z",
+      "observed_at": "2026-12-25T15:30:28.236Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
