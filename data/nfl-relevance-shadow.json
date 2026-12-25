@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/inside-bo-nix-s-little-bit-different-gift-for-his-broncos-offensive-linemen",
-      "source_name": "NFL.com",
-      "headline": "Inside Bo Nix's 'little bit different' gift for his Broncos offensive linemen",
-      "published_at": "2026-12-07T05:01:09.000Z",
-      "observed_at": "2026-12-07T19:10:21.916Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/dak-prescott-is-putting-up-big-numbers-the-cowboys-still-can-t-win-two-straight",
       "source_name": "NFL.com",
       "headline": "Dak Prescott is putting up big numbers. The Cowboys still can't win two straight",
@@ -41937,6 +41916,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-teams-celebrate-christmas-day-on-social-media-x3509",
+      "source_name": "NFL.com",
+      "headline": "NFL teams celebrate Christmas Day on social media",
+      "published_at": "2026-12-25T05:24:43.000Z",
+      "observed_at": "2026-12-25T17:30:26.325Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
