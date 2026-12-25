@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals",
-      "source_name": "ESPN",
-      "headline": "Week 14 odds for every game",
-      "published_at": "2026-12-07T15:01:11.000Z",
-      "observed_at": "2026-12-07T16:20:31.712Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-14-wr-pat-bryant-qb-shedeur-sanders-among-top-targets",
       "source_name": "NFL.com",
       "headline": "2026 NFL fantasy football waiver wire, Week 14: WR Pat Bryant, QB Shedeur Sanders among top targets",
@@ -41934,6 +41917,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-six-catches-for-66-yards-marvin-harrison-jr-had-his-best-game-in-more-than-a-year",
+      "source_name": "Pro Football Talk",
+      "headline": "With six catches for 66 yards, Marvin Harrison Jr. had his best game in more than a year",
+      "published_at": "2026-12-25T12:26:09.000Z",
+      "observed_at": "2026-12-25T12:40:25.435Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "PHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
