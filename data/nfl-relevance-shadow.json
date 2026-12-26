@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/browns-qb-shedeur-sanders-breakout-jaguars-qb-trevor-lawrence-breakdown",
-      "source_name": "FOX Sports",
-      "headline": "NFL Best & Worst: From Shedeur Sanders' Surge To Trevor Lawrence's Slide",
-      "published_at": "2026-12-08T04:12:53.000Z",
-      "observed_at": "2026-12-08T04:20:19.107Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-seahawks-embarrass-cowboys-36-10",
       "source_name": "Pro Football Talk",
       "headline": "Monday Night Football: Seahawks embarrass Cowboys 36-10",
@@ -41937,6 +41920,28 @@
       "confidence": "high",
       "detected_teams": [
         "LAC",
+        "LAR",
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/sean-mcvay-shoulders-blame-fourth-down-stuff-loss-seahawks-rams-near-elimination",
+      "source_name": "NFL.com",
+      "headline": "Sean McVay takes blame for 'terrible' 4th-down call in loss to Seahawks as Rams near elimination",
+      "published_at": "2026-12-26T05:34:20.000Z",
+      "observed_at": "2026-12-26T05:40:25.123Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
         "LAR",
         "SEA"
       ],
