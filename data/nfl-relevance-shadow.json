@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/premier-flag-announces-chicago-as-inaugural-home",
-      "source_name": "NFL.com",
-      "headline": "Premier Flag announces Chicago as inaugural home",
-      "published_at": "2026-12-08T03:17:33.000Z",
-      "observed_at": "2026-12-08T15:30:31.595Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/mike-mccarthy-says-steelers-entering-our-time-of-year",
       "source_name": "NFL.com",
       "headline": "Mike McCarthy says Steelers entering 'our time of year'",
@@ -41964,6 +41943,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-activate-lt-ikem-ekwonu-from-pup-cb-jaycee-horn-remains-on-ir",
+      "source_name": "Pro Football Talk",
+      "headline": "Panthers activate LT Ikem Ekwonu from PUP; CB Jaycee Horn remains on IR",
+      "published_at": "2026-12-26T19:39:54.000Z",
+      "observed_at": "2026-12-26T19:50:22.682Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
