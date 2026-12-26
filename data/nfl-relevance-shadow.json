@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/the-seahawks-needed-a-get-right-game-the-cowboys-duly-obliged",
-      "source_name": "NFL.com",
-      "headline": "The Seahawks needed a get-right game. The Cowboys duly obliged",
-      "published_at": "2026-12-08T12:16:06.000Z",
-      "observed_at": "2026-12-08T15:30:31.595Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/premier-flag-announces-chicago-as-inaugural-home",
       "source_name": "NFL.com",
       "headline": "Premier Flag announces Chicago as inaugural home",
@@ -41969,6 +41947,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-dec-26",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Saturday, Dec. 26",
+      "published_at": "2026-12-26T07:12:49.000Z",
+      "observed_at": "2026-12-26T19:20:25.132Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
