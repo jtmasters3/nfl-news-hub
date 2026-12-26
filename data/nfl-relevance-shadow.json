@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/gta-vi-impacted-nfl-viewership-on-thanksgiving",
-      "source_name": "Pro Football Talk",
-      "headline": "GTA VI impacted NFL viewership on Thanksgiving",
-      "published_at": "2026-12-08T18:45:38.000Z",
-      "observed_at": "2026-12-08T18:50:18.701Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50722679/vikings-andrew-van-ginkel-shoulder-year-sources-say",
       "source_name": "ESPN",
       "headline": "Vikings' defense takes hit as sack leader Van Ginkel out for season, sources say",
@@ -41982,6 +41965,27 @@
       "detected_teams": [
         "CIN",
         "IND"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-list-amon-ra-st-brown-as-questionable-for-monday-night",
+      "source_name": "Pro Football Talk",
+      "headline": "Lions list Amon-Ra St. Brown as questionable for Monday night",
+      "published_at": "2026-12-26T21:32:26.000Z",
+      "observed_at": "2026-12-26T21:40:23.343Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
