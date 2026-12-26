@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-heading-final-month",
-      "source_name": "FOX Sports",
-      "headline": "NFL Playoff Picture: AFC & NFC Seeds Heading Into Final Stretch",
-      "published_at": "2026-12-08T04:40:06.000Z",
-      "observed_at": "2026-12-08T04:40:18.843Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-13-all-stars-justin-jefferson-micah-parsons-brock-purdy-49ers-eagles-packers-vikings",
       "source_name": "FOX Sports",
       "headline": "NFL Week 13 All-Stars: Justin Jefferson, Micah Parsons Are Playing Elite Football Again",
@@ -41943,6 +41926,28 @@
       "confidence": "high",
       "detected_teams": [
         "LAC",
+        "LAR",
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/jaxon-smith-njigba-says-he-cannot-stopped-after-seahawks-beat-rams",
+      "source_name": "FOX Sports",
+      "headline": "Jaxon Smith-Njigba Says He 'Cannot Be Stopped' After Seahawks Beat Rams",
+      "published_at": "2026-12-26T05:50:12.000Z",
+      "observed_at": "2026-12-26T06:00:31.150Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
         "LAR",
         "SEA"
       ],
