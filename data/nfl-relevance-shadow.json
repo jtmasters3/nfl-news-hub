@@ -2,30 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/2027-nfl-draft-order-biggest-needs-for-every-team",
-      "source_name": "NFL.com",
-      "headline": "2027 NFL Draft order entering Week 14: First overall pick in Chargers' hands after Titans win",
-      "published_at": "2026-12-08T04:06:00.000Z",
-      "observed_at": "2026-12-08T04:20:19.107Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "TEN"
-      ],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/cowboys-seahawks-on-monday-night-football-what-we-learned-from-seattle-s-36-10-win-over-dallas",
       "source_name": "NFL.com",
       "headline": "Cowboys-Seahawks on 'Monday Night Football': What We Learned from Seattle's 36-10 win over Dallas",
@@ -41941,6 +41917,27 @@
         "BUF"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pat-bryant-ii-on-game-ending-fumble-i-cant-let-it-haunt-me",
+      "source_name": "Pro Football Talk",
+      "headline": "Pat Bryant II on game-ending fumble: \"I can't let it haunt me\"",
+      "published_at": "2026-12-26T04:05:42.000Z",
+      "observed_at": "2026-12-26T04:10:28.926Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
