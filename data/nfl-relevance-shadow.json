@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/next-matt-stafford-colin-cowherd-sounds-alarm-dak-prescott-dallas",
-      "source_name": "FOX Sports",
-      "headline": "The Next Matt Stafford? Colin Cowherd Sounds The Alarm On Dak Prescott In Dallas",
-      "published_at": "2026-12-08T20:05:18.000Z",
-      "observed_at": "2026-12-08T20:10:20.428Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-to-waive-lb-charles-snowden",
       "source_name": "Pro Football Talk",
       "headline": "Falcons to waive LB Charles Snowden",
@@ -42006,6 +41985,29 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-cut-bengals-lead-to-20-16-before-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Colts cut Bengals lead to 20-16 before halftime",
+      "published_at": "2026-12-26T23:04:51.000Z",
+      "observed_at": "2026-12-26T23:10:22.194Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "IND"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
