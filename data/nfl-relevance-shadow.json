@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/mariah-carey-lainey-wilson-and-john-legend-to-perform-ahead-of-super-bowl-lxi-kickoff",
-      "source_name": "NFL.com",
-      "headline": "Mariah Carey, Lainey Wilson and John Legend to perform ahead of Super Bowl LXI kickoff",
-      "published_at": "2026-12-08T03:04:53.000Z",
-      "observed_at": "2026-12-08T03:20:19.453Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/same-old-bills-why-gronk-jules-think-buffalo-team-isnt-different-past-years",
-      "source_name": "FOX Sports",
-      "headline": "Same Old Bills? Why Gronk & Jules Think This Buffalo Team Isn't Different From Past Years",
-      "published_at": "2026-12-08T03:11:49.000Z",
-      "observed_at": "2026-12-08T03:30:25.626Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-shanahan-on-mike-mcdaniel-were-good-with-where-our-staffs-at-right-now",
       "source_name": "Pro Football Talk",
       "headline": "Kyle Shanahan on Mike McDaniel: \"We're good with where our staff's at right now\"",
@@ -41933,6 +41895,50 @@
       "detected_teams": [
         "CHI",
         "GB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-clinch-last-place-in-nfc-north-for-the-first-time-since-2005",
+      "source_name": "Pro Football Talk",
+      "headline": "Packers clinch last place in NFC North for the first time since 2005",
+      "published_at": "2026-12-26T03:43:50.000Z",
+      "observed_at": "2026-12-26T03:50:25.371Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-rams-failed-qb-sneak-jaxon-smith-njigba-scores-to-give-seahawks-17-10-lead",
+      "source_name": "Pro Football Talk",
+      "headline": "After Rams failed QB sneak, Jaxon Smith-Njigba scores to give Seahawks 17-10 lead",
+      "published_at": "2026-12-26T03:40:31.000Z",
+      "observed_at": "2026-12-26T03:50:25.371Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "LAR",
+        "SEA"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
