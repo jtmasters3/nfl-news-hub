@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50676285/eagles-jalen-hurts-faq-recovery-contract-nflpa-review",
-      "source_name": "ESPN",
-      "headline": "Eagles QB Jalen Hurts FAQ: Recovery, contract, NFLPA review and more",
-      "published_at": "2026-12-08T03:21:27.000Z",
-      "observed_at": "2026-12-08T04:50:28.974Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_nflpa",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50720240/jones-adamant-cowboys-make-coaching-change-season",
       "source_name": "ESPN",
       "headline": "After 36-10 loss, Jones adamant Cowboys won't make coaching change in season",
@@ -41971,6 +41948,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/photo-shows-pat-bryant-down-by-contact-before-getting-back-up-and-fumbling",
+      "source_name": "Pro Football Talk",
+      "headline": "Photo shows Pat Bryant down by contact before getting back up and fumbling",
+      "published_at": "2026-12-26T10:11:03.000Z",
+      "observed_at": "2026-12-26T10:20:24.557Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
