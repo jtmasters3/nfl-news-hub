@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/former-unc-g-m-michael-lombardi-calls-claim-of-racial-discrimination-preposterous-and-completely-false",
-      "source_name": "Pro Football Talk",
-      "headline": "Former UNC G.M. Michael Lombardi calls claim of racial discrimination \"preposterous and completely false\"",
-      "published_at": "2026-12-08T19:10:00.000Z",
-      "observed_at": "2026-12-08T19:20:33.783Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-activate-david-onyemata",
       "source_name": "Pro Football Talk",
       "headline": "Jets activate David Onyemata",
@@ -41994,6 +41977,28 @@
         "IND"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-answer-bengals-with-a-td-of-their-own-but-trail-7-6",
+      "source_name": "Pro Football Talk",
+      "headline": "Colts answer Bengals with a TD of their own, but trail 7-6",
+      "published_at": "2026-12-26T21:56:48.000Z",
+      "observed_at": "2026-12-26T22:00:33.930Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "IND"
+      ],
+      "detected_category": "live_game_state",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
