@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/the-legend-of-chuba-hubbard-early-mornings-late-nights-and-an-air-mattress-just-in-case",
-      "source_name": "NFL.com",
-      "headline": "The legend of Chuba Hubbard: Early mornings, late nights and an air mattress -- just in case",
-      "published_at": "2026-12-09T11:01:06.000Z",
-      "observed_at": "2026-12-09T14:00:27.687Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/aaron-glenn-has-a-chance-to-return-as-jets-head-coach-his-7-step-survival-guide",
-      "source_name": "NFL.com",
-      "headline": "Aaron Glenn has a chance to return as Jets head coach. His 7-step survival guide",
-      "published_at": "2026-12-09T10:46:07.000Z",
-      "observed_at": "2026-12-09T14:00:27.687Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYJ"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-jets-pull-upset-over-broncos",
       "source_name": "FOX Sports",
       "headline": "Favorite 'Dogs: Back Jets To Pull Upset Over Broncos",
@@ -42055,6 +42017,48 @@
         "PIT"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/commanders-star-rookie-sonny-styles-is-largely-why-washington-won-t-go-away",
+      "source_name": "NFL.com",
+      "headline": "Commanders star rookie Sonny Styles is largely why Washington won't go away",
+      "published_at": "2026-12-27T11:31:03.000Z",
+      "observed_at": "2026-12-27T15:20:26.808Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/kevin-o-connell-booed-off-the-field-as-vikings-offensive-questions-grow-even-louder",
+      "source_name": "NFL.com",
+      "headline": "Kevin O'Connell booed off the field as Vikings' offensive questions grow even louder",
+      "published_at": "2026-12-27T11:16:04.000Z",
+      "observed_at": "2026-12-27T15:20:26.808Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
