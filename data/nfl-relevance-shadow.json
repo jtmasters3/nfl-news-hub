@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/bears-release-of-cornerback-tyrique-stevenson-in-the-best-interest-of-everybody",
-      "source_name": "NFL.com",
-      "headline": "Bears' release of cornerback Tyrique Stevenson 'in the best interest of everybody'",
-      "published_at": "2026-12-09T07:46:05.000Z",
-      "observed_at": "2026-12-09T20:30:24.431Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/christian-barmore-carlton-davis-questionable-for-patriots-vikings",
       "source_name": "Pro Football Talk",
       "headline": "Christian Barmore, Carlton Davis questionable for Patriots-Vikings",
@@ -42121,6 +42100,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2026-nfl-season-week-16-what-we-learned-from-sunday-s-games",
+      "source_name": "NFL.com",
+      "headline": "2026 NFL season, Week 16: What We Learned from Sunday's games",
+      "published_at": "2026-12-27T09:48:11.000Z",
+      "observed_at": "2026-12-27T21:50:29.458Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
