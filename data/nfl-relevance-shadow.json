@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/tommy-devito-patriots-rocky-home-underdogs-point-spreads-vikings",
-      "source_name": "NFL.com",
-      "headline": "Tommy DeVito, Patriots look to channel 'Rocky' as home underdogs again: 'Point spreads mean nothing'",
-      "published_at": "2026-12-09T02:30:52.000Z",
-      "observed_at": "2026-12-09T14:50:26.064Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "MIN",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-may-hope-to-keep-brian-schottenheimer-in-2027-despite-another-down-year",
-      "source_name": "Pro Football Talk",
-      "headline": "Jerry Jones may hope to keep Brian Schottenheimer in 2027, despite another down year",
-      "published_at": "2026-12-09T14:49:00.000Z",
-      "observed_at": "2026-12-09T15:00:30.230Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-is-15-2-against-former-assistants-heading-into-sundays-date-with-mike-macdonald",
       "source_name": "Pro Football Talk",
       "headline": "John Harbaugh is 15-2 against former assistants heading into Sunday's date with Mike Macdonald",
@@ -42054,6 +42010,44 @@
         "NYJ"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-week-16-inactives-players-ruled-out-sunday-2026-season",
+      "source_name": "NFL.com",
+      "headline": "NFL Week 16 inactives: Players ruled out for Sunday's nine games",
+      "published_at": "2026-12-27T04:41:03.000Z",
+      "observed_at": "2026-12-27T16:50:24.998Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/aaron-glenn-likely-remain-jets-head-coach-2027-according-jay-glazer",
+      "source_name": "FOX Sports",
+      "headline": "Aaron Glenn Likely To Remain Jets Head Coach In 2027, According To Jay Glazer",
+      "published_at": "2026-12-27T16:33:12.000Z",
+      "observed_at": "2026-12-27T16:50:24.998Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYJ"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
