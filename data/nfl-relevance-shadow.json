@@ -2,83 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texas-a-m-k-david-olano-declares-for-the-2027-draft",
-      "source_name": "Pro Football Talk",
-      "headline": "Texas A&M K David Olano declares for the 2027 draft",
-      "published_at": "2026-12-09T00:29:18.000Z",
-      "observed_at": "2026-12-09T00:40:20.263Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-head-coach-hot-seat-rankings-brian-schottenheimer-cowboys-nick-sirianni-eagles-mike-mccarthy-steelers",
-      "source_name": "FOX Sports",
-      "headline": "NFL Head Coach Hot Seat Rankings: Is Brian Schottenheimer The Most In Trouble?",
-      "published_at": "2026-12-09T01:01:38.000Z",
-      "observed_at": "2026-12-09T01:10:19.160Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-mixon-joins-seahawks-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Joe Mixon joins Seahawks' practice squad",
-      "published_at": "2026-12-09T01:12:57.000Z",
-      "observed_at": "2026-12-09T01:20:24.726Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/mahomes-mountain-week-14-brock-purdy-claims-throne-trevor-lawrence-tumbles",
-      "source_name": "FOX Sports",
-      "headline": "Mahomes Mountain Week 14: Brock Purdy Reclaims The Throne, Joe Milton Tumbles",
-      "published_at": "2026-12-09T01:09:08.000Z",
-      "observed_at": "2026-12-09T01:30:21.030Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-add-qb-tommy-devito-to-injury-report-as-full-participant",
       "source_name": "Pro Football Talk",
       "headline": "Patriots add QB Tommy DeVito to injury report as full participant",
@@ -42022,6 +41945,88 @@
       "classification": "nfl",
       "confidence": "high",
       "detected_teams": [
+        "PIT"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50885553/sources-patriots-drake-maye-likely-practice-next-week",
+      "source_name": "ESPN",
+      "headline": "Sources: Maye likely to practice next week, could play for Pats in Week 18",
+      "published_at": "2026-12-27T12:40:11.000Z",
+      "observed_at": "2026-12-27T12:50:36.695Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50885376/patriots-jets-week-16-gabe-jacas-david-bailey",
+      "source_name": "ESPN",
+      "headline": "Patriots-Jets features two breakout rookie linebackers: Pats' Gabe Jacas and Jets' David Bailey",
+      "published_at": "2026-12-27T12:26:53.000Z",
+      "observed_at": "2026-12-27T12:50:36.695Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50876133/david-bailey-pursues-jevon-kearse-rookie-sack-record",
+      "source_name": "ESPN",
+      "headline": "'He plays with a reckless abandonment': Opponents have taken note of Bailey",
+      "published_at": "2026-12-27T12:26:53.000Z",
+      "observed_at": "2026-12-27T12:50:36.695Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50874631/top-10-iconic-photos-super-bowl-history-helmet-catch",
+      "source_name": "ESPN",
+      "headline": "Relive the top 10 iconic SB photos from Elway's helicopter to Tyree's helmet catch",
+      "published_at": "2026-12-27T12:20:57.000Z",
+      "observed_at": "2026-12-27T12:50:36.695Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
         "PIT"
       ],
       "detected_category": "league_news",
