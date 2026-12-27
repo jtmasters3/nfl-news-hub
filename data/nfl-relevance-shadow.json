@@ -2,110 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/why-cant-everyone-embrace-new-patrick-mahomes",
-      "source_name": "FOX Sports",
-      "headline": "Why Can't Everyone Embrace The New Patrick Mahomes?",
-      "published_at": "2026-12-09T17:28:59.000Z",
-      "observed_at": "2026-12-09T17:30:24.209Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chad-ryland-named-nfc-special-teams-player-of-the-week-for-second-time",
-      "source_name": "Pro Football Talk",
-      "headline": "Chad Ryland named NFC special teams player of the week for second time",
-      "published_at": "2026-12-09T17:23:24.000Z",
-      "observed_at": "2026-12-09T17:30:24.209Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ARI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-open-ikem-ekwonus-practice-window-to-return-from-pup-list",
-      "source_name": "Pro Football Talk",
-      "headline": "Panthers open Ikem Ekwonu's practice window to return from PUP list",
-      "published_at": "2026-12-09T17:33:55.000Z",
-      "observed_at": "2026-12-09T17:40:19.962Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-wont-take-part-in-walkthrough-practice-on-wednesday",
-      "source_name": "Pro Football Talk",
-      "headline": "Jahmyr Gibbs won't take part in walkthrough practice on Wednesday",
-      "published_at": "2026-12-09T17:27:22.000Z",
-      "observed_at": "2026-12-09T17:40:19.962Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "DET",
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/daniel-jones-will-be-andy-daltons-backup-for-week-14-vs-browns",
-      "source_name": "Pro Football Talk",
-      "headline": "Daniel Jones will be Andy Dalton's backup for Week 14 vs. Browns",
-      "published_at": "2026-12-09T17:48:27.000Z",
-      "observed_at": "2026-12-09T17:50:25.678Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-will-be-limited-in-wednesdays-practice",
       "source_name": "Pro Football Talk",
       "headline": "Jayden Daniels will be limited in Wednesday's practice",
@@ -42075,6 +41971,118 @@
         "CAR"
       ],
       "detected_category": "live_game_state",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-lead-dolphins-12-7-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Chargers lead Dolphins 12-7 at halftime",
+      "published_at": "2026-12-27T19:38:55.000Z",
+      "observed_at": "2026-12-27T19:40:26.998Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "MIA"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lead-steelers-7-0-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Panthers lead Steelers 7-0 at halftime",
+      "published_at": "2026-12-27T19:32:39.000Z",
+      "observed_at": "2026-12-27T19:40:26.998Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR",
+        "PIT"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-lead-patriots-17-0-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Jets lead Patriots 17-0 at halftime",
+      "published_at": "2026-12-27T19:31:35.000Z",
+      "observed_at": "2026-12-27T19:40:26.998Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-lead-browns-13-6-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Ravens lead Browns 13-6 at halftime",
+      "published_at": "2026-12-27T19:31:24.000Z",
+      "observed_at": "2026-12-27T19:40:26.998Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "CLE",
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/superdome-acknowledges-hash-mark-painting-snafu",
+      "source_name": "Pro Football Talk",
+      "headline": "Superdome acknowledges hash-mark painting snafu",
+      "published_at": "2026-12-27T19:28:16.000Z",
+      "observed_at": "2026-12-27T19:40:26.998Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ARI",
+        "NO"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
