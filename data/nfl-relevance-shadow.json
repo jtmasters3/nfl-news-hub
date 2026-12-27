@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/the-5-non-tommy-devito-patriots-players-helping-keep-the-team-s-playoff-hopes-alive",
-      "source_name": "NFL.com",
-      "headline": "The 5 (non-Tommy DeVito) Patriots players helping keep the team's playoff hopes alive",
-      "published_at": "2026-12-09T11:46:05.000Z",
-      "observed_at": "2026-12-09T14:20:25.618Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/ranking-the-12-best-browns-after-12-games-from-denzel-ward-to-adin-huntington",
       "source_name": "NFL.com",
       "headline": "Ranking the 12 best Browns after 12 games, from Denzel Ward to Adin Huntington",
@@ -42059,6 +42038,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-networks-pregame-show-omits-walt-anderson-appearance-to-explain-pat-bryant-ii-fumble",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL Network's pregame show omits Walt Anderson appearance to explain Pat Bryant II fumble",
+      "published_at": "2026-12-27T16:14:22.000Z",
+      "observed_at": "2026-12-27T16:20:22.032Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
