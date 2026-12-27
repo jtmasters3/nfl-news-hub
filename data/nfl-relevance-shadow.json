@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50732171/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
-      "source_name": "ESPN",
-      "headline": "Matchup rankings for Week 14: Upgrade AJ Barner, downgrade Jordan Love",
-      "published_at": "2026-12-09T17:28:29.000Z",
-      "observed_at": "2026-12-09T18:30:37.179Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/david-montgomery-injury-news-texans-running-backs",
-      "source_name": "FOX Sports",
-      "headline": "Texans Make Rough Injury Decision On Veteran RB David Montgomery",
-      "published_at": "2026-12-09T18:24:06.000Z",
-      "observed_at": "2026-12-09T18:30:37.179Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-sign-lbs-brian-asamoah-jamal-hill-to-active-roster",
       "source_name": "Pro Football Talk",
       "headline": "Falcons sign LBs Brian Asamoah, Jamal Hill to active roster",
@@ -42083,6 +42045,51 @@
         "NYJ"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dre-greenlaw-is-active-for-the-49ers",
+      "source_name": "Pro Football Talk",
+      "headline": "Dre Greenlaw is active for the 49ers",
+      "published_at": "2026-12-27T20:07:25.000Z",
+      "observed_at": "2026-12-27T20:10:24.681Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rolling-lead-browns-20-6-in-third-quarter",
+      "source_name": "Pro Football Talk",
+      "headline": "Ravens rolling, lead Browns 20-6 in third quarter",
+      "published_at": "2026-12-27T20:03:57.000Z",
+      "observed_at": "2026-12-27T20:10:24.681Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "BAL",
+        "CLE"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
