@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-owners-opt-to-conduct-december-meeting-virtually",
-      "source_name": "Pro Football Talk",
-      "headline": "NFL owners opt to conduct December meeting virtually",
-      "published_at": "2026-12-09T16:06:05.000Z",
-      "observed_at": "2026-12-09T16:10:22.419Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "phrase_nfl_owner"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/zach-charbonnet-has-become-the-seahawks-undisputed-bell-cow-can-he-handle-it",
       "source_name": "NFL.com",
       "headline": "Zach Charbonnet has become the Seahawks' undisputed bell cow. Can he handle it?",
@@ -42052,6 +42033,28 @@
       "confidence": "high",
       "detected_teams": [
         "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-remain-favored-against-patriots-in-week-15-contest",
+      "source_name": "Pro Football Talk",
+      "headline": "Jets remain favored against Patriots in Week 15 contest",
+      "published_at": "2026-12-27T17:22:20.000Z",
+      "observed_at": "2026-12-27T17:30:26.204Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
