@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/neil-reynolds-week-14-power-rankings-2026",
-      "source_name": "NFL.com",
-      "headline": "Neil Reynolds' Week 14 Power rankings",
-      "published_at": "2026-12-08T11:30:00.000Z",
-      "observed_at": "2026-12-09T14:30:26.066Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/tommy-devito-patriots-rocky-home-underdogs-point-spreads-vikings",
       "source_name": "NFL.com",
       "headline": "Tommy DeVito, Patriots look to channel 'Rocky' as home underdogs again: 'Point spreads mean nothing'",
@@ -42047,6 +42030,28 @@
       "confidence": "high",
       "detected_teams": [
         "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tommy-devito-is-active-for-the-patriots",
+      "source_name": "Pro Football Talk",
+      "headline": "Tommy Devito is active for the Patriots",
+      "published_at": "2026-12-27T16:33:18.000Z",
+      "observed_at": "2026-12-27T16:40:25.652Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
