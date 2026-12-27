@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-quarterbacks-for-week-14",
-      "source_name": "NFL.com",
-      "headline": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Quarterbacks for Week 14",
-      "published_at": "2026-12-09T05:13:41.000Z",
-      "observed_at": "2026-12-09T17:20:21.966Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TEN"
-      ],
-      "detected_category": "fantasy",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-borregales-named-the-afc-special-teams-player-of-the-week",
-      "source_name": "Pro Football Talk",
-      "headline": "Andy Borregales named the AFC special teams player of the week",
-      "published_at": "2026-12-09T17:18:24.000Z",
-      "observed_at": "2026-12-09T17:20:21.966Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-allen-is-the-afc-defensive-player-of-the-week",
       "source_name": "Pro Football Talk",
       "headline": "Zach Allen is the AFC defensive player of the week",
@@ -42072,6 +42028,53 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/geno-smith-to-medical-tent-after-illegal-hit-by-milton-williams",
+      "source_name": "Pro Football Talk",
+      "headline": "Geno Smith to medical tent after illegal hit by Milton Williams",
+      "published_at": "2026-12-27T18:35:55.000Z",
+      "observed_at": "2026-12-27T18:50:24.205Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-add-lb-bud-dupree-to-the-practice-squad",
+      "source_name": "Pro Football Talk",
+      "headline": "Bengals add LB Bud Dupree to the practice squad",
+      "published_at": "2026-12-27T18:36:48.000Z",
+      "observed_at": "2026-12-27T18:50:24.205Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "LAC"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "phrase_released_by",
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
