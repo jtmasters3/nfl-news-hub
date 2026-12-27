@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/ranking-the-12-best-browns-after-12-games-from-denzel-ward-to-adin-huntington",
-      "source_name": "NFL.com",
-      "headline": "Ranking the 12 best Browns after 12 games, from Denzel Ward to Adin Huntington",
-      "published_at": "2026-12-09T11:16:06.000Z",
-      "observed_at": "2026-12-09T14:30:26.066Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/neil-reynolds-week-14-power-rankings-2026",
       "source_name": "NFL.com",
       "headline": "Neil Reynolds' Week 14 Power rankings",
@@ -42055,6 +42034,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/patriots-qb-drake-maye-practice-week-18-fibula",
+      "source_name": "NFL.com",
+      "headline": "NFL Network: Drake Maye expected to practice this week, could play in Patriots' regular-season finale",
+      "published_at": "2026-12-27T04:15:56.000Z",
+      "observed_at": "2026-12-27T16:30:30.624Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
