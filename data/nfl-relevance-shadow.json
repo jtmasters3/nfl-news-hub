@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/playoff-clinching-scenarios-week-14-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "Playoff-clinching scenarios for Week 14 of 2026 NFL season",
-      "published_at": "2026-12-09T07:22:03.000Z",
-      "observed_at": "2026-12-09T19:30:33.309Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-week-14-playoff-scenarios-49ers-can-clinch-nfc-west-bills-can-clinch-playoff-berth",
       "source_name": "Pro Football Talk",
       "headline": "NFL Week 14 playoff scenarios: 49ers can clinch NFC West, Bills can clinch playoff berth",
@@ -42097,6 +42080,28 @@
       "detected_teams": [
         "NE",
         "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-tucker-turns-in-another-big-game-as-buccaneers-beat-falcons-26-9",
+      "source_name": "Pro Football Talk",
+      "headline": "Sean Tucker turns in another big game as Buccaneers beat Falcons 26-9",
+      "published_at": "2026-12-27T21:12:57.000Z",
+      "observed_at": "2026-12-27T21:20:26.930Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "TB"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
