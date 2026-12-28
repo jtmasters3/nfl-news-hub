@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/he-was-a-footnote-in-the-aaron-rodgers-drama-then-max-hurleman-became-much-more",
-      "source_name": "NFL.com",
-      "headline": "He was a footnote in the Aaron Rodgers drama. Then, Max Hurleman became much more",
-      "published_at": "2026-12-10T10:46:05.000Z",
-      "observed_at": "2026-12-10T13:30:27.200Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/a-peek-inside-the-mind-of-a-seahawks-cult-hero-never-know-what-you-re-going-to-get",
       "source_name": "NFL.com",
       "headline": "A peek inside the mind of a Seahawks cult hero: 'Never know what you're going to get'",
@@ -42207,6 +42190,28 @@
         "SF"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-looks-for-more-consistency-from-offense",
+      "source_name": "Pro Football Talk",
+      "headline": "Trevor Lawrence looks for more consistency from offense",
+      "published_at": "2026-12-28T05:57:02.000Z",
+      "observed_at": "2026-12-28T06:00:34.904Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "JAX"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
