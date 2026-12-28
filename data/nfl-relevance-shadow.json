@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dylan-stewart-declares-for-2027-nfl-draft",
-      "source_name": "Pro Football Talk",
-      "headline": "Dylan Stewart declares for 2027 NFL Draft",
-      "published_at": "2026-12-10T18:13:53.000Z",
-      "observed_at": "2026-12-10T18:20:29.602Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [
-        "college_football_phrase"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-14-2026-nfl-picks",
-      "source_name": "Pro Football Talk",
-      "headline": "PFT's Week 14 2026 NFL picks",
-      "published_at": "2026-12-10T18:10:10.000Z",
-      "observed_at": "2026-12-10T18:20:29.602Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-14-betting-report-books-will-rooting-bengals-rams",
       "source_name": "FOX Sports",
       "headline": "NFL Week 14 Betting Report: Books Will Be Rooting For Bengals, Rams",
@@ -42228,6 +42189,49 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/dallas-cowboys-brian-schottenheimer-coach-job-security",
+      "source_name": "FOX Sports",
+      "headline": "Jerry Jones Once Again Comments Indirectly On Cowboys Coaching Changes After Loss",
+      "published_at": "2026-12-28T15:54:55.000Z",
+      "observed_at": "2026-12-28T16:00:35.451Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/titans-anthony-hill-got-a-concussion-check-after-following-instruction-to-jump-offside",
+      "source_name": "Pro Football Talk",
+      "headline": "Titans' Anthony Hill got a concussion check after following instruction to jump offside",
+      "published_at": "2026-12-28T15:50:18.000Z",
+      "observed_at": "2026-12-28T16:00:35.451Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LV",
+        "TEN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
