@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50744032/chiefs-qb-patrick-mahomes-sacks-pressure-legs-injury",
-      "source_name": "ESPN",
-      "headline": "Houdini 2.0? How Patrick Mahomes became the NFL's toughest QB to sack in 2026",
-      "published_at": "2026-12-10T20:28:55.000Z",
-      "observed_at": "2026-12-10T22:50:28.194Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50718091/nfl-week-14-uniforms",
-      "source_name": "ESPN",
-      "headline": "Packers' 1923 throwbacks, 49ers' 'Rivalries' look headline NFL Week 14 uniforms",
-      "published_at": "2026-12-10T20:30:08.000Z",
-      "observed_at": "2026-12-10T22:50:28.194Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50743564/russell-wilson-ciara-house-tour",
       "source_name": "ESPN",
       "headline": "Russell Wilson, Ciara give tour of their 18,000-square-foot home on 19 acres",
@@ -42252,6 +42213,44 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-monken-not-considering-qb-switch-to-spark-browns-offense",
+      "source_name": "Pro Football Talk",
+      "headline": "Todd Monken not considering QB switch to \"spark\" Browns offense",
+      "published_at": "2026-12-28T21:10:57.000Z",
+      "observed_at": "2026-12-28T21:20:25.022Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nick-sirianni-i-have-no-doubt-zach-ertz-will-get-franchise-reception-record-this-week",
+      "source_name": "Pro Football Talk",
+      "headline": "Nick Sirianni: I have no doubt Zach Ertz will get franchise reception record this week",
+      "published_at": "2026-12-28T21:08:44.000Z",
+      "observed_at": "2026-12-28T21:20:25.022Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
