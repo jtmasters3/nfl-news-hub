@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/college-football/brendan-sorsby-interview-gambling-investigation",
-      "source_name": "FOX Sports",
-      "headline": "Former Texas Tech, Cincinnati QB Brendan Sorsby Opens Up After NCAA Betting Ban",
-      "published_at": "2026-12-09T22:12:43.000Z",
-      "observed_at": "2026-12-09T22:30:24.262Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [
-        "college_ncaa"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-wont-practice-wednesday",
       "source_name": "Pro Football Talk",
       "headline": "Myles Garrett won't practice Wednesday",
@@ -42150,6 +42127,28 @@
         "CLE"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/tommy-devito-s-play-in-blowout-loss-to-jets-highlights-how-badly-patriots-need-drake-maye",
+      "source_name": "NFL.com",
+      "headline": "Tommy DeVito's play in blowout loss to Jets highlights how badly Patriots need Drake Maye",
+      "published_at": "2026-12-28T12:46:03.000Z",
+      "observed_at": "2026-12-28T01:00:36.596Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
