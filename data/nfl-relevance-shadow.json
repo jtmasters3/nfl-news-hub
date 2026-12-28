@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50721456/fantasy-playbook-projections-lineup-locks-week-14-shadow",
-      "source_name": "ESPN",
-      "headline": "The Playbook: Lineup locks and projected scores for every Week 14 game",
-      "published_at": "2026-12-10T14:19:25.000Z",
-      "observed_at": "2026-12-10T14:30:32.857Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "fantasy",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-vikings-vs-patriots-tv-channel-live-stream-time-dec-10-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Vikings vs. Patriots: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-10T14:25:14.000Z",
-      "observed_at": "2026-12-10T14:40:22.919Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-dalton-chance-to-start-again-is-what-you-do-it-for",
       "source_name": "Pro Football Talk",
       "headline": "Andy Dalton: Chance to start again is what you do it for",
@@ -42216,6 +42177,50 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/chiefs-desperately-needed-this-play-vs-49ers-even-patrick-mahomes-knew-it",
+      "source_name": "NFL.com",
+      "headline": "Chiefs desperately needed this play vs. 49ers. Even Patrick Mahomes knew it",
+      "published_at": "2026-12-28T11:46:06.000Z",
+      "observed_at": "2026-12-28T13:50:27.457Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/how-much-have-giants-improved-this-year-ny-has-chance-to-make-statement-vs-lions",
+      "source_name": "NFL.com",
+      "headline": "How much have Giants improved this year? NY has chance to make statement vs. Lions",
+      "published_at": "2026-12-28T11:16:05.000Z",
+      "observed_at": "2026-12-28T13:50:27.457Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
