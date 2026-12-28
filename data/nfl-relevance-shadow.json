@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jayden-daniels-set-to-be-a-full-participant-in-thursdays-practice",
-      "source_name": "Pro Football Talk",
-      "headline": "Jayden Daniels set to be a full participant in Thursday's practice",
-      "published_at": "2026-12-10T16:18:54.000Z",
-      "observed_at": "2026-12-10T16:30:32.225Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "WAS"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/chiefs-initiated-subtle-trash-talk-vs-bengals-here-s-why-there-s-no-love-lost",
-      "source_name": "NFL.com",
-      "headline": "Chiefs initiated subtle trash talk vs. Bengals. Here's why there's no love lost",
-      "published_at": "2026-12-10T12:16:05.000Z",
-      "observed_at": "2026-12-10T17:10:19.236Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/hey-the-raiders-are-back-meaningful-december-football-finally-returns-to-las-vegas",
-      "source_name": "NFL.com",
-      "headline": "'Hey, the Raiders are back.' Meaningful December football finally returns to Las Vegas",
-      "published_at": "2026-12-10T01:46:05.000Z",
-      "observed_at": "2026-12-10T17:10:19.236Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LV"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/why-packers-keisean-nixon-is-winning-fans-back-in-his-contract-year",
       "source_name": "NFL.com",
       "headline": "Why Packers' Keisean Nixon is winning fans back in his contract year",
@@ -42216,6 +42151,69 @@
       "confidence": "high",
       "detected_teams": [
         "IND"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-giants-lions-cfb-bowl-games-more-dec-28",
+      "source_name": "FOX Sports",
+      "headline": "How To Bet Today's Best Games: Giants-Lions, CFB Bowl Games, More — Dec. 28",
+      "published_at": "2026-12-28T14:55:43.000Z",
+      "observed_at": "2026-12-28T15:00:50.372Z",
+      "decision": "keep",
+      "classification": "nfl_with_college_context",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [
+        "college_football_phrase",
+        "league_nba"
+      ],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-16-betting-recap-lack-scoring-proves-bettors-kryptonite",
+      "source_name": "FOX Sports",
+      "headline": "NFL Week 16 Betting Recap: Lack Of Scoring Proves To Be Bettors' 'Kryptonite'",
+      "published_at": "2026-12-28T14:48:54.000Z",
+      "observed_at": "2026-12-28T15:00:50.372Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdys-subpar-day-tightens-mvp-race-with-josh-allen",
+      "source_name": "Pro Football Talk",
+      "headline": "Brock Purdy's subpar day tightens MVP race with Josh Allen",
+      "published_at": "2026-12-28T14:50:54.000Z",
+      "observed_at": "2026-12-28T15:00:50.372Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SF"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
