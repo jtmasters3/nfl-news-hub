@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/tom-bradys-nfl-power-rankings-49ers-bears-bills-chiefs-lions-rams-giants",
-      "source_name": "FOX Sports",
-      "headline": "Tom Brady's NFL Power Rankings: Which QB Is The GOAT Calling To Step Up?",
-      "published_at": "2026-12-10T00:08:05.000Z",
-      "observed_at": "2026-12-10T00:20:19.393Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/shedeur-sanders-calls-facing-kevin-stefanskis-falcons-just-another-game",
-      "source_name": "Pro Football Talk",
-      "headline": "Shedeur Sanders calls facing Kevin Stefanski's Falcons \"just another game\"",
-      "published_at": "2026-12-10T00:06:46.000Z",
-      "observed_at": "2026-12-10T00:20:19.393Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/rams-49ers-sean-mvcay-kyle-shanahan-mike-shanahan",
       "source_name": "FOX Sports",
       "headline": "Why Mike Shanahan Should Get Credit For NFL's Best Coach Rivalry, And How It Came To Be",
@@ -42158,6 +42120,50 @@
       "confidence": "high",
       "detected_teams": [
         "DAL",
+        "JAX"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/nfl-shakeout-week-16-chiefs-still-not-team-anybody-wants-play",
+      "source_name": "FOX Sports",
+      "headline": "NFL Shakeout Week 16: Chiefs Still Not A Team Anybody Wants To Play",
+      "published_at": "2026-12-28T01:55:40.000Z",
+      "observed_at": "2026-12-28T02:10:27.117Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB",
+        "KC",
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-convert-dak-prescotts-int-into-td-lead-14-0",
+      "source_name": "Pro Football Talk",
+      "headline": "Jaguars convert Dak Prescott's INT into TD, lead 14-0",
+      "published_at": "2026-12-28T01:57:08.000Z",
+      "observed_at": "2026-12-28T02:10:27.117Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
         "JAX"
       ],
       "detected_category": "league_news",
