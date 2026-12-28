@@ -2,93 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-elevate-dt-eric-gregory-for-thursday-night-football",
-      "source_name": "Pro Football Talk",
-      "headline": "Patriots elevate DT Eric Gregory for Thursday Night Football",
-      "published_at": "2026-12-10T21:25:51.000Z",
-      "observed_at": "2026-12-10T21:40:20.731Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/injury-reports-full-participation-for-jayden-daniels-on-thursday",
-      "source_name": "Pro Football Talk",
-      "headline": "Injury reports full participation for Jayden Daniels on Thursday",
-      "published_at": "2026-12-10T21:43:59.000Z",
-      "observed_at": "2026-12-10T21:50:19.323Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "WAS"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-k-dobbins-says-he-did-not-engage-in-conduct-detrimental-to-the-broncos",
-      "source_name": "Pro Football Talk",
-      "headline": "J.K. Dobbins says he did not engage in \"conduct detrimental\" to the Broncos",
-      "published_at": "2026-12-10T21:41:27.000Z",
-      "observed_at": "2026-12-10T21:50:19.323Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/right-foot-forward-justin-herbert-adjusting-stance-under-interim-chargers-oc",
-      "source_name": "NFL.com",
-      "headline": "Right foot forward? Justin Herbert adjusting stance under interim Chargers OC",
-      "published_at": "2026-12-10T09:53:24.000Z",
-      "observed_at": "2026-12-10T22:00:36.068Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-coach-of-the-year-odds",
       "source_name": "FOX Sports",
       "headline": "2026 NFL Coach Of The Year Odds: Kyle Shanahan Favored Over Monken, Harbaugh",
@@ -42243,6 +42156,85 @@
         "PHI"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/how-to-watch-bemad-weeks-17-18",
+      "source_name": "NFL.com",
+      "headline": "How to watch bemad weeks 17 18",
+      "published_at": "2026-12-28T06:21:45.000Z",
+      "observed_at": "2026-12-28T18:30:30.363Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/jets-evaluating-knee-injury-for-geno-smith-wholl-start-if-healthy-if-not-itll-be-cade-klubnik",
+      "source_name": "FOX Sports",
+      "headline": "After Shutout Win, Cade Klubnik Stands Ready To Start If Geno Smith Can't Go",
+      "published_at": "2026-12-28T18:25:53.000Z",
+      "observed_at": "2026-12-28T18:30:30.363Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NYG",
+        "NYJ"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/best-nfl-quarterback-performances-2026-season",
+      "source_name": "FOX Sports",
+      "headline": "The 10 Best NFL Quarterback Performances From The 2026 Season",
+      "published_at": "2026-12-28T18:25:27.000Z",
+      "observed_at": "2026-12-28T18:30:30.363Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-will-replace-field-at-arrowhead-stadium-before-week-18-game-vs-raiders",
+      "source_name": "Pro Football Talk",
+      "headline": "Chiefs will replace field at Arrowhead Stadium before Week 18 game vs. Raiders",
+      "published_at": "2026-12-28T18:22:30.000Z",
+      "observed_at": "2026-12-28T18:30:30.363Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "LV"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
