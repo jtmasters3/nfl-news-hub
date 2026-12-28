@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-returns-to-raiders-practice-on-thursday",
-      "source_name": "Pro Football Talk",
-      "headline": "Maxx Crosby returns to Raiders practice on Thursday",
-      "published_at": "2026-12-10T19:36:17.000Z",
-      "observed_at": "2026-12-10T19:40:20.950Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LV",
-        "LAC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-out-of-practice-again-on-thursday",
       "source_name": "Pro Football Talk",
       "headline": "Jahmyr Gibbs out of practice again on Thursday",
@@ -42227,6 +42205,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-eagles-lb-jeremiah-trotter-jr-tore-his-acl",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Eagles LB Jeremiah Trotter Jr. tore his ACL",
+      "published_at": "2026-12-28T16:42:25.000Z",
+      "observed_at": "2026-12-28T16:50:37.655Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
