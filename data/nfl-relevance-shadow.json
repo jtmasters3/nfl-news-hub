@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-and-kent-state-university-museum-announce-groundbreaking-exhibition-nfl-looks-draft-day-to-gameday",
-      "source_name": "NFL.com",
-      "headline": "NFL and Kent State University Museum announce groundbreaking exhibition ‘NFL Looks: Draft Day to Gameday’",
-      "published_at": "2026-12-10T07:10:55.000Z",
-      "observed_at": "2026-12-10T19:20:25.438Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/maxx-crosby-returns-to-raiders-practice-on-thursday",
       "source_name": "Pro Football Talk",
       "headline": "Maxx Crosby returns to Raiders practice on Thursday",
@@ -42229,6 +42210,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-pickens-hasnt-spoken-to-reporters-in-more-than-a-month",
+      "source_name": "Pro Football Talk",
+      "headline": "George Pickens hasn't spoken to reporters in more than a month",
+      "published_at": "2026-12-28T16:32:27.000Z",
+      "observed_at": "2026-12-28T16:40:22.929Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
