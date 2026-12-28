@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-week-14-betting-report-books-will-rooting-bengals-rams",
-      "source_name": "FOX Sports",
-      "headline": "NFL Week 14 Betting Report: Books Will Be Rooting For Bengals, Rams",
-      "published_at": "2026-12-10T18:15:41.000Z",
-      "observed_at": "2026-12-10T18:30:33.699Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "LAR"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/how-nfl-teams-surprised-their-walter-payton-nfl-man-of-the-year-nominees",
-      "source_name": "NFL.com",
-      "headline": "How NFL teams surprised their Walter Payton NFL Man of the Year nominees",
-      "published_at": "2026-12-10T06:30:17.000Z",
-      "observed_at": "2026-12-10T18:40:20.270Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-wr-collin-dixon-declares-for-draft",
       "source_name": "Pro Football Talk",
       "headline": "Illinois WR Collin Dixon declares for the 2027 draft",
@@ -42224,6 +42185,50 @@
       "detected_teams": [
         "LV",
         "TEN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-db-shavon-revel-dislocated-his-ankle-sunday-night",
+      "source_name": "Pro Football Talk",
+      "headline": "Cowboys DB Shavon Revel dislocated his ankle Sunday night",
+      "published_at": "2026-12-28T16:08:35.000Z",
+      "observed_at": "2026-12-28T16:10:26.286Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "JAX"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/aaron-glenn-geno-smith-will-start-if-hes-healthy-enough-to-play",
+      "source_name": "Pro Football Talk",
+      "headline": "Aaron Glenn: Geno Smith will start if he's healthy enough to play",
+      "published_at": "2026-12-28T16:05:03.000Z",
+      "observed_at": "2026-12-28T16:10:26.286Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
