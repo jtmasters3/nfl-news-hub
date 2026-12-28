@@ -2,65 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/greg-rousseau-remains-out-of-practice-thursday",
-      "source_name": "Pro Football Talk",
-      "headline": "Greg Rousseau remains out of practice Thursday",
-      "published_at": "2026-12-10T22:04:07.000Z",
-      "observed_at": "2026-12-10T22:10:22.420Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cam-skattebo-returns-to-practice-as-a-limited-participant",
-      "source_name": "Pro Football Talk",
-      "headline": "Cam Skattebo returns to practice as a limited participant",
-      "published_at": "2026-12-10T22:12:55.000Z",
-      "observed_at": "2026-12-10T22:20:20.521Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/college-football/sammys-sportsbook-whispers-can-anyone-fathom-georgia-cfp-defeat",
-      "source_name": "FOX Sports",
-      "headline": "Sammy's Sportsbook Whispers: Can Anyone Fathom A Georgia CFP Defeat?",
-      "published_at": "2026-12-10T22:15:47.000Z",
-      "observed_at": "2026-12-10T22:30:24.280Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-get-chris-godwin-back-at-practice",
       "source_name": "Pro Football Talk",
       "headline": "Buccaneers get Chris Godwin back at practice",
@@ -42230,6 +42171,71 @@
       "headline": "Dolphins may shut down Malik Willis, who will need surgery after the season",
       "published_at": "2026-12-28T18:37:08.000Z",
       "observed_at": "2026-12-28T18:50:24.320Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50902045/patriots-qb-drake-maye-not-practicing-likely-vs-broncos",
+      "source_name": "ESPN",
+      "headline": "Pats QB Maye likely out vs. Broncos, not ruled out for regular-season finale",
+      "published_at": "2026-12-28T19:11:12.000Z",
+      "observed_at": "2026-12-28T19:20:36.615Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DEN",
+        "NE"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50902206/rams-davante-adams-not-expected-play-sunday-sean-mcvay",
+      "source_name": "ESPN",
+      "headline": "Rams WR Adams not expected to play Sunday vs. Bucs, McVay says",
+      "published_at": "2026-12-28T19:11:12.000Z",
+      "observed_at": "2026-12-28T19:20:36.615Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR",
+        "TB"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50902371/dolphins-shut-qb-malik-willis",
+      "source_name": "ESPN",
+      "headline": "Dolphins may shut down banged-up quarterback Willis",
+      "published_at": "2026-12-28T19:11:12.000Z",
+      "observed_at": "2026-12-28T19:20:36.615Z",
       "decision": "keep",
       "classification": "nfl",
       "confidence": "high",
