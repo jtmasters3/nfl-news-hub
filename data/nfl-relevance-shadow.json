@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-this-is-disappointing-i-want-to-stop-the-pain",
-      "source_name": "Pro Football Talk",
-      "headline": "Jerry Jones: This is disappointing, I want to stop the pain",
-      "published_at": "2026-12-10T13:27:57.000Z",
-      "observed_at": "2026-12-10T13:42:25.220Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/bills-say-dalton-kincaid-makes-them-better-why-isn-t-he-playing-more",
       "source_name": "NFL.com",
       "headline": "Bills say Dalton Kincaid makes them better. Why isn't he playing more?",
@@ -42219,6 +42198,23 @@
       "confidence": "low",
       "detected_teams": [],
       "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jones-fans-who-think-i-should-get-a-big-name-coach-might-have-a-great-idea",
+      "source_name": "Pro Football Talk",
+      "headline": "Jerry Jones: Fans who think I should get a big-name coach might have a great idea",
+      "published_at": "2026-12-28T10:01:54.000Z",
+      "observed_at": "2026-12-28T10:10:26.124Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
       "nfl_evidence": [],
       "non_nfl_evidence": [],
       "reason_codes": [
