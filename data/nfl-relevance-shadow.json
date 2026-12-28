@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/tom-brady-josh-allen-patrick-mahomes-joe-burrow",
-      "source_name": "FOX Sports",
-      "headline": "Tom Brady Shares 1 Thing Josh Allen Struggles With Compared To Patrick Mahomes, Joe Burrow",
-      "published_at": "2026-12-10T21:24:34.000Z",
-      "observed_at": "2026-12-10T21:30:23.796Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-elevate-dt-eric-gregory-for-thursday-night-football",
       "source_name": "Pro Football Talk",
       "headline": "Patriots elevate DT Eric Gregory for Thursday Night Football",
@@ -42238,6 +42221,28 @@
         "NE"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/philadelphia-eagles-jeremiah-trotter-injury",
+      "source_name": "FOX Sports",
+      "headline": "Eagles LB Jeremiah Trotter Jr. Reportedly Tears ACL In Loss To Houston Texans",
+      "published_at": "2026-12-28T18:01:22.000Z",
+      "observed_at": "2026-12-28T18:20:25.076Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "HOU",
+        "PHI"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
