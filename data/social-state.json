@@ -1342643,7 +1342643,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-28T14:40:55.341Z",
-      "updated_at": "2026-12-28T15:00:50.372Z",
+      "updated_at": "2026-12-28T17:00:31.847Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1342789,13 +1342789,13 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "feed",
-        "slot_id": "feed:2026-12-28T10:00:00-05:00",
-        "selected_at": "2026-12-28T15:00:50.372Z",
-        "window_start": "2026-12-28T13:00:00.000Z",
-        "window_end": "2026-12-28T15:00:00.000Z",
+        "destination": "story",
+        "slot_id": "story:2026-12-28T12:00:00-05:00",
+        "selected_at": "2026-12-28T17:00:31.847Z",
+        "window_start": "2026-12-28T16:00:00.000Z",
+        "window_end": "2026-12-28T17:00:00.000Z",
         "score": 4,
-        "reason": "importance_score_rank"
+        "reason": "fallback_recent_pool_importance_score_rank"
       }
     },
     "1bcdb1f1-1eb0-4a3f-afff-2de307794ab5": {
@@ -1344011,7 +1344011,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-28T16:00:43.269Z",
-      "updated_at": "2026-12-28T16:00:35.451Z",
+      "updated_at": "2026-12-28T17:00:31.847Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1344161,11 +1344161,11 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "story",
-        "slot_id": "story:2026-12-28T11:00:00-05:00",
-        "selected_at": "2026-12-28T16:00:35.451Z",
+        "destination": "feed",
+        "slot_id": "feed:2026-12-28T12:00:00-05:00",
+        "selected_at": "2026-12-28T17:00:31.847Z",
         "window_start": "2026-12-28T15:00:00.000Z",
-        "window_end": "2026-12-28T16:00:00.000Z",
+        "window_end": "2026-12-28T17:00:00.000Z",
         "score": 4,
         "reason": "importance_score_rank"
       }
@@ -1364752,6 +1364752,24 @@
       "status": "selected",
       "story_id": "b0f37ed1-c84b-4460-b135-760e0376fa15",
       "processed_at": "2026-12-28T16:00:35.451Z"
+    },
+    "feed:2026-12-28T12:00:00-05:00": {
+      "destination": "feed",
+      "slot_time": "2026-12-28T17:00:00.000Z",
+      "window_start": "2026-12-28T15:00:00.000Z",
+      "window_end": "2026-12-28T17:00:00.000Z",
+      "status": "selected",
+      "story_id": "b0f37ed1-c84b-4460-b135-760e0376fa15",
+      "processed_at": "2026-12-28T17:00:31.847Z"
+    },
+    "story:2026-12-28T12:00:00-05:00": {
+      "destination": "story",
+      "slot_time": "2026-12-28T17:00:00.000Z",
+      "window_start": "2026-12-28T16:00:00.000Z",
+      "window_end": "2026-12-28T17:00:00.000Z",
+      "status": "selected",
+      "story_id": "1237d0b7-e00d-4796-9d9e-5bb633a0a8b7",
+      "processed_at": "2026-12-28T17:00:31.847Z"
     }
   }
 }
