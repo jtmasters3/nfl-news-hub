@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-how-to-watch-week-14-nfl-games-schedule-key-matchups-and-more",
-      "source_name": "NFL.com",
-      "headline": "NFL+: How to watch Week 14 NFL games, schedule, key matchups, and more",
-      "published_at": "2026-12-09T11:02:53.000Z",
-      "observed_at": "2026-12-09T23:10:19.127Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-golden-christian-watson-limited-in-packers-practice",
-      "source_name": "Pro Football Talk",
-      "headline": "Matthew Golden, Christian Watson limited in Packers practice",
-      "published_at": "2026-12-09T23:14:40.000Z",
-      "observed_at": "2026-12-09T23:20:19.655Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-tyreek-hill-suspension-details-dolphins-chiefs",
       "source_name": "FOX Sports",
       "headline": "What We Know About Star WR Tyreek Hill's NFL Suspension",
@@ -42149,6 +42111,50 @@
         "CAR"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-17-lines-spreads-results-all-16-games",
+      "source_name": "FOX Sports",
+      "headline": "2026 NFL Odds Week 17: Lines, Spreads, Results For All 16 Games",
+      "published_at": "2026-12-28T01:30:59.000Z",
+      "observed_at": "2026-12-28T01:40:26.600Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "CIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-has-20-seasons-with-double-digit-wins-ties-don-shula-and-bill-belichick",
+      "source_name": "Pro Football Talk",
+      "headline": "Andy Reid has 20 seasons with double-digit wins, ties Don Shula and Bill Belichick",
+      "published_at": "2026-12-28T01:30:31.000Z",
+      "observed_at": "2026-12-28T01:40:26.600Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "SF"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
