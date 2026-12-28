@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/free-agent-wr-tyreek-hill-suspended-for-rest-of-2026-season-for-violating-personal-conduct-policy",
-      "source_name": "NFL.com",
-      "headline": "Free agent WR Tyreek Hill suspended for rest of 2026 season for violating personal conduct policy",
-      "published_at": "2026-12-09T09:36:10.000Z",
-      "observed_at": "2026-12-09T21:50:26.058Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "suspension",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-jahmyr-gibbs-sidelined-isiah-pacheco-listed-as-full-participant",
-      "source_name": "Pro Football Talk",
-      "headline": "With Jahmyr Gibbs sidelined, Isiah Pacheco listed as full participant",
-      "published_at": "2026-12-09T21:35:26.000Z",
-      "observed_at": "2026-12-09T21:50:26.058Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-limited-in-wednesdays-practice-by-injuries-to-his-ankle-ribs",
       "source_name": "Pro Football Talk",
       "headline": "Joe Burrow limited in Wednesday's practice by injuries to his ankle, ribs",
@@ -42140,6 +42102,49 @@
       "detected_teams": [
         "LAC",
         "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-dt-milton-williams-i-dont-play-dirty-refs-were-trying-to-help-the-jets",
+      "source_name": "Pro Football Talk",
+      "headline": "Patriots DT Milton Williams: I don't play dirty, refs were trying to help the Jets",
+      "published_at": "2026-12-27T23:52:53.000Z",
+      "observed_at": "2026-12-28T00:00:33.060Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-on-fire-mike-chant-ive-got-to-keep-my-eye-on-the-target",
+      "source_name": "Pro Football Talk",
+      "headline": "Mike McCarthy on \"fire Mike!\" chant: \"I've got to keep my eye on the target\"",
+      "published_at": "2026-12-27T23:48:46.000Z",
+      "observed_at": "2026-12-28T00:00:33.060Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
