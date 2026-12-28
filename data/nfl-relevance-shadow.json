@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-10",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Latest league updates from Thursday, Dec. 10",
-      "published_at": "2026-12-10T07:37:36.000Z",
-      "observed_at": "2026-12-10T19:50:18.256Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-oc-matt-nagy-malik-nabers-needs-more-targets-has-to-handle-it-a-certain-way-too",
       "source_name": "Pro Football Talk",
       "headline": "Giants OC Matt Nagy: Malik Nabers needs more targets, has to handle it a certain way too",
@@ -42219,6 +42202,28 @@
       "detected_teams": [
         "CIN",
         "IND"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-late-jets-fake-punt-we-cant-complain-about-them-trying-to-win-the-game",
+      "source_name": "Pro Football Talk",
+      "headline": "Mike Vrabel on late Jets fake punt: We can't complain about them trying to win the game",
+      "published_at": "2026-12-28T17:05:50.000Z",
+      "observed_at": "2026-12-28T17:20:26.136Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
