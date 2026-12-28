@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-wr-collin-dixon-declares-for-draft",
-      "source_name": "Pro Football Talk",
-      "headline": "Illinois WR Collin Dixon declares for the 2027 draft",
-      "published_at": "2026-12-10T18:36:30.000Z",
-      "observed_at": "2026-12-10T18:40:20.270Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season",
       "source_name": "NFL.com",
       "headline": "NFL Week 14 picks: Upset and score predictions, matchup breakdowns for every game",
@@ -42231,6 +42212,27 @@
         "NYJ"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-fans-were-rooting-for-daniel-carlson-to-miss-field-goal",
+      "source_name": "Pro Football Talk",
+      "headline": "Dolphins fans were rooting for Daniel Carlson to miss field goal",
+      "published_at": "2026-12-28T16:09:54.000Z",
+      "observed_at": "2026-12-28T16:20:26.522Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
