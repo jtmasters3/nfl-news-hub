@@ -2,68 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-expands-underclassman-status-to-four-years-requires-early-entries-to-renounce-college-eligibility",
-      "source_name": "Pro Football Talk",
-      "headline": "NFL expands underclassman status to four years, requires early entries to renounce college eligibility",
-      "published_at": "2026-12-10T14:49:35.000Z",
-      "observed_at": "2026-12-10T15:00:30.557Z",
-      "decision": "reject",
-      "classification": "college_football",
-      "confidence": "medium",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [
-        "college_ncaa"
-      ],
-      "reason_codes": [
-        "college_marker_no_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-unveils-2026-club-winners-for-walter-payton-nfl-man-of-the-year-award-presented-by-nationwide",
-      "source_name": "NFL.com",
-      "headline": "NFL unveils 2026 club winners for Walter Payton NFL Man of the Year Award presented by Nationwide",
-      "published_at": "2026-12-10T03:00:00.000Z",
-      "observed_at": "2026-12-10T15:20:18.222Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-vikings-patriots-pistons-76ers-dec-10",
-      "source_name": "FOX Sports",
-      "headline": "How To Bet Today's Best Games: Vikings-Patriots, Pistons-76ers — Dec. 10",
-      "published_at": "2026-12-10T15:01:30.000Z",
-      "observed_at": "2026-12-10T15:20:18.222Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [
-        "league_nba"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/geno-smith-jeremiah-smith-cousins-heisman-quote-jets-ohio-state",
       "source_name": "FOX Sports",
       "headline": "Cousin! Jets QB Geno Smith Talks Relative Jeremiah Smith's Heisman-Worthy Year",
@@ -42218,6 +42156,72 @@
       "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/the-chicago-bears-are-legitimate-super-bowl-contenders-here-s-what-could-stand-in-their-way",
+      "source_name": "NFL.com",
+      "headline": "The Chicago Bears are legitimate Super Bowl contenders. Here's what could stand in their way",
+      "published_at": "2026-12-28T11:46:06.000Z",
+      "observed_at": "2026-12-28T14:10:33.062Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/how-can-the-washington-commanders-win-the-nfc-east-here-s-what-they-need-to-happen",
+      "source_name": "NFL.com",
+      "headline": "How can the Washington Commanders win the NFC East? Here's what they need to happen",
+      "published_at": "2026-12-28T11:16:05.000Z",
+      "observed_at": "2026-12-28T14:10:33.062Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/chiefs-true-contender-how-seahawks-transformed-sam-darnold",
+      "source_name": "FOX Sports",
+      "headline": "Are The Chiefs True Title Contenders? Inside Sam Darnold's Seahawks Revival",
+      "published_at": "2026-12-28T13:57:08.000Z",
+      "observed_at": "2026-12-28T14:10:33.062Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "SF",
+        "SEA"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
