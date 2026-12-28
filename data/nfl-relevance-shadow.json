@@ -2,93 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 14 picks: Upset and score predictions, matchup breakdowns for every game",
-      "published_at": "2026-12-10T06:35:45.000Z",
-      "observed_at": "2026-12-10T18:50:21.152Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "CIN",
-        "GB",
-        "KC",
-        "MIN",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-14-picks-best-bets-every-game-wills-wagers",
-      "source_name": "FOX Sports",
-      "headline": "2026-27 NFL Week 14 Picks: Best Bets For Every Game — Will's Wagers",
-      "published_at": "2026-12-10T18:33:35.000Z",
-      "observed_at": "2026-12-10T18:50:21.152Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikman-anticipates-calling-games-at-some-point",
-      "source_name": "Pro Football Talk",
-      "headline": "Troy Aikman anticipates calling games \"at some point\"",
-      "published_at": "2026-12-10T18:51:46.000Z",
-      "observed_at": "2026-12-10T19:00:28.767Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-add-p-matt-haack-to-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Seahawks add P Matt Haack to practice squad",
-      "published_at": "2026-12-10T19:05:17.000Z",
-      "observed_at": "2026-12-10T19:10:21.296Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-and-kent-state-university-museum-announce-groundbreaking-exhibition-nfl-looks-draft-day-to-gameday",
       "source_name": "NFL.com",
       "headline": "NFL and Kent State University Museum announce groundbreaking exhibition ‘NFL Looks: Draft Day to Gameday’",
@@ -42231,6 +42144,83 @@
       "confidence": "high",
       "detected_teams": [
         "MIA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50901107/browns-lose-dt-maliek-collins-torn-achilles",
+      "source_name": "ESPN",
+      "headline": "Source: Browns lose starting DT Collins to torn Achilles",
+      "published_at": "2026-12-28T15:41:00.000Z",
+      "observed_at": "2026-12-28T16:30:57.630Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/page/FFWaiverWirePickUp-50900727/fantasy-football-waivers-free-agent-pickups-nfl-week-17",
+      "source_name": "ESPN",
+      "headline": "Fantasy football free agents: Jordyn Tyson, Justice Hill lead the way for Week 17",
+      "published_at": "2026-12-28T16:16:05.000Z",
+      "observed_at": "2026-12-28T16:30:57.630Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "fantasy",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-17-rb-audric-estime-headlines-top-15-targets",
+      "source_name": "NFL.com",
+      "headline": "2026 NFL fantasy football waiver wire, Week 17: RB Audric Estimé headlines top 15 targets",
+      "published_at": "2026-12-28T04:22:42.000Z",
+      "observed_at": "2026-12-28T16:30:57.630Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "fantasy",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/todd-bowles-youd-have-to-ask-bucky-irving-why-he-said-he-wont-play-for-bucs-again",
+      "source_name": "Pro Football Talk",
+      "headline": "Todd Bowles: You'd have to ask Bucky Irving why he said he won't play for Bucs again",
+      "published_at": "2026-12-28T16:28:41.000Z",
+      "observed_at": "2026-12-28T16:30:57.630Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TB"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
