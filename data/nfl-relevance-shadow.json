@@ -2,48 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-oc-matt-nagy-malik-nabers-needs-more-targets-has-to-handle-it-a-certain-way-too",
-      "source_name": "Pro Football Talk",
-      "headline": "Giants OC Matt Nagy: Malik Nabers needs more targets, has to handle it a certain way too",
-      "published_at": "2026-12-10T19:54:55.000Z",
-      "observed_at": "2026-12-10T20:00:27.710Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-boye-mafe-leads-the-nfl-in-sacks-credits-dexter-lawrence-for-making-it-happen",
-      "source_name": "Pro Football Talk",
-      "headline": "Bengals' Boye Mafe leads the NFL in sacks, credits Dexter Lawrence for making it happen",
-      "published_at": "2026-12-10T19:48:06.000Z",
-      "observed_at": "2026-12-10T20:00:27.710Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50743259/dt-perrion-winfrey-suspended-nfl-least-one-year",
       "source_name": "ESPN",
       "headline": "Free agent DT Winfrey suspended by NFL for at least one year",
@@ -42228,6 +42186,45 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/uk-and-ireland-week-17-broadcast-games",
+      "source_name": "NFL.com",
+      "headline": "UK and Ireland Week 17 Broadcast Games",
+      "published_at": "2026-12-28T05:26:29.000Z",
+      "observed_at": "2026-12-28T17:30:29.928Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-to-waive-te-justin-joly-sign-te-tre-watson-to-53-man-roster",
+      "source_name": "Pro Football Talk",
+      "headline": "Dolphins to waive TE Justin Joly, sign TE Tre Watson to 53-man roster",
+      "published_at": "2026-12-28T17:23:42.000Z",
+      "observed_at": "2026-12-28T17:30:29.928Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIA"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
