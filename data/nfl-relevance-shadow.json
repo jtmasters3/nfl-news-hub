@@ -2,47 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/shedeur-sanders-browns-future-bills-frauds-packers-run-game",
-      "source_name": "FOX Sports",
-      "headline": "NFL Fact Or Fiction: QB Shedeur Sanders Is Browns’ Future? Bills Are Frauds?",
-      "published_at": "2026-12-09T22:05:57.000Z",
-      "observed_at": "2026-12-09T22:10:20.426Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/tyrique-stevenson-clears-waivers-making-him-a-free-agent",
-      "source_name": "Pro Football Talk",
-      "headline": "Tyrique Stevenson clears waivers, making him a free agent",
-      "published_at": "2026-12-09T21:59:49.000Z",
-      "observed_at": "2026-12-09T22:10:20.426Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-omar-cooper-fully-participates-in-jets-practice",
       "source_name": "Pro Football Talk",
       "headline": "WR Omar Cooper fully participates in Jets practice",
@@ -42142,6 +42101,49 @@
       "detected_teams": [
         "LV",
         "TEN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/down-the-drain-falcons-abandon-run-game-daniel-jones-struggles-in-another-loss",
+      "source_name": "NFL.com",
+      "headline": "'Down the drain': Falcons abandon run game, Daniel Jones struggles in another loss",
+      "published_at": "2026-12-28T12:16:04.000Z",
+      "observed_at": "2026-12-28T00:30:30.750Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chiefs-stifle-49ers-offense-in-20-9-home-win",
+      "source_name": "Pro Football Talk",
+      "headline": "Chiefs stifle 49ers offense in 20-9 home win",
+      "published_at": "2026-12-28T00:23:24.000Z",
+      "observed_at": "2026-12-28T00:30:30.750Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "SF"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
