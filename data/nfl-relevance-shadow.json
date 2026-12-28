@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50743564/russell-wilson-ciara-house-tour",
-      "source_name": "ESPN",
-      "headline": "Russell Wilson, Ciara give tour of their 18,000-square-foot home on 19 acres",
-      "published_at": "2026-12-10T20:30:08.000Z",
-      "observed_at": "2026-12-10T22:50:28.194Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/harold-fannin-mason-graham-return-to-practice-for-browns",
-      "source_name": "Pro Football Talk",
-      "headline": "Harold Fannin, Mason Graham return to practice for Browns",
-      "published_at": "2026-12-10T22:56:15.000Z",
-      "observed_at": "2026-12-10T23:00:28.132Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/wr-deebo-samuel-returns-to-practice-but-wr-mike-evans-remains-out",
       "source_name": "Pro Football Talk",
       "headline": "WR Deebo Samuel returns to practice, but WR Mike Evans remains out",
@@ -42251,6 +42213,48 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-put-ol-jordan-meredith-on-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Jets put OL Jordan Meredith on injured reserve",
+      "published_at": "2026-12-28T21:23:40.000Z",
+      "observed_at": "2026-12-28T21:30:27.867Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYJ"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-elevate-two-wideouts-with-amon-ra-st-brown-questionable-for-monday-nights-game",
+      "source_name": "Pro Football Talk",
+      "headline": "Lions elevate two wideouts with Amon-Ra St. Brown questionable for Monday night's game",
+      "published_at": "2026-12-28T21:16:26.000Z",
+      "observed_at": "2026-12-28T21:30:27.867Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
