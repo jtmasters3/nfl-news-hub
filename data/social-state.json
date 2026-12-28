@@ -1340061,7 +1340061,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-28T06:10:31.593Z",
-      "updated_at": "2026-12-28T06:10:31.598Z",
+      "updated_at": "2026-12-28T23:00:41.030Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1340210,6 +1340210,15 @@
         "message": null,
         "at": null,
         "retry_count": 0
+      },
+      "selection": {
+        "destination": "story",
+        "slot_id": "story:2026-12-28T18:00:00-05:00",
+        "selected_at": "2026-12-28T23:00:41.030Z",
+        "window_start": "2026-12-28T22:00:00.000Z",
+        "window_end": "2026-12-28T23:00:00.000Z",
+        "score": 4,
+        "reason": "final_fallback_recent_pool_importance_score_rank"
       }
     },
     "d574553f-a36f-4de2-aa47-8bce63e836e8": {
@@ -1345413,24 +1345422,30 @@
     },
     "4304c80a-d4ec-4806-8cfe-811939292b17": {
       "story_id": "4304c80a-d4ec-4806-8cfe-811939292b17",
-      "status": "new",
+      "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-28T17:41:17.183Z",
-      "updated_at": "2026-12-28T17:41:17.183Z",
+      "updated_at": "2026-12-28T23:00:49.432Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
         "instagram_story": true
       },
       "source_story": {
-        "post_headline": null,
-        "base_image_url": null,
-        "source_name": null,
-        "source_url": null,
-        "category": null,
-        "teams": [],
-        "players": [],
-        "description": null,
+        "post_headline": "MIKE VRABEL ON PATRIOTS' EFFORT AT JETS: \"WE PLAYED LIKE DOG SH-T\"",
+        "base_image_url": "https://static.www.nfl.com/image/upload/t_editorial_landscape_12_desktop/league/lknuylvlky2w85qqnegq",
+        "source_name": "NFL.com",
+        "source_url": "https://www.nfl.com/news/mike-vrabel-drake-maye-wont-practice-week-17-patriots",
+        "category": "live_game_state",
+        "teams": [
+          "New England Patriots",
+          "New York Jets"
+        ],
+        "players": [
+          "Drake Maye",
+          "Mike Vrabel"
+        ],
+        "description": "It turns out Drake Maye will not return to the practice field this week after all, according to Patriots coach Mike Vrabel.",
         "is_rumor": false
       },
       "artwork": {
@@ -1346775,7 +1346790,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-28T18:50:36.160Z",
-      "updated_at": "2026-12-28T21:00:31.787Z",
+      "updated_at": "2026-12-28T23:00:41.030Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1346925,11 +1346940,11 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "story",
-        "slot_id": "story:2026-12-28T16:00:00-05:00",
-        "selected_at": "2026-12-28T21:00:31.787Z",
-        "window_start": "2026-12-28T20:00:00.000Z",
-        "window_end": "2026-12-28T21:00:00.000Z",
+        "destination": "feed",
+        "slot_id": "feed:2026-12-28T18:00:00-05:00",
+        "selected_at": "2026-12-28T23:00:41.030Z",
+        "window_start": "2026-12-28T21:00:00.000Z",
+        "window_end": "2026-12-28T23:00:00.000Z",
         "score": 8,
         "reason": "fallback_recent_pool_importance_score_rank"
       }
@@ -1369862,6 +1369877,24 @@
       "status": "selected",
       "story_id": "d93134a1-5c06-4080-81bf-453881e7b9a0",
       "processed_at": "2026-12-28T22:00:37.297Z"
+    },
+    "feed:2026-12-28T18:00:00-05:00": {
+      "destination": "feed",
+      "slot_time": "2026-12-28T23:00:00.000Z",
+      "window_start": "2026-12-28T21:00:00.000Z",
+      "window_end": "2026-12-28T23:00:00.000Z",
+      "status": "selected",
+      "story_id": "18406f01-50f8-4784-b166-a66be301115f",
+      "processed_at": "2026-12-28T23:00:41.030Z"
+    },
+    "story:2026-12-28T18:00:00-05:00": {
+      "destination": "story",
+      "slot_time": "2026-12-28T23:00:00.000Z",
+      "window_start": "2026-12-28T22:00:00.000Z",
+      "window_end": "2026-12-28T23:00:00.000Z",
+      "status": "selected",
+      "story_id": "bb9253d6-c1c0-4377-a990-1911596e7b07",
+      "processed_at": "2026-12-28T23:00:41.030Z"
     }
   }
 }

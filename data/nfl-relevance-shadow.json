@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/tom-brady-coaches-not-analytics-should-accountable-game-decisions",
-      "source_name": "FOX Sports",
-      "headline": "Tom Brady: Coaches, Not Analytics, Should Be Accountable For Game Decisions",
-      "published_at": "2026-12-11T03:23:51.000Z",
-      "observed_at": "2026-12-11T03:30:30.229Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-te-gavin-bartholomew-ruled-out-with-knee-injury",
       "source_name": "Pro Football Talk",
       "headline": "Vikings TE Gavin Bartholomew ruled out with knee injury",
@@ -42247,6 +42230,28 @@
       "confidence": "high",
       "detected_teams": [
         "DAL"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-patriots-effort-at-jets-we-played-like-dog-sh-t",
+      "source_name": "Pro Football Talk",
+      "headline": "Mike Vrabel on Patriots' effort at Jets: \"We played like dog sh-t\"",
+      "published_at": "2026-12-28T22:51:49.000Z",
+      "observed_at": "2026-12-28T23:00:41.030Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NE",
+        "NYJ"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
