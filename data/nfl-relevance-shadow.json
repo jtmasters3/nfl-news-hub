@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/meet-the-rugby-coach-who-helps-myles-garrett-hit-even-harder",
-      "source_name": "NFL.com",
-      "headline": "Meet the rugby coach who helps Myles Garrett hit even harder",
-      "published_at": "2026-12-12T10:31:05.000Z",
-      "observed_at": "2026-12-12T17:50:18.416Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "coaching",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/an-nfl-qb-whispers-his-1-year-old-s-name-what-science-says-about-why-it-helps",
       "source_name": "NFL.com",
       "headline": "An NFL QB whispers his 1-year-old's name. What science says about why it helps",
@@ -42240,6 +42223,29 @@
         "GB"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/herd-hierarchy-buffalo-surges-49ers-lose-no-1-spot-rams-fall-out",
+      "source_name": "FOX Sports",
+      "headline": "Herd Hierarchy: Chiefs And Bengals Surge Into Top 10 As 49ers Lose No. 1 Spot",
+      "published_at": "2026-12-29T23:22:44.000Z",
+      "observed_at": "2026-12-29T23:40:28.161Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN",
+        "KC",
+        "SF"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
