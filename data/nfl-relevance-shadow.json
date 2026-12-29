@@ -2,113 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/riq-woolen-dallas-goedert-ruled-out-for-eagles",
-      "source_name": "Pro Football Talk",
-      "headline": "Riq Woolen, Dallas Goedert ruled out for Eagles",
-      "published_at": "2026-12-11T20:51:51.000Z",
-      "observed_at": "2026-12-11T21:00:36.741Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DAL",
-        "IND",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/lions-sam-laporta-extension-details-contract-tight-end-contracts",
-      "source_name": "FOX Sports",
-      "headline": "Lions Reportedly Extend Sam LaPorta On $76M Deal; Where Does He Rank Among TEs?",
-      "published_at": "2026-12-11T21:10:06.000Z",
-      "observed_at": "2026-12-11T21:10:18.084Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-raise-ticket-prices-for-fifth-straight-season",
-      "source_name": "Pro Football Talk",
-      "headline": "Commanders raise season ticket prices for fifth straight season",
-      "published_at": "2026-12-11T21:06:29.000Z",
-      "observed_at": "2026-12-11T21:20:27.587Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-officially-questionable-for-week-14-vs-titans",
-      "source_name": "Pro Football Talk",
-      "headline": "Jahmyr Gibbs officially questionable for Week 14 vs. Titans",
-      "published_at": "2026-12-11T21:05:37.000Z",
-      "observed_at": "2026-12-11T21:20:27.587Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/texans-wr-tank-dell-is-questionable-de-danielle-hunter-is-set-to-return",
-      "source_name": "Pro Football Talk",
-      "headline": "Texans WR Tank Dell is questionable; DE Danielle Hunter is set to return",
-      "published_at": "2026-12-11T21:24:52.000Z",
-      "observed_at": "2026-12-11T21:30:23.100Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-put-db-josh-blackwell-on-injured-reserve",
       "source_name": "Pro Football Talk",
       "headline": "Bears put DB Josh Blackwell on injured reserve",
@@ -42255,6 +42148,107 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50910655/roethlisberger-gronkowski-hall-fame-finalists",
+      "source_name": "ESPN",
+      "headline": "First-timers Big Ben, AD, Gronk, Sherman among 13 up for '27 HOF class",
+      "published_at": "2026-12-29T17:48:34.000Z",
+      "observed_at": "2026-12-29T18:20:37.343Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50910974/lions-safety-branch-doing-good-collision-vs-giants",
+      "source_name": "ESPN",
+      "headline": "Lions' Branch 'doing good' after exiting win over Giants with concussion, back injury",
+      "published_at": "2026-12-29T17:48:34.000Z",
+      "observed_at": "2026-12-29T18:20:37.343Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/xavier-worthy-wont-practice-on-tuesday-with-shoulder-injury",
+      "source_name": "Pro Football Talk",
+      "headline": "Xavier Worthy won't practice on Tuesday with shoulder injury",
+      "published_at": "2026-12-29T18:18:52.000Z",
+      "observed_at": "2026-12-29T18:20:37.343Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-on-justin-reids-return-to-chiefs-hell-get-back-fast",
+      "source_name": "Pro Football Talk",
+      "headline": "Andy Reid on Justin Reid's return to Chiefs: He'll get back fast",
+      "published_at": "2026-12-29T18:18:51.000Z",
+      "observed_at": "2026-12-29T18:20:37.343Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "NO"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_released_by",
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-nfl-has-a-potential-week-18-mess-and-it-could-become-a-regular-occurrence",
+      "source_name": "Pro Football Talk",
+      "headline": "The NFL has a potential Week 18 mess, and it could become a regular occurrence",
+      "published_at": "2026-12-29T18:14:09.000Z",
+      "observed_at": "2026-12-29T18:20:37.343Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
