@@ -2,70 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/tommy-devito-s-magic-runs-out-as-patriots-playoff-chances-fall-below-50-percent",
-      "source_name": "NFL.com",
-      "headline": "Tommy DeVito's magic runs out as Patriots' playoff chances fall below 50 percent",
-      "published_at": "2026-12-11T10:16:06.000Z",
-      "observed_at": "2026-12-11T14:50:23.437Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bobby-wagner-to-sign-to-lions-53-man-roster-play-against-titans",
-      "source_name": "Pro Football Talk",
-      "headline": "Bobby Wagner to join Lions 53-man roster, play against Titans",
-      "published_at": "2026-12-11T14:42:10.000Z",
-      "observed_at": "2026-12-11T14:50:23.437Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/why-hasn-t-nick-sirianni-s-coaching-tree-matched-the-eagles-success",
-      "source_name": "NFL.com",
-      "headline": "Why hasn't Nick Sirianni's coaching tree matched the Eagles' success?",
-      "published_at": "2026-12-11T11:16:06.000Z",
-      "observed_at": "2026-12-11T15:00:30.880Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PHI"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/finally-healthy-packers-wr-christian-watson-is-playing-and-leading-like-an-all-pro",
       "source_name": "NFL.com",
       "headline": "Finally healthy, Packers WR Christian Watson is playing -- and leading -- like an All-Pro",
@@ -42254,6 +42190,68 @@
         "SF"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/new-york-giants-vs-detroit-lions-nfl-takeaways-december-28-2026",
+      "source_name": "FOX Sports",
+      "headline": "Giants Make The Lions Sweat: 3 Takeaways From Detroit's Win Over New York",
+      "published_at": "2026-12-29T04:29:56.000Z",
+      "observed_at": "2026-12-29T04:40:28.519Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG",
+        "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17",
+      "source_name": "FOX Sports",
+      "headline": "2026 NFL Power Rankings Week 17: The Best Thing To Happen To Every Team This Year",
+      "published_at": "2026-12-29T04:23:12.000Z",
+      "observed_at": "2026-12-29T04:40:28.519Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-hold-on-to-defeat-giants-17-10",
+      "source_name": "Pro Football Talk",
+      "headline": "Monday Night Football: Lions hold on to defeat Giants 17-10",
+      "published_at": "2026-12-29T04:34:01.000Z",
+      "observed_at": "2026-12-29T04:40:28.519Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
