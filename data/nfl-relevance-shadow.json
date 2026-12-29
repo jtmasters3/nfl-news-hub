@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/art-rooney-ii-has-no-plan-to-retire-in-the-near-future",
-      "source_name": "Pro Football Talk",
-      "headline": "Art Rooney II has no plan to retire \"in the near future\"",
-      "published_at": "2026-12-12T15:31:49.000Z",
-      "observed_at": "2026-12-12T15:40:18.745Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "retirement",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-will-not-elevate-brandon-aiyuk-for-sundays-game",
-      "source_name": "Pro Football Talk",
-      "headline": "Commanders will not elevate Brandon Aiyuk for Sunday's game",
-      "published_at": "2026-12-12T15:43:01.000Z",
-      "observed_at": "2026-12-12T15:50:19.704Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50744251/super-bowl-losses-vikings-bengals-bills-falcons-panthers",
       "source_name": "ESPN",
       "headline": "ESPN survey: How fans handle multiple Super Bowl losses through heartbreak, humor",
@@ -42239,6 +42201,45 @@
       "detected_teams": [
         "CHI",
         "GB"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-17-can-impact-afc-nfc-playoff-pictures",
+      "source_name": "NFL.com",
+      "headline": "NFL postseason probabilities: How Week 17 can impact AFC, NFC playoff pictures",
+      "published_at": "2026-12-29T09:57:36.000Z",
+      "observed_at": "2026-12-29T22:10:26.286Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-hamilton-ronnie-stanley-marlon-humphrey-listed-as-dnps-on-tuesday",
+      "source_name": "Pro Football Talk",
+      "headline": "Kyle Hamilton, Ronnie Stanley, Marlon Humphrey listed as DNPs on Tuesday",
+      "published_at": "2026-12-29T22:04:07.000Z",
+      "observed_at": "2026-12-29T22:10:26.286Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "CIN"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
