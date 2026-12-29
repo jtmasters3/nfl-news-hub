@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/an-nfl-qb-whispers-his-1-year-old-s-name-what-science-says-about-why-it-helps",
-      "source_name": "NFL.com",
-      "headline": "An NFL QB whispers his 1-year-old's name. What science says about why it helps",
-      "published_at": "2026-12-12T07:46:06.000Z",
-      "observed_at": "2026-12-12T17:50:18.416Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-to-waive-lb-a-j-epenesa",
       "source_name": "Pro Football Talk",
       "headline": "Eagles to waive LB A.J. Epenesa",
@@ -42246,6 +42229,27 @@
         "SF"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-place-dl-teair-tart-on-ir",
+      "source_name": "Pro Football Talk",
+      "headline": "Chargers place DL Teair Tart on IR",
+      "published_at": "2026-12-29T23:41:40.000Z",
+      "observed_at": "2026-12-29T23:50:42.869Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
