@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/sorteo-chaqueta-del-nfl-madrid-game-y-gorra-de-tu-equipo",
-      "source_name": "NFL.com",
-      "headline": "Sorteo chaqueta del NFL Madrid Game y gorra de tu equipo",
-      "published_at": "2026-12-11T04:26:15.000Z",
-      "observed_at": "2026-12-11T16:30:26.505Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11",
       "source_name": "NFL.com",
       "headline": "NFL news roundup: Latest league updates from Friday, Dec. 11",
@@ -42258,6 +42241,28 @@
         "NYG"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-isaac-teslaa-was-inactive-for-violating-team-rules",
+      "source_name": "Pro Football Talk",
+      "headline": "Lions WR Isaac TeSlaa was inactive for violating team rules",
+      "published_at": "2026-12-29T12:52:22.000Z",
+      "observed_at": "2026-12-29T13:00:35.348Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
