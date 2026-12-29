@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/vikings-patriots-defense-tommy-devito-offensive-hall-of-fame",
-      "source_name": "NFL.com",
-      "headline": "How Vikings bamboozled Tommy DeVito, played 'Thursday football' in win over Patriots",
-      "published_at": "2026-12-11T01:24:29.000Z",
-      "observed_at": "2026-12-11T13:30:24.792Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/awards-invite-more-scrutiny-as-an-all-big-ten-voter-reportedly-snubbed-jeremiah-smith",
       "source_name": "Pro Football Talk",
       "headline": "Awards invite more scrutiny as an All-Big Ten voter reportedly snubbed Jeremiah Smith",
@@ -42262,6 +42240,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jesse-minter-confirms-lamar-jackson-will-not-return-this-season",
+      "source_name": "Pro Football Talk",
+      "headline": "Jesse Minter confirms Lamar Jackson will not return this season",
+      "published_at": "2026-12-29T02:29:38.000Z",
+      "observed_at": "2026-12-29T02:40:24.007Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "live_game_state",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
