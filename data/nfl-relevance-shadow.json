@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/immaturity-doomed-j-j-mccarthy-in-minnesota",
-      "source_name": "Pro Football Talk",
-      "headline": "Immaturity doomed J.J. McCarthy in Minnesota",
-      "published_at": "2026-12-11T15:03:12.000Z",
-      "observed_at": "2026-12-11T15:10:26.247Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/the-mendoza-bowers-partnership-will-be-on-full-display-for-the-raiders-here-s-what-to-expect",
       "source_name": "NFL.com",
       "headline": "The Mendoza-Bowers partnership will be on full display for the Raiders. Here's what to expect",
@@ -42255,6 +42234,29 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/giants-qb-j-j-mccarthy-exits-late-in-monday-night-loss-to-lions-with-unspecified-hand-injury",
+      "source_name": "NFL.com",
+      "headline": "Giants QB J.J. McCarthy exits late in Monday night loss to Lions with unspecified hand injury",
+      "published_at": "2026-12-29T05:08:56.000Z",
+      "observed_at": "2026-12-29T05:20:25.338Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG",
+        "NYJ"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
