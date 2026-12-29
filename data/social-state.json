@@ -1344968,7 +1344968,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-28T16:50:56.685Z",
-      "updated_at": "2026-12-29T03:10:54.457Z",
+      "updated_at": "2026-12-29T15:00:37.857Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1345121,11 +1345121,11 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "feed",
-        "slot_id": "feed:2026-12-28T20:00:00-05:00",
-        "selected_at": "2026-12-29T01:00:37.813Z",
-        "window_start": "2026-12-28T23:00:00.000Z",
-        "window_end": "2026-12-29T01:00:00.000Z",
+        "destination": "story",
+        "slot_id": "story:2026-12-29T10:00:00-05:00",
+        "selected_at": "2026-12-29T15:00:37.857Z",
+        "window_start": "2026-12-29T14:00:00.000Z",
+        "window_end": "2026-12-29T15:00:00.000Z",
         "score": 10,
         "reason": "final_fallback_recent_pool_importance_score_rank"
       }
@@ -1351040,24 +1351040,28 @@
     },
     "e8e7c8d6-1b54-4677-b7b1-ebde52fe721f": {
       "story_id": "e8e7c8d6-1b54-4677-b7b1-ebde52fe721f",
-      "status": "new",
+      "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-29T03:10:54.439Z",
-      "updated_at": "2026-12-29T03:10:54.439Z",
+      "updated_at": "2026-12-29T15:00:45.735Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
         "instagram_story": true
       },
       "source_story": {
-        "post_headline": null,
-        "base_image_url": null,
-        "source_name": null,
-        "source_url": null,
-        "category": null,
-        "teams": [],
-        "players": [],
-        "description": null,
+        "post_headline": "RAVENS' HENRY, 32, 'NOT TRIPPING' OVER AGE",
+        "base_image_url": "https://nbcsports.brightspotcdn.com/dims4/default/e69ec08/2147483647/strip/true/crop/6210x3493+0+0/resize/1440x810!/quality/90/?url=https%3A%2F%2Fnbc-sports-production-nbc-sports.s3.us-east-1.amazonaws.com%2Fbrightspot%2F4b%2F93%2F19140c764a808fb90a99e8494d40%2F2312112834.jpg",
+        "source_name": "Pro Football Talk",
+        "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/derrick-henry-i-just-havent-been-good-enough-this-year",
+        "category": "league_news",
+        "teams": [
+          "Baltimore Ravens"
+        ],
+        "players": [
+          "Derrick Henry"
+        ],
+        "description": "Baltimore Ravens running back Derrick Henry confidently pushed back against questions that he's declining at the age of 32.",
         "is_rumor": false
       },
       "artwork": {
@@ -1354685,7 +1354689,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-29T14:41:00.090Z",
-      "updated_at": "2026-12-29T14:41:00.105Z",
+      "updated_at": "2026-12-29T15:00:37.857Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1354834,6 +1354838,15 @@
         "message": null,
         "at": null,
         "retry_count": 0
+      },
+      "selection": {
+        "destination": "feed",
+        "slot_id": "feed:2026-12-29T10:00:00-05:00",
+        "selected_at": "2026-12-29T15:00:37.857Z",
+        "window_start": "2026-12-29T13:00:00.000Z",
+        "window_end": "2026-12-29T15:00:00.000Z",
+        "score": 4,
+        "reason": "importance_score_rank"
       }
     }
   },
@@ -1374665,6 +1374678,24 @@
       "status": "selected",
       "story_id": "c90c24c3-1906-4797-ae12-8545ed2059dc",
       "processed_at": "2026-12-29T14:00:34.926Z"
+    },
+    "feed:2026-12-29T10:00:00-05:00": {
+      "destination": "feed",
+      "slot_time": "2026-12-29T15:00:00.000Z",
+      "window_start": "2026-12-29T13:00:00.000Z",
+      "window_end": "2026-12-29T15:00:00.000Z",
+      "status": "selected",
+      "story_id": "825f4600-6f11-40ad-81e0-005a834bc22f",
+      "processed_at": "2026-12-29T15:00:37.857Z"
+    },
+    "story:2026-12-29T10:00:00-05:00": {
+      "destination": "story",
+      "slot_time": "2026-12-29T15:00:00.000Z",
+      "window_start": "2026-12-29T14:00:00.000Z",
+      "window_end": "2026-12-29T15:00:00.000Z",
+      "status": "selected",
+      "story_id": "d93134a1-5c06-4080-81bf-453881e7b9a0",
+      "processed_at": "2026-12-29T15:00:37.857Z"
     }
   }
 }
