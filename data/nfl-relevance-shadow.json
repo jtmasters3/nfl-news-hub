@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-players-detected-a-run-pass-tell-in-the-vikings-offense",
-      "source_name": "Pro Football Talk",
-      "headline": "Patriots players detected a run-pass tell in the Vikings' offense",
-      "published_at": "2026-12-11T15:35:04.000Z",
-      "observed_at": "2026-12-11T15:40:24.238Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-patricia-resigns-as-ohio-states-defensive-coordinator",
-      "source_name": "Pro Football Talk",
-      "headline": "Matt Patricia resigns as Ohio State's defensive coordinator",
-      "published_at": "2026-12-11T15:39:08.000Z",
-      "observed_at": "2026-12-11T15:50:23.505Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/andy-reid-goes-for-first-career-win-in-cincinnati-the-only-team-he-hasnt-beaten-on-the-road",
       "source_name": "Pro Football Talk",
       "headline": "Andy Reid goes for first career win in Cincinnati, the only team he hasn't beaten on the road",
@@ -42249,6 +42210,50 @@
       "detected_teams": [
         "CHI",
         "DET"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+      "source_name": "ESPN",
+      "headline": "Giants' McCarthy injures throwing thumb in loss, set for more tests",
+      "published_at": "2026-12-29T07:54:27.000Z",
+      "observed_at": "2026-12-29T09:10:39.457Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50907528/amon-ra-st-brown-plays-broken-rib-104-receiving-yards-lions-win-vs-giants",
+      "source_name": "ESPN",
+      "headline": "'He just does not quit': St. Brown delivers in Lions' win despite broken rib",
+      "published_at": "2026-12-29T07:54:27.000Z",
+      "observed_at": "2026-12-29T09:10:39.457Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
