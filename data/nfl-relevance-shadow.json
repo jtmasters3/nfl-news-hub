@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-friday-dec-11",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Latest league updates from Friday, Dec. 11",
-      "published_at": "2026-12-11T04:31:24.000Z",
-      "observed_at": "2026-12-11T16:40:22.916Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-jake-moody-agree-to-two-year-extension",
       "source_name": "Pro Football Talk",
       "headline": "Falcons, Jake Moody agree to two-year extension",
@@ -42263,6 +42246,27 @@
         "NYG"
       ],
       "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-lb-josiah-trotter-tore-his-acl-days-after-his-brother-suffered-same-injury",
+      "source_name": "Pro Football Talk",
+      "headline": "Buccaneers LB Josiah Trotter tore his ACL days after his brother suffered same injury",
+      "published_at": "2026-12-29T12:59:10.000Z",
+      "observed_at": "2026-12-29T13:12:26.837Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TB"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
