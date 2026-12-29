@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50754455/texans-blake-fisher-using-assault-accusation-learning-experience",
-      "source_name": "ESPN",
-      "headline": "Texans' Fisher using assault accusation as 'learning experience'",
-      "published_at": "2026-12-11T20:38:56.000Z",
-      "observed_at": "2026-12-11T21:00:36.741Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/john-harbaugh-unconcerned-about-kayvon-thibodeauxs-tiff-with-boomer-esiason",
       "source_name": "Pro Football Talk",
       "headline": "John Harbaugh unconcerned about Kayvon Thibodeaux's tiff with Boomer Esiason",
@@ -42253,6 +42232,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-brian-branch-did-not-suffer-major-injury-dealing-with-back-soreness",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Brian Branch did not suffer major injury, dealing with back soreness",
+      "published_at": "2026-12-29T17:42:58.000Z",
+      "observed_at": "2026-12-29T17:50:26.388Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
