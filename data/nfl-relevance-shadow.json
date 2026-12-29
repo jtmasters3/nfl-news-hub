@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-downgrade-starting-cornerback-josh-wallace-to-doubtful-vs-49ers",
-      "source_name": "Pro Football Talk",
-      "headline": "Rams downgrade starting cornerback Josh Wallace to doubtful vs. 49ers",
-      "published_at": "2026-12-12T09:02:00.000Z",
-      "observed_at": "2026-12-12T09:10:20.155Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-practicing-with-crowd-noise-and-silent-counts-with-bears-fans-invading-miami",
-      "source_name": "Pro Football Talk",
-      "headline": "Dolphins practicing with crowd noise and silent counts with Bears fans invading Miami",
-      "published_at": "2026-12-12T10:06:53.000Z",
-      "observed_at": "2026-12-12T10:20:18.345Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/charlie-weis-jr-leaves-lsu-to-become-alabamas-offensive-coordinator",
       "source_name": "Pro Football Talk",
       "headline": "Charlie Weis Jr. leaves LSU to become Alabama's offensive coordinator",
@@ -42236,6 +42192,44 @@
       "confidence": "high",
       "detected_teams": [
         "BAL"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-injury-updates-latest-league-news-from-tuesday-dec-29",
+      "source_name": "NFL.com",
+      "headline": "NFL injury updates, latest league news from Tuesday, Dec. 29",
+      "published_at": "2026-12-29T09:05:02.000Z",
+      "observed_at": "2026-12-29T21:20:27.066Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-sign-ol-michael-jordan-place-lb-dennis-gardeck-on-ir",
+      "source_name": "Pro Football Talk",
+      "headline": "Jaguars sign OL Michael Jordan, place LB Dennis Gardeck on IR",
+      "published_at": "2026-12-29T21:10:21.000Z",
+      "observed_at": "2026-12-29T21:20:27.066Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX"
       ],
       "detected_category": "injury",
       "nfl_evidence": [
