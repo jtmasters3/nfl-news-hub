@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/netflix-lands-2030-2034-world-cup-for-3-5-billion",
-      "source_name": "Pro Football Talk",
-      "headline": "Netflix lands 2030, 2034 World Cup for $3.5 billion",
-      "published_at": "2026-12-11T19:10:52.000Z",
-      "observed_at": "2026-12-11T19:20:19.019Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/has-chiefs-duo-earned-nickname-status-their-biggest-test-comes-sunday",
-      "source_name": "NFL.com",
-      "headline": "Has Chiefs duo earned nickname status? Their biggest test comes Sunday",
-      "published_at": "2026-12-11T12:46:05.000Z",
-      "observed_at": "2026-12-11T19:30:22.316Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-list-dandre-swift-as-questionable-to-face-dolphins",
       "source_name": "Pro Football Talk",
       "headline": "Bears list D'Andre Swift as questionable to face Dolphins",
@@ -42249,6 +42211,48 @@
       "detected_teams": [
         "DAL",
         "NYG"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/the-vikings-are-the-worst-wr-screen-team-in-years-why-are-they-so-committed-to-it",
+      "source_name": "NFL.com",
+      "headline": "The Vikings are the worst WR screen team in years. Why are they so committed to it?",
+      "published_at": "2026-12-29T11:46:05.000Z",
+      "observed_at": "2026-12-29T16:10:23.543Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/how-will-the-steelers-handle-their-mike-mccarthy-problem",
+      "source_name": "Pro Football Talk",
+      "headline": "How will the Steelers handle their Mike McCarthy problem?",
+      "published_at": "2026-12-29T15:59:31.000Z",
+      "observed_at": "2026-12-29T16:10:23.543Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
       ],
       "detected_category": "coaching",
       "nfl_evidence": [
