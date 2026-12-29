@@ -2,70 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/finally-healthy-packers-wr-christian-watson-is-playing-and-leading-like-an-all-pro",
-      "source_name": "NFL.com",
-      "headline": "Finally healthy, Packers WR Christian Watson is playing -- and leading -- like an All-Pro",
-      "published_at": "2026-12-11T11:46:05.000Z",
-      "observed_at": "2026-12-11T15:10:26.247Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/bengals-chiefs-showdown-3-factors-that-will-determine-who-takes-key-afc-matchup",
-      "source_name": "NFL.com",
-      "headline": "Bengals-Chiefs showdown: 3 factors that will determine who takes key AFC matchup",
-      "published_at": "2026-12-11T11:31:06.000Z",
-      "observed_at": "2026-12-11T15:10:26.247Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/liam-coen-j-k-dobbins-has-a-fresh-start-new-opportunity",
-      "source_name": "Pro Football Talk",
-      "headline": "Liam Coen: J.K. Dobbins has a fresh start, new opportunity",
-      "published_at": "2026-12-11T15:03:13.000Z",
-      "observed_at": "2026-12-11T15:10:26.247Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/immaturity-doomed-j-j-mccarthy-in-minnesota",
       "source_name": "Pro Football Talk",
       "headline": "Immaturity doomed J.J. McCarthy in Minnesota",
@@ -42258,6 +42194,67 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants",
+      "source_name": "ESPN",
+      "headline": "Lions hold off the Giants, as Detroit's defense fuels a fourth straight win",
+      "published_at": "2026-12-29T04:41:35.000Z",
+      "observed_at": "2026-12-29T05:00:50.893Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50906457/lions-safety-brian-branch-exits-concussion-back-injury",
+      "source_name": "ESPN",
+      "headline": "Lions safety Branch exits with concussion, back injury",
+      "published_at": "2026-12-29T04:02:39.000Z",
+      "observed_at": "2026-12-29T05:00:50.893Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/before-saturdays-game-at-indy-joe-burrow-was-trapped-under-the-flag",
+      "source_name": "Pro Football Talk",
+      "headline": "Before Saturday's game at Indy, Joe Burrow was trapped under the flag",
+      "published_at": "2026-12-29T04:48:22.000Z",
+      "observed_at": "2026-12-29T05:00:50.893Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
