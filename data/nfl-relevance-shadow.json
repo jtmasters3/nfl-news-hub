@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-week-14-inactives-players-ruled-out-sunday-2026-season",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 14 inactives: Players ruled out for Sunday's 13 games",
-      "published_at": "2026-12-13T04:45:03.000Z",
-      "observed_at": "2026-12-13T16:50:18.357Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-is-officially-inactive-against-the-titans",
-      "source_name": "Pro Football Talk",
-      "headline": "Jahmyr Gibbs is officially inactive against the Titans",
-      "published_at": "2026-12-13T16:34:39.000Z",
-      "observed_at": "2026-12-13T16:50:18.357Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "TEN"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kahlil-benson-a-healthy-scratch-for-chiefs-after-starting-first-12-games",
       "source_name": "Pro Football Talk",
       "headline": "Kahlil Benson a healthy scratch for Chiefs after starting first 12 games",
@@ -42254,6 +42216,49 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/bears-coach-ben-johnson-thinks-the-nfl-will-do-whats-right-with-monangai-sidelined-by-knee-injury",
+      "source_name": "FOX Sports",
+      "headline": "Ben Johnson 'Not Happy' With After-The-Whistle Tackle That Sidelined Kyle Monangai",
+      "published_at": "2026-12-30T18:38:48.000Z",
+      "observed_at": "2026-12-30T18:40:31.632Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-aaron-rodgers-is-in-the-conversation-for-the-giants",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Aaron Rodgers is \"in the conversation\" for the Giants",
+      "published_at": "2026-12-30T18:27:26.000Z",
+      "observed_at": "2026-12-30T18:40:31.632Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
