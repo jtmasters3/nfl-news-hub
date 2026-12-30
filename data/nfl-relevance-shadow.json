@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/2026-nfl-season-week-14-what-we-learned-from-sunday-s-games",
-      "source_name": "NFL.com",
-      "headline": "2026 NFL season, Week 14: What We Learned from Sunday's games",
-      "published_at": "2026-12-13T09:44:29.000Z",
-      "observed_at": "2026-12-13T21:50:19.695Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-bad-beat-patrick-mahomes-late-fumble-dooms-under-bettors",
-      "source_name": "FOX Sports",
-      "headline": "Bad Beat In Chiefs At Bengals: Patrick Mahomes' Late Fumble Dooms Under Bettors",
-      "published_at": "2026-12-13T21:47:05.000Z",
-      "observed_at": "2026-12-13T21:50:19.695Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-block-punt-take-7-0-lead-on-giants",
       "source_name": "Pro Football Talk",
       "headline": "Seahawks block punt, take 7-0 lead on Giants",
@@ -42212,6 +42173,51 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-did-not-practice-wednesday",
+      "source_name": "Pro Football Talk",
+      "headline": "Mike Evans, Deebo Samuel did not practice Wednesday",
+      "published_at": "2026-12-30T23:18:36.000Z",
+      "observed_at": "2026-12-30T23:20:26.866Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-sign-cb-jalen-davis-to-active-roster-from-the-practice-squad",
+      "source_name": "Pro Football Talk",
+      "headline": "Bengals sign CB Jalen Davis to active roster from the practice squad",
+      "published_at": "2026-12-30T23:15:53.000Z",
+      "observed_at": "2026-12-30T23:20:26.866Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
