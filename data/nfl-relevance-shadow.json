@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-bears-vs-dolphins-tv-channel-live-stream-time-dec-13-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Bears vs. Dolphins: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-13T13:02:09.000Z",
-      "observed_at": "2026-12-13T13:30:19.429Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "MIA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-broncos-vs-jets-tv-channel-live-stream-time-dec-13-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Broncos vs. Jets: TV Channel, Live Stream, Time",
@@ -42267,6 +42245,28 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/if-vikings-and-packers-win-this-week-nfc-north-has-the-best-record-of-any-division-ever",
+      "source_name": "Pro Football Talk",
+      "headline": "If Vikings and Packers win this week, NFC North has the best record of any division ever",
+      "published_at": "2026-12-30T16:09:48.000Z",
+      "observed_at": "2026-12-30T16:20:25.025Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "GB",
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
