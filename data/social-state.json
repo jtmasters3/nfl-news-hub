@@ -1351959,7 +1351959,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-29T04:30:41.073Z",
-      "updated_at": "2026-12-29T13:00:35.348Z",
+      "updated_at": "2026-12-30T01:00:34.366Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1352105,13 +1352105,13 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "feed",
-        "slot_id": "feed:2026-12-29T08:00:00-05:00",
-        "selected_at": "2026-12-29T13:00:35.348Z",
-        "window_start": "2026-12-29T03:00:00.000Z",
-        "window_end": "2026-12-29T13:00:00.000Z",
+        "destination": "story",
+        "slot_id": "story:2026-12-29T20:00:00-05:00",
+        "selected_at": "2026-12-30T01:00:34.366Z",
+        "window_start": "2026-12-30T00:00:00.000Z",
+        "window_end": "2026-12-30T01:00:00.000Z",
         "score": 4,
-        "reason": "importance_score_rank"
+        "reason": "final_fallback_recent_pool_importance_score_rank"
       }
     },
     "7748e4c5-6dd1-4c0d-a3c7-2d8998c656c3": {
@@ -1362009,7 +1362009,7 @@
       "status": "queued",
       "merged_into": null,
       "created_at": "2026-12-29T23:00:43.177Z",
-      "updated_at": "2026-12-30T00:00:56.615Z",
+      "updated_at": "2026-12-30T01:00:34.366Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1362160,11 +1362160,11 @@
         "retry_count": 0
       },
       "selection": {
-        "destination": "story",
-        "slot_id": "story:2026-12-29T19:00:00-05:00",
-        "selected_at": "2026-12-30T00:00:56.615Z",
+        "destination": "feed",
+        "slot_id": "feed:2026-12-29T20:00:00-05:00",
+        "selected_at": "2026-12-30T01:00:34.366Z",
         "window_start": "2026-12-29T23:00:00.000Z",
-        "window_end": "2026-12-30T00:00:00.000Z",
+        "window_end": "2026-12-30T01:00:00.000Z",
         "score": 4,
         "reason": "fallback_recent_pool_importance_score_rank"
       }
@@ -1363232,6 +1363232,157 @@
       "merged_into": null,
       "created_at": "2026-12-30T00:50:41.849Z",
       "updated_at": "2026-12-30T00:50:41.849Z",
+      "content_package_version": 2,
+      "publishing_preferences": {
+        "instagram_feed": true,
+        "instagram_story": true
+      },
+      "source_story": {
+        "post_headline": null,
+        "base_image_url": null,
+        "source_name": null,
+        "source_url": null,
+        "category": null,
+        "teams": [],
+        "players": [],
+        "description": null,
+        "is_rumor": false
+      },
+      "artwork": {
+        "status": "not_created",
+        "image_url": null,
+        "created_at": null,
+        "provider": null
+      },
+      "validation": {
+        "status": "not_run",
+        "passed": null,
+        "issues": []
+      },
+      "story_artwork": {
+        "status": "not_created",
+        "image_url": null,
+        "storage_key": null,
+        "width": null,
+        "height": null,
+        "mime_type": null,
+        "size_bytes": null,
+        "provider": null,
+        "created_at": null,
+        "claim": {
+          "claim_id": null,
+          "processor_id": null,
+          "claimed_at": null,
+          "claim_expires_at": null
+        },
+        "validation": {
+          "status": "not_run",
+          "passed": null,
+          "issues": []
+        }
+      },
+      "approval": {
+        "status": "pending",
+        "decided_at": null,
+        "approved_at": null,
+        "rejected_at": null,
+        "rejection_reason": null,
+        "actor": null,
+        "request_id": null,
+        "decision_source": null
+      },
+      "caption": {
+        "status": "not_created",
+        "text": null,
+        "last_candidate_text": null,
+        "hashtags": [],
+        "attribution_line": null,
+        "source_url": null,
+        "provider": null,
+        "claim": {
+          "claim_id": null,
+          "processor_id": null,
+          "claimed_at": null,
+          "claim_expires_at": null
+        },
+        "claim_attempt_count": 0,
+        "created_at": null
+      },
+      "publishing": {
+        "status": "not_posted",
+        "claim": {
+          "claim_id": null,
+          "processor_id": null,
+          "claimed_at": null,
+          "claim_expires_at": null,
+          "retry_count": 0
+        },
+        "instagram": {
+          "feed": {
+            "status": "not_posted",
+            "provider": null,
+            "storage_key": null,
+            "jpeg_url": null,
+            "caption_used": null,
+            "container_id": null,
+            "container_created_at": null,
+            "publish_attempted_at": null,
+            "media_id": null,
+            "permalink": null,
+            "published_at": null,
+            "last_http_outcome": null,
+            "last_reconciled_at": null,
+            "buffer": {
+              "post_id": null,
+              "channel_id": null,
+              "status": null,
+              "due_at": null,
+              "sent_at": null
+            }
+          },
+          "story": {
+            "status": "not_posted",
+            "provider": null,
+            "storage_key": null,
+            "jpeg_url": null,
+            "caption_used": null,
+            "container_id": null,
+            "container_created_at": null,
+            "publish_attempted_at": null,
+            "media_id": null,
+            "permalink": null,
+            "published_at": null,
+            "last_http_outcome": null,
+            "last_reconciled_at": null,
+            "buffer": {
+              "post_id": null,
+              "channel_id": null,
+              "status": null,
+              "due_at": null,
+              "sent_at": null
+            }
+          }
+        },
+        "facebook": {
+          "status": "not_posted",
+          "post_id": null,
+          "post_url": null
+        },
+        "posted_at": null
+      },
+      "last_error": {
+        "stage": null,
+        "message": null,
+        "at": null,
+        "retry_count": 0
+      }
+    },
+    "c52eef21-4367-44e0-a374-f4f72cff5420": {
+      "story_id": "c52eef21-4367-44e0-a374-f4f72cff5420",
+      "status": "new",
+      "merged_into": null,
+      "created_at": "2026-12-30T01:00:51.583Z",
+      "updated_at": "2026-12-30T01:00:51.583Z",
       "content_package_version": 2,
       "publishing_preferences": {
         "instagram_feed": true,
@@ -1383341,6 +1383492,24 @@
       "status": "selected",
       "story_id": "30e10e57-d9b0-4d42-b064-8aeca343029e",
       "processed_at": "2026-12-30T00:00:56.615Z"
+    },
+    "feed:2026-12-29T20:00:00-05:00": {
+      "destination": "feed",
+      "slot_time": "2026-12-30T01:00:00.000Z",
+      "window_start": "2026-12-29T23:00:00.000Z",
+      "window_end": "2026-12-30T01:00:00.000Z",
+      "status": "selected",
+      "story_id": "30e10e57-d9b0-4d42-b064-8aeca343029e",
+      "processed_at": "2026-12-30T01:00:34.366Z"
+    },
+    "story:2026-12-29T20:00:00-05:00": {
+      "destination": "story",
+      "slot_time": "2026-12-30T01:00:00.000Z",
+      "window_start": "2026-12-30T00:00:00.000Z",
+      "window_end": "2026-12-30T01:00:00.000Z",
+      "status": "selected",
+      "story_id": "e6caca27-0517-49b0-8e22-ca149ef34931",
+      "processed_at": "2026-12-30T01:00:34.366Z"
     }
   }
 }
