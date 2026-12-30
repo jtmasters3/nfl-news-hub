@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50768834/sources-mike-tomlin-contract-sought-nfl-teams",
-      "source_name": "ESPN",
-      "headline": "Sources: NFL teams eyeing Tomlin face uncertainty over his Steelers contract",
-      "published_at": "2026-12-13T13:02:55.000Z",
-      "observed_at": "2026-12-13T15:50:28.674Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "PIT"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50756564/new-england-patriots-notebook-playoff-spot",
       "source_name": "ESPN",
       "headline": "Patriots face uphill battle to secure wild-card playoff spot with Chiefs on deck",
@@ -42257,6 +42235,27 @@
         "WAS"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colts-lt-bernhard-raimann-to-have-hip-surgery-will-miss-final-two-games",
+      "source_name": "Pro Football Talk",
+      "headline": "Colts LT Bernhard Raimann to have hip surgery, will miss final two games",
+      "published_at": "2026-12-30T17:50:51.000Z",
+      "observed_at": "2026-12-30T18:00:37.573Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "IND"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
