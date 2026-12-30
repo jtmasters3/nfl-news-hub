@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/spencer-rattler-is-one-the-brink-of-being-the-fourth-qb-since-1950-to-start-1-15",
-      "source_name": "Pro Football Talk",
-      "headline": "Spencer Rattler is one the brink of being the fourth QB since 1950 to start 1-15",
-      "published_at": "2026-12-13T01:00:46.000Z",
-      "observed_at": "2026-12-13T01:10:19.138Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/ohio-state-s-jeremiah-smith-becomes-fifth-true-wide-receiver-to-win-heisman-trophy",
       "source_name": "NFL.com",
       "headline": "Ohio State's Jeremiah Smith becomes fifth true wide receiver to win Heisman Trophy",
@@ -42260,6 +42241,28 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "phrase_nfl_draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/chargers-rashawn-slater-injured-reserve-guard-2027",
+      "source_name": "NFL.com",
+      "headline": "Why Chargers are considering moving Rashawn Slater to guard in 2027 after latest lost season",
+      "published_at": "2026-12-30T01:14:38.000Z",
+      "observed_at": "2026-12-30T13:20:27.808Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC",
+        "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
