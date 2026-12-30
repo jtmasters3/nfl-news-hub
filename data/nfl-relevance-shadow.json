@@ -2,30 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Bears elevate TE Qadir Ismail from the practice squad",
-      "published_at": "2026-12-12T21:08:45.000Z",
-      "observed_at": "2026-12-12T21:10:18.589Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI",
-        "MIA"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaguars-rule-parker-washington-out-for-monday-night",
       "source_name": "Pro Football Talk",
       "headline": "Jaguars rule Parker Washington out for Monday night",
@@ -42260,6 +42236,28 @@
         "WAS"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-network-reporter-retracts-portion-of-george-pickens-report",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL Network reporter retracts portion of George Pickens report",
+      "published_at": "2026-12-30T03:24:02.000Z",
+      "observed_at": "2026-12-30T03:30:38.589Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "LAR"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
