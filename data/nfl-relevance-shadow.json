@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-rams-vs-49ers-tv-channel-live-stream-time-dec-13-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Rams vs. 49ers: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-13T12:56:49.000Z",
-      "observed_at": "2026-12-13T13:00:36.255Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-giants-vs-seahawks-tv-channel-live-stream-time-dec-13-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Giants vs. Seahawks: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-13T12:56:02.000Z",
-      "observed_at": "2026-12-13T13:00:36.255Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-chargers-vs-raiders-tv-channel-live-stream-time-dec-13-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Chargers vs. Raiders: TV Channel, Live Stream, Time",
@@ -42269,6 +42225,50 @@
       "confidence": "high",
       "detected_teams": [
         "MIA"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/jacory-croskey-merritt-is-emerging-can-he-change-the-commanders-identity",
+      "source_name": "NFL.com",
+      "headline": "Jacory Croskey-Merritt is emerging. Can he change the Commanders' identity?",
+      "published_at": "2026-12-30T11:16:06.000Z",
+      "observed_at": "2026-12-30T15:30:31.872Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/giants-aaron-rodgers-news-new-york-quarterbacks",
+      "source_name": "FOX Sports",
+      "headline": "Are The Giants Actually Interested In Signing Aaron Rodgers?",
+      "published_at": "2026-12-30T15:24:50.000Z",
+      "observed_at": "2026-12-30T15:30:31.872Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "NYJ"
       ],
       "detected_category": "roster_move",
       "nfl_evidence": [
