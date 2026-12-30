@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-block-punt-take-7-0-lead-on-giants",
-      "source_name": "Pro Football Talk",
-      "headline": "Seahawks block punt, take 7-0 lead on Giants",
-      "published_at": "2026-12-13T21:43:15.000Z",
-      "observed_at": "2026-12-13T21:50:19.695Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SEA"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/deebo-samuel-52-yard-catch-leads-to-george-kittle-13-yard-touchdown-49ers-lead-7-3",
       "source_name": "Pro Football Talk",
       "headline": "Deebo Samuel 52-yard catch leads to George Kittle 13-yard touchdown, 49ers lead 7-3",
@@ -42214,6 +42192,28 @@
         "nfl_team_detected",
         "phrase_practice_squad",
         "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/could-giants-john-harbaugh-pursue-aaron-rodgers-a-lot-would-need-to-fall-in-place",
+      "source_name": "NFL.com",
+      "headline": "Could Giants, John Harbaugh pursue Aaron Rodgers? 'A lot' would need to 'fall in place'",
+      "published_at": "2026-12-30T11:21:53.000Z",
+      "observed_at": "2026-12-30T23:30:30.414Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "NYJ"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
