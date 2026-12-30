@@ -2,109 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/first-two-parts-of-quarterback-of-the-future-are-up",
-      "source_name": "Pro Football Talk",
-      "headline": "First two parts of Quarterback of the Future are up",
-      "published_at": "2026-12-13T02:13:28.000Z",
-      "observed_at": "2026-12-13T02:20:22.383Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/oklahoma-states-drew-mestemaker-the-top-projected-quarterback-declares-for-the-nfl-draft",
-      "source_name": "FOX Sports",
-      "headline": "The Race For No. 1 Begins: Oklahoma State QB Drew Mestemaker Declares For NFL Draft",
-      "published_at": "2026-12-13T03:11:03.000Z",
-      "observed_at": "2026-12-13T03:20:26.961Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/betting/lions-vs-titans-prediction-odds-pick-nfl-week-14",
-      "source_name": "FOX Sports",
-      "headline": "Lions vs. Titans Prediction, Odds, Pick For NFL Week 14",
-      "published_at": "2026-12-13T06:00:55.000Z",
-      "observed_at": "2026-12-13T06:20:21.591Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/bengals-vs-chiefs-prediction-odds-pick-nfl-week-14",
-      "source_name": "FOX Sports",
-      "headline": "Bengals vs. Chiefs Prediction, Odds, Pick For NFL Week 14",
-      "published_at": "2026-12-13T06:00:28.000Z",
-      "observed_at": "2026-12-13T06:20:21.591Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/betting/eagles-vs-colts-prediction-odds-pick-nfl-week-14",
-      "source_name": "FOX Sports",
-      "headline": "Eagles vs. Colts Prediction, Odds, Pick For NFL Week 144",
-      "published_at": "2026-12-13T06:00:17.000Z",
-      "observed_at": "2026-12-13T06:20:21.591Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/seahawks-vs-giants-prediction-odds-pick-nfl-week-14",
       "source_name": "FOX Sports",
       "headline": "Seahawks vs. Giants Prediction, Odds, Pick For NFL Week 14",
@@ -42270,6 +42167,107 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+      "source_name": "ESPN",
+      "headline": "Latest Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, playoff races",
+      "published_at": "2026-12-30T12:12:42.000Z",
+      "observed_at": "2026-12-30T14:00:46.541Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50914950/vikings-quarterback-kirk-cousins-turnovers",
+      "source_name": "ESPN",
+      "headline": "Kirk Cousins' 'critical errors' leave Vikings in tough spot",
+      "published_at": "2026-12-30T12:17:48.000Z",
+      "observed_at": "2026-12-30T14:00:46.541Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50915244/cowboys-offense-dak-prescott-brian-schottenheimer",
+      "source_name": "ESPN",
+      "headline": "Why the Cowboys' offense isn't as good as you might think",
+      "published_at": "2026-12-30T12:17:48.000Z",
+      "observed_at": "2026-12-30T14:00:46.541Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/fantasy/football/story/_/id/50913977/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te",
+      "source_name": "ESPN",
+      "headline": "Matchup rankings for Week 17: Burrow, Douglas in good spots, but what about Hubbard?",
+      "published_at": "2026-12-30T12:40:12.000Z",
+      "observed_at": "2026-12-30T14:00:46.541Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "fantasy",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/reports-aaron-rodgers-is-not-expected-to-join-the-giants",
+      "source_name": "Pro Football Talk",
+      "headline": "Reports: Aaron Rodgers is not expected to join the Giants",
+      "published_at": "2026-12-30T13:54:52.000Z",
+      "observed_at": "2026-12-30T14:00:46.541Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
