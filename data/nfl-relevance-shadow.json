@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-put-wr-luke-mccaffrey-on-injured-reserve",
-      "source_name": "Pro Football Talk",
-      "headline": "Commanders put WR Luke McCaffrey on injured reserve",
-      "published_at": "2026-12-12T21:09:18.000Z",
-      "observed_at": "2026-12-12T21:20:18.347Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "WAS"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-place-lt-penei-sewell-lb-joe-bachie-on-injured-reserve",
       "source_name": "Pro Football Talk",
       "headline": "Lions place LT Penei Sewell, LB Joe Bachie on injured reserve",
@@ -42266,6 +42243,25 @@
       ],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/randy-moss-i-told-al-davis-to-draft-calvin-johnson-and-team-us-up",
+      "source_name": "Pro Football Talk",
+      "headline": "Randy Moss: I told Al Davis to draft Calvin Johnson and team us up",
+      "published_at": "2026-12-30T09:43:23.000Z",
+      "observed_at": "2026-12-30T09:50:26.531Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
