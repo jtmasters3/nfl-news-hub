@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-miss-field-goal-at-end-of-first-half-broncos-lead-10-9",
-      "source_name": "Pro Football Talk",
-      "headline": "Jets miss field goal at end of first half, Broncos lead 10-9",
-      "published_at": "2026-12-13T19:39:05.000Z",
-      "observed_at": "2026-12-13T19:50:16.457Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "NYJ"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-lead-titans-17-10-at-halftime",
-      "source_name": "Pro Football Talk",
-      "headline": "Lions lead Titans 17-10 at halftime",
-      "published_at": "2026-12-13T19:38:15.000Z",
-      "observed_at": "2026-12-13T19:50:16.457Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TEN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelces-91st-career-touchdown-ties-things-up-in-cincinnati",
       "source_name": "Pro Football Talk",
       "headline": "Travis Kelce's 91st career touchdown ties things up in Cincinnati",
@@ -42238,6 +42194,44 @@
         "MIN"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/tom-bradys-nfl-power-rankings-bills-49ers-bears-lions-jaguars-chiefs-seahawks",
+      "source_name": "FOX Sports",
+      "headline": "Tom Brady's NFL Power Rankings: The GOAT Makes Unlikely Hall Of Fame Case For A Coach",
+      "published_at": "2026-12-30T21:10:15.000Z",
+      "observed_at": "2026-12-30T21:10:27.403Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "coaching",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-suspends-rams-backup-qb-stetson-bennett-two-games",
+      "source_name": "Pro Football Talk",
+      "headline": "NFL suspends Rams backup QB Stetson Bennett two games",
+      "published_at": "2026-12-30T21:00:37.000Z",
+      "observed_at": "2026-12-30T21:10:27.403Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR"
+      ],
+      "detected_category": "suspension",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
