@@ -2,68 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-chiefs-bengals-bills-packers-more-dec-12",
-      "source_name": "FOX Sports",
-      "headline": "How To Bet Today's Best Games: Chiefs-Bengals, Bills-Packers, More — Dec. 12",
-      "published_at": "2026-12-13T15:48:22.000Z",
-      "observed_at": "2026-12-13T16:00:28.267Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "CIN",
-        "GB",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/coaches-need-to-stop-being-aggressive-start-being-strategic",
-      "source_name": "Pro Football Talk",
-      "headline": "Coaches need to stop being \"aggressive,\" start being strategic",
-      "published_at": "2026-12-13T16:13:01.000Z",
-      "observed_at": "2026-12-13T16:20:26.910Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-tommy-devito-has-a-rib-injury",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: Tommy DeVito has a rib injury",
-      "published_at": "2026-12-13T16:28:34.000Z",
-      "observed_at": "2026-12-13T16:40:20.681Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NE"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-week-14-inactives-players-ruled-out-sunday-2026-season",
       "source_name": "NFL.com",
       "headline": "NFL Week 14 inactives: Players ruled out for Sunday's 13 games",
@@ -42253,6 +42191,67 @@
         "DEN"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-qb-rankings-index-week-17-2026-nfl-season",
+      "source_name": "NFL.com",
+      "headline": "NFL QB rankings, Week 17: Brock Purdy falls behind Josh Allen, Jared Goff",
+      "published_at": "2026-12-30T06:27:00.000Z",
+      "observed_at": "2026-12-30T18:30:30.597Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/aaron-glenn-presser-geno-smith-injury-update-jets-news",
+      "source_name": "FOX Sports",
+      "headline": "Aaron Glenn: If OK, Geno Smith, Not Cade Klubnik, Will Start For Jets vs. Vikings",
+      "published_at": "2026-12-30T18:19:38.000Z",
+      "observed_at": "2026-12-30T18:30:30.597Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NYG",
+        "NYJ"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/george-holani-set-to-return-to-practice-this-week",
+      "source_name": "Pro Football Talk",
+      "headline": "George Holani set to return to practice this week",
+      "published_at": "2026-12-30T18:23:07.000Z",
+      "observed_at": "2026-12-30T18:30:30.597Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SEA"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
