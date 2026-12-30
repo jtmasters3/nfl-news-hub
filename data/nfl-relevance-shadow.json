@@ -2,25 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/ohio-state-s-jeremiah-smith-becomes-fifth-true-wide-receiver-to-win-heisman-trophy",
-      "source_name": "NFL.com",
-      "headline": "Ohio State's Jeremiah Smith becomes fifth true wide receiver to win Heisman Trophy",
-      "published_at": "2026-12-13T01:33:22.000Z",
-      "observed_at": "2026-12-13T01:40:18.954Z",
-      "decision": "reject",
-      "classification": "college_football",
-      "confidence": "medium",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [
-        "college_football_phrase"
-      ],
-      "reason_codes": [
-        "college_marker_no_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jeremiah-smith-wins-the-2026-heisman-trophy",
       "source_name": "Pro Football Talk",
       "headline": "Jeremiah Smith wins the 2026 Heisman Trophy",
@@ -42259,6 +42240,27 @@
       "detected_teams": [
         "LAC",
         "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-could-move-rashawn-slater-to-a-new-position-in-2027",
+      "source_name": "Pro Football Talk",
+      "headline": "Chargers could move Rashawn Slater to a new position in 2027",
+      "published_at": "2026-12-30T13:28:26.000Z",
+      "observed_at": "2026-12-30T13:40:24.005Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAC"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
