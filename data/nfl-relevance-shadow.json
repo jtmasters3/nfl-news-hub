@@ -2,94 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-chargers-vs-raiders-tv-channel-live-stream-time-dec-13-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Chargers vs. Raiders: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-13T12:55:41.000Z",
-      "observed_at": "2026-12-13T13:00:36.255Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LV",
-        "LAC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-saints-vs-panthers-tv-channel-live-stream-time-dec-13-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Saints vs. Panthers: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-13T12:55:21.000Z",
-      "observed_at": "2026-12-13T13:00:36.255Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "NO"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-falcons-vs-browns-tv-channel-live-stream-time-dec-13-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Falcons vs. Browns: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-13T12:54:29.000Z",
-      "observed_at": "2026-12-13T13:00:36.255Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-texans-vs-commanders-tv-channel-live-stream-time-dec-13-2026",
-      "source_name": "FOX Sports",
-      "headline": "How to Watch Texans vs. Commanders: TV Channel, Live Stream, Time",
-      "published_at": "2026-12-13T12:53:48.000Z",
-      "observed_at": "2026-12-13T13:00:36.255Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "HOU",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/how-to-watch-chiefs-vs-bengals-tv-channel-live-stream-time-dec-13-2026",
       "source_name": "FOX Sports",
       "headline": "How to Watch Chiefs vs. Bengals: TV Channel, Live Stream, Time",
@@ -42274,6 +42186,87 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/chiefs-haven-t-had-a-big-run-in-2-months-here-s-what-they-re-doing-instead",
+      "source_name": "NFL.com",
+      "headline": "Chiefs haven't had a big run in 2 months. Here's what they're doing instead",
+      "published_at": "2026-12-30T11:46:06.000Z",
+      "observed_at": "2026-12-30T15:40:23.756Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-wednesday-dec-30",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Wednesday, Dec. 30",
+      "published_at": "2026-12-30T03:35:47.000Z",
+      "observed_at": "2026-12-30T15:40:23.756Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/ravens-vs-bengals-three-must-know-storylines-for-thursday-s-week-17-prime-time-game",
+      "source_name": "NFL.com",
+      "headline": "Ravens vs. Bengals: Three must-know storylines for Thursday's Week 17 prime-time game",
+      "published_at": "2026-12-30T03:32:17.000Z",
+      "observed_at": "2026-12-30T15:40:23.756Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "CIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/rams-playoff-odds-are-slim-but-a-glimmer-of-hope-remains-here-s-what-must-happen",
+      "source_name": "NFL.com",
+      "headline": "Rams' playoff odds are slim, but a glimmer of hope remains. Here's what must happen",
+      "published_at": "2026-12-30T01:46:06.000Z",
+      "observed_at": "2026-12-30T15:40:23.756Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
