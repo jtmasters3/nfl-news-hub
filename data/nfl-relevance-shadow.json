@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/tommy-devito-rib-injury-patriots-chiefs-availability",
-      "source_name": "NFL.com",
-      "headline": "NFL Network: Tommy DeVito suffered rib injury in loss; status in doubt for Patriots' Week 15 game",
-      "published_at": "2026-12-13T05:14:36.000Z",
-      "observed_at": "2026-12-13T17:20:21.346Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "KC",
-        "NE"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/falcons-browns-has-plenty-of-subplots",
       "source_name": "Pro Football Talk",
       "headline": "Falcons-Browns has plenty of subplots",
@@ -42258,6 +42236,26 @@
       "detected_category": "coaching",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/2027-nfl-mock-draft-drew-mestemaker-austin-simmons-no-1-4-qbs-go-top-10",
+      "source_name": "FOX Sports",
+      "headline": "2027 NFL Mock Draft: Drew Mestemaker Or Austin Simmons No. 1? 4 QBs Go In Top 10",
+      "published_at": "2026-12-30T18:48:32.000Z",
+      "observed_at": "2026-12-30T19:00:33.605Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "phrase_nfl_draft",
+        "nfl_preserving_category:draft"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
