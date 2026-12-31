@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50777989/matt-lafleur-regrets-59-yard-field-goal-try-swung-momentum-away-packers-loss-bills",
-      "source_name": "ESPN",
-      "headline": "Packers' LaFleur regrets 59-yard FG try, says headset convo led to decision",
-      "published_at": "2026-12-14T07:35:49.000Z",
-      "observed_at": "2026-12-14T07:50:28.003Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-do-not-think-tucker-kraft-tore-his-acl-but-he-might-be-out-for-the-season",
-      "source_name": "Pro Football Talk",
-      "headline": "Packers do not think Tucker Kraft tore his ACL, but he might be out for the season",
-      "published_at": "2026-12-14T09:06:50.000Z",
-      "observed_at": "2026-12-14T09:20:18.712Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "GB"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-are-3-0-against-the-nfc-north-the-rest-of-the-nfl-is-4-31-against-the-nfc-north",
       "source_name": "Pro Football Talk",
       "headline": "Bills are 3-0 against the NFC North. The rest of the NFL is 4-31 against the NFC North.",
@@ -42175,6 +42131,46 @@
       "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-31",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Thursday, Dec. 31",
+      "published_at": "2026-12-31T06:40:46.000Z",
+      "observed_at": "2026-12-31T18:50:25.234Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dan-quinn-jauan-jennings-has-a-chance-to-make-his-commanders-debut-on-saturday",
+      "source_name": "Pro Football Talk",
+      "headline": "Dan Quinn: Jauan Jennings has \"a chance\" to make his Commanders debut on Saturday",
+      "published_at": "2026-12-31T18:40:06.000Z",
+      "observed_at": "2026-12-31T18:50:25.234Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "WAS"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
