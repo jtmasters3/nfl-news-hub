@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sunday-night-football-packers-c-sean-rhyan-is-active-for-tonights-game-vs-bills",
-      "source_name": "Pro Football Talk",
-      "headline": "Sunday Night Football: Packers C Sean Rhyan is active for tonight's game vs. Bills",
-      "published_at": "2026-12-14T00:08:52.000Z",
-      "observed_at": "2026-12-14T00:20:19.691Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-goes-for-first-win-and-first-points-at-lambeau-field",
       "source_name": "Pro Football Talk",
       "headline": "Josh Allen goes for first win — and first points — at Lambeau Field",
@@ -42183,6 +42161,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2027-pro-bow-snubs-tetairoa-mcmillan-garrett-wilson-among-notable-players-left-out",
+      "source_name": "NFL.com",
+      "headline": "2027 Pro Bow snubs: Tetairoa McMillan, Garrett Wilson among notable players left out",
+      "published_at": "2026-12-31T03:30:38.000Z",
+      "observed_at": "2026-12-31T03:40:23.278Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
