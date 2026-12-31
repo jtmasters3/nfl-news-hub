@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/protect-college-sports-act-gets-a-hail-mary-pass",
-      "source_name": "Pro Football Talk",
-      "headline": "Protect College Sports Act gets a Hail Mary pass",
-      "published_at": "2026-12-14T16:10:13.000Z",
-      "observed_at": "2026-12-14T16:20:19.433Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dave-canales-jonathon-brookss-first-td-meant-a-lot-to-our-team",
       "source_name": "Pro Football Talk",
       "headline": "Dave Canales: Jonathon Brooks's first TD meant a lot to our team",
@@ -42170,6 +42153,27 @@
       "confidence": "high",
       "detected_teams": [
         "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-on-pro-bowl-snub-i-dont-play-for-those-things-i-play-to-help-my-team-win",
+      "source_name": "Pro Football Talk",
+      "headline": "Chuba Hubbard on Pro Bowl snub: I don't play for those things, I play to help my team win",
+      "published_at": "2026-12-31T23:20:51.000Z",
+      "observed_at": "2026-12-31T23:30:27.170Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
