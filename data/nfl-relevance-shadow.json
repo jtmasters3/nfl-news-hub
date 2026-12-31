@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/clock-error-bought-packers-more-time-on-sunday-night",
-      "source_name": "Pro Football Talk",
-      "headline": "Clock error bought Packers more time on Sunday night",
-      "published_at": "2026-12-14T15:18:52.000Z",
-      "observed_at": "2026-12-14T15:30:24.292Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-monday-dec-14",
-      "source_name": "NFL.com",
-      "headline": "NFL news roundup: Latest league updates from Monday, Dec. 14",
-      "published_at": "2026-12-14T03:53:33.000Z",
-      "observed_at": "2026-12-14T16:00:32.310Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-hyperbole-to-say-sundays-win-makes-us-a-contender",
       "source_name": "Pro Football Talk",
       "headline": "Joe Burrow: Hyperbole to say Sunday's win makes us a contender",
@@ -42177,6 +42139,40 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-did-not-practice-on-thursday-due-to-ankle-injury",
+      "source_name": "Pro Football Talk",
+      "headline": "Jahmyr Gibbs did not practice on Thursday due to ankle injury",
+      "published_at": "2026-12-31T22:15:53.000Z",
+      "observed_at": "2026-12-31T22:20:31.326Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "injury",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-saying-im-dirty-is-an-indictment-of-my-character",
+      "source_name": "Pro Football Talk",
+      "headline": "Zaire Franklin: \"Saying I'm dirty is an indictment of my character\"",
+      "published_at": "2026-12-31T22:15:11.000Z",
+      "observed_at": "2026-12-31T22:20:31.326Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
