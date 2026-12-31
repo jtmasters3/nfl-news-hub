@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-clinch-nfc-west-beat-rams-27-12",
-      "source_name": "Pro Football Talk",
-      "headline": "49ers clinch NFC West, beat Rams 27-12",
-      "published_at": "2026-12-14T00:21:29.000Z",
-      "observed_at": "2026-12-14T00:30:22.222Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAR",
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/falcons-abandon-run-game-flop-in-kevin-stefanski-s-return-to-cleveland-to-face-browns",
       "source_name": "NFL.com",
       "headline": "Falcons abandon run game, flop in Kevin Stefanski's return to Cleveland to face Browns",
@@ -42186,6 +42164,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
+      "source_name": "ESPN",
+      "headline": "The 2027 Pro Bowl rosters: Which players made it, and which teams were best represented?",
+      "published_at": "2026-12-31T04:19:09.000Z",
+      "observed_at": "2026-12-31T04:30:50.248Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
