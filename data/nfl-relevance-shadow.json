@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/neil-reynolds-week-14-wrap-up-2026",
-      "source_name": "NFL.com",
-      "headline": "Neil Reynolds' Week 14 Wrap Up",
-      "published_at": "2026-12-14T12:32:11.000Z",
-      "observed_at": "2026-12-14T12:40:21.974Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/packers-are-11-4-when-up-by-10-in-final-seven-minutes-the-last-two-seasons-rest-of-nfl-is-289-6",
       "source_name": "Pro Football Talk",
       "headline": "Packers are 11-4 when up by 10 in final seven minutes the last two seasons, rest of NFL is 289-6",
@@ -42174,6 +42157,28 @@
       "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zadarius-smith-confirms-fight-with-james-pearce-but-i-did-not-get-beat-up",
+      "source_name": "Pro Football Talk",
+      "headline": "Za'Darius Smith confirms fight with James Pearce, but \"I did not get beat up\"",
+      "published_at": "2026-12-31T19:55:48.000Z",
+      "observed_at": "2026-12-31T20:00:35.826Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL"
+      ],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:free_agency"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
