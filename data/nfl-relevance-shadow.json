@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/shedeur-sanders-kevin-stefanski-and-the-complicated-world-of-developing-qbs",
-      "source_name": "NFL.com",
-      "headline": "Shedeur Sanders, Kevin Stefanski and the complicated world of developing QBs",
-      "published_at": "2026-12-14T10:16:04.000Z",
-      "observed_at": "2026-12-14T13:50:19.185Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matthew-stafford-im-not-getting-into-hypotheticals-about-my-elbow",
       "source_name": "Pro Football Talk",
       "headline": "Matthew Stafford: I'm not getting into hypotheticals about my elbow",
@@ -42175,6 +42158,29 @@
       "confidence": "high",
       "detected_teams": [
         "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/vikings-waive-carson-wentz-stats-giants-steelers-news-rumors",
+      "source_name": "FOX Sports",
+      "headline": "Vikings Waive Carson Wentz; Would Giants, Steelers Make Sense For QB?",
+      "published_at": "2026-12-31T21:01:17.000Z",
+      "observed_at": "2026-12-31T21:10:21.348Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NYG",
+        "PIT"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
