@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-td-pass-gives-packers-30-13-lead-in-third-quarter",
-      "source_name": "Pro Football Talk",
-      "headline": "Jordan Love TD pass gives Packers 30-13 lead in third quarter",
-      "published_at": "2026-12-14T03:28:42.000Z",
-      "observed_at": "2026-12-14T03:40:20.701Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/eagles-players-express-support-for-nick-sirianni",
       "source_name": "Pro Football Talk",
       "headline": "Eagles players express support for Nick Sirianni",
@@ -42181,6 +42159,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-picks",
+      "source_name": "Pro Football Talk",
+      "headline": "PFT's Week 17 2026 NFL picks",
+      "published_at": "2026-12-31T15:56:22.000Z",
+      "observed_at": "2026-12-31T16:00:35.792Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
