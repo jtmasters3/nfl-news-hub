@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-are-3-0-against-the-nfc-north-the-rest-of-the-nfl-is-4-31-against-the-nfc-north",
-      "source_name": "Pro Football Talk",
-      "headline": "Bills are 3-0 against the NFC North. The rest of the NFL is 4-31 against the NFC North.",
-      "published_at": "2026-12-14T09:55:08.000Z",
-      "observed_at": "2026-12-14T10:00:37.304Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "CHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleurs-late-punt-showed-he-didnt-learn-from-how-dan-campbell-beat-him",
       "source_name": "Pro Football Talk",
       "headline": "Matt LaFleur's late punt showed he didn't learn from how Dan Campbell beat him",
@@ -42165,6 +42143,29 @@
       "confidence": "high",
       "detected_teams": [
         "WAS"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-release-carson-wentz",
+      "source_name": "Pro Football Talk",
+      "headline": "Vikings release Carson Wentz",
+      "published_at": "2026-12-31T18:51:06.000Z",
+      "observed_at": "2026-12-31T19:00:37.739Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN"
       ],
       "detected_category": "roster_move",
       "nfl_evidence": [
