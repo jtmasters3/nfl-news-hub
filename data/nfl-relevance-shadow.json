@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-14",
-      "source_name": "FOX Sports",
-      "headline": "NFL Playoff Picture: AFC & NFC Seeds Heading Into the Final Four Weeks",
-      "published_at": "2026-12-14T03:25:44.000Z",
-      "observed_at": "2026-12-14T03:40:20.701Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jordan-love-td-pass-gives-packers-30-13-lead-in-third-quarter",
       "source_name": "Pro Football Talk",
       "headline": "Jordan Love TD pass gives Packers 30-13 lead in third quarter",
@@ -42171,6 +42154,27 @@
         "NYJ"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kellen-moore-says-tyler-shough-will-remain-the-starter-once-hes-healthy",
+      "source_name": "Pro Football Talk",
+      "headline": "Kellen Moore says Tyler Shough will remain the starter once he's healthy",
+      "published_at": "2026-12-31T15:36:58.000Z",
+      "observed_at": "2026-12-31T15:50:20.903Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NO"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
