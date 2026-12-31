@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-goes-for-first-win-and-first-points-at-lambeau-field",
-      "source_name": "Pro Football Talk",
-      "headline": "Josh Allen goes for first win — and first points — at Lambeau Field",
-      "published_at": "2026-12-14T00:07:48.000Z",
-      "observed_at": "2026-12-14T00:20:19.691Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/niners-clinch-nfc-west-playoff-berth-win-rams",
       "source_name": "NFL.com",
       "headline": "Niners clinch 1st NFC West title since 2023, are 1st team to secure playoff berth after win over Rams",
@@ -42178,6 +42161,30 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pro-bowl-rosters-announced-49ers-lead-with-10-players",
+      "source_name": "Pro Football Talk",
+      "headline": "Pro Bowl rosters announced: 49ers lead with 10 players",
+      "published_at": "2026-12-31T03:38:21.000Z",
+      "observed_at": "2026-12-31T03:50:22.709Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CHI",
+        "JAX",
+        "NYJ",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
