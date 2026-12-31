@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-odds-week-15-lines-spreads-results-all-16-games",
-      "source_name": "FOX Sports",
-      "headline": "2026-27 NFL Odds Week 15: Lines, Spreads, Results For All 16 Games",
-      "published_at": "2026-12-14T05:08:47.000Z",
-      "observed_at": "2026-12-14T05:10:19.912Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-i-wish-we-would-have-punted-the-football",
-      "source_name": "Pro Football Talk",
-      "headline": "Matt LaFleur: \"I wish we would have punted the football\"",
-      "published_at": "2026-12-14T05:18:34.000Z",
-      "observed_at": "2026-12-14T05:20:18.760Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "GB"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50736856/bills-beat-packers-sunday-night-football-josh-allen-jordan-love",
       "source_name": "ESPN",
       "headline": "Josh Allen erupts in second half to key comeback Bills victory over Packers",
@@ -42172,6 +42133,49 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/robert-saleh-titans-tank-disrespectful-carnell-tate",
+      "source_name": "NFL.com",
+      "headline": "No tanks: Robert Saleh says it's 'disrespectful' to sit Carnell Tate to improve Titans' draft position",
+      "published_at": "2026-12-31T06:11:17.000Z",
+      "observed_at": "2026-12-31T18:20:45.788Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TEN"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-seem-to-be-hesitant-to-go-all-in-with-jameis-winston",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants seem to be hesitant to go all-in with Jameis Winston",
+      "published_at": "2026-12-31T18:07:39.000Z",
+      "observed_at": "2026-12-31T18:20:45.788Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
