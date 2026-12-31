@@ -2,50 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-on-sideline-tears-i-never-gave-up-teammates-never-gave-up-on-me",
-      "source_name": "Pro Football Talk",
-      "headline": "Anthony Richardson on sideline tears: I never gave up, teammates never gave up on me",
-      "published_at": "2026-12-13T23:57:07.000Z",
-      "observed_at": "2026-12-14T00:00:25.017Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/seahawks-rule-ty-okada-out-with-a-knee-injury",
-      "source_name": "Pro Football Talk",
-      "headline": "Seahawks rule Ty Okada out with a knee injury",
-      "published_at": "2026-12-14T00:02:46.000Z",
-      "observed_at": "2026-12-14T00:10:19.328Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "NYG",
-        "SEA"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50774742/browns-shedeur-sanders-dazzles-deion-hand",
       "source_name": "ESPN",
       "headline": "With Deion on hand, Shedeur on mark again in another Browns win",
@@ -42201,6 +42157,40 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2027-pro-bowl-complete-nfc-roster-revealed",
+      "source_name": "NFL.com",
+      "headline": "2027 Pro Bowl: Complete NFC roster revealed",
+      "published_at": "2026-12-31T03:00:14.000Z",
+      "observed_at": "2026-12-31T03:10:37.029Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/2027-pro-bowl-complete-afc-roster-revealed",
+      "source_name": "NFL.com",
+      "headline": "2027 Pro Bowl: Complete AFC roster revealed",
+      "published_at": "2026-12-31T03:00:12.000Z",
+      "observed_at": "2026-12-31T03:10:37.029Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
