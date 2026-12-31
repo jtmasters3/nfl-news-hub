@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/falcons-abandon-run-game-flop-in-kevin-stefanski-s-return-to-cleveland-to-face-browns",
-      "source_name": "NFL.com",
-      "headline": "Falcons abandon run game, flop in Kevin Stefanski's return to Cleveland to face Browns",
-      "published_at": "2026-12-14T12:31:04.000Z",
-      "observed_at": "2026-12-14T00:40:16.735Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "ATL",
-        "CLE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/at-least-four-sunday-games-had-headset-outages",
       "source_name": "Pro Football Talk",
       "headline": "At least four Sunday games had headset outages",
@@ -42181,6 +42159,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-a-pro-bowl-snub-panthers-have-no-selections-despite-winning-nfc-south",
+      "source_name": "Pro Football Talk",
+      "headline": "Chuba Hubbard a Pro Bowl snub, Panthers have no selections despite winning NFC South",
+      "published_at": "2026-12-31T09:06:40.000Z",
+      "observed_at": "2026-12-31T09:10:26.549Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CAR"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
