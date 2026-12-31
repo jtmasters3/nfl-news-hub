@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/game/_/gameId/401873122/bills-packers",
-      "source_name": "ESPN",
-      "headline": "Follow live: Packers take advantage of Bills' early fumble to get on the board",
-      "published_at": "2026-12-14T01:32:57.000Z",
-      "observed_at": "2026-12-14T01:40:26.618Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "GB"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50775346/mayfield-throws-1st-walk-td-pass-buccaneers-history",
       "source_name": "ESPN",
       "headline": "Mayfield stuns Ravens, throws 1st walk-off TD pass in Bucs' history",
@@ -42180,6 +42158,30 @@
       "detected_category": "trade",
       "nfl_evidence": [
         "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-giants-tried-to-sign-daniel-jones-off-falcons-practice-squad",
+      "source_name": "Pro Football Talk",
+      "headline": "Report: Giants tried to sign Daniel Jones off Falcons' practice squad",
+      "published_at": "2026-12-31T12:16:44.000Z",
+      "observed_at": "2026-12-31T12:20:26.814Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "NYG"
+      ],
+      "detected_category": "roster_move",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_practice_squad",
+        "nfl_preserving_category:roster_move"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
