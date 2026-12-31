@@ -2,44 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/headset-outage-apparently-impacted-all-games-in-the-1-00-p-m-et-window",
-      "source_name": "Pro Football Talk",
-      "headline": "Headset outage apparently impacted all games in the 1:00 p.m. ET window",
-      "published_at": "2026-12-14T02:33:24.000Z",
-      "observed_at": "2026-12-14T02:40:20.494Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-sets-franchise-record-for-td-passes-packers-lead-23-13-at-halftime",
-      "source_name": "Pro Football Talk",
-      "headline": "Josh Allen sets franchise record for TD passes, Packers lead 23-13 at halftime",
-      "published_at": "2026-12-14T03:09:46.000Z",
-      "observed_at": "2026-12-14T03:20:20.214Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB"
-      ],
-      "detected_category": "live_game_state",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-14",
       "source_name": "FOX Sports",
       "headline": "NFL Playoff Picture: AFC & NFC Seeds Heading Into the Final Four Weeks",
@@ -42166,6 +42128,49 @@
         "LAR"
       ],
       "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/can-shedeur-sanders-rebound-to-reach-playoffs-browns-qb-tuning-out-criticism-ahead-of-week-17",
+      "source_name": "NFL.com",
+      "headline": "Can Shedeur Sanders rebound to reach playoffs? Browns QB tuning out criticism ahead of Week 17",
+      "published_at": "2026-12-31T03:32:30.000Z",
+      "observed_at": "2026-12-31T15:40:22.264Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CLE"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/daniel-jones-giants-rumor-news-jj-mccarthy-injury-update-jameis-winston",
+      "source_name": "FOX Sports",
+      "headline": "Not Joking: Giants Reportedly Pursued A Daniel Jones Reunion",
+      "published_at": "2026-12-31T15:28:56.000Z",
+      "observed_at": "2026-12-31T15:40:22.264Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG",
+        "NYJ"
+      ],
+      "detected_category": "injury",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
