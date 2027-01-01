@@ -2,70 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50771972/2026-nfl-week-14-pittsburgh-steelers-jacksonville-jaguars",
-      "source_name": "ESPN",
-      "headline": "Jags dominate Steelers, move to brink of AFC South title",
-      "published_at": "2026-12-15T04:24:44.000Z",
-      "observed_at": "2026-12-15T04:30:27.694Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/49745176/2026-nfl-playoff-predictions-afc-nfc-odds-super-bowl",
-      "source_name": "ESPN",
-      "headline": "NFL playoff picture: Updated projections, chances to make the postseason",
-      "published_at": "2026-12-14T16:30:31.000Z",
-      "observed_at": "2026-12-15T04:30:27.694Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/draft2027/story/_/id/49794361/2027-nfl-draft-order-projections-first-round-picks",
-      "source_name": "ESPN",
-      "headline": "Projecting the 2027 NFL draft order: Which teams could have an early pick?",
-      "published_at": "2026-12-14T16:30:32.000Z",
-      "observed_at": "2026-12-15T04:30:27.694Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC",
-        "MIA",
-        "TEN"
-      ],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-15",
       "source_name": "FOX Sports",
       "headline": "2026 NFL Power Rankings Week 15: Every Team's Biggest X-Factor For Rest Of Season",
@@ -42213,6 +42149,70 @@
         "SF"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-week-17-fantasy-sleepers-rb-woody-marks-wr-keenan-allen-offer-upside-in-championship",
+      "source_name": "NFL.com",
+      "headline": "NFL Week 17 fantasy sleepers: RB Woody Marks, WR Keenan Allen offer upside in championship",
+      "published_at": "2027-01-01T09:28:32.000Z",
+      "observed_at": "2027-01-01T21:30:25.536Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ARI"
+      ],
+      "detected_category": "fantasy",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-dbs-coach-derrick-ansley-headed-to-auburn",
+      "source_name": "Pro Football Talk",
+      "headline": "Cowboys DBs coach Derrick Ansley headed to Auburn",
+      "published_at": "2027-01-01T21:24:32.000Z",
+      "observed_at": "2027-01-01T21:30:25.536Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-list-deonte-banks-greg-newsome-as-questionable",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants list Deonte Banks, Greg Newsome as questionable",
+      "published_at": "2027-01-01T21:20:18.000Z",
+      "observed_at": "2027-01-01T21:30:25.536Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET",
+        "NYG"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
