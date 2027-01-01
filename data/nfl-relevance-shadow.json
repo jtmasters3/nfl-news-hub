@@ -2,130 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/jaguars-qb-trevor-lawrence-placed-in-concussion-protocol-following-monday-night-win",
-      "source_name": "NFL.com",
-      "headline": "Jaguars QB Trevor Lawrence placed in concussion protocol following Monday night win",
-      "published_at": "2026-12-15T05:15:56.000Z",
-      "observed_at": "2026-12-15T05:30:31.456Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "PIT"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-after-27-9-loss-to-jaguars-we-need-to-clean-our-own-house",
-      "source_name": "Pro Football Talk",
-      "headline": "Mike McCarthy after 27-9 loss to Jaguars: We need to \"clean our own house\"",
-      "published_at": "2026-12-15T05:38:30.000Z",
-      "observed_at": "2026-12-15T05:50:18.945Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "PIT"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trevor-lawrence-enters-the-concussion-protocol-after-monday-nights-win",
-      "source_name": "Pro Football Talk",
-      "headline": "Trevor Lawrence enters the concussion protocol after Monday night's win",
-      "published_at": "2026-12-15T05:49:11.000Z",
-      "observed_at": "2026-12-15T06:00:24.401Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "injury",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50786598/jaguars-place-qb-lawrence-concussion-protocol-win",
-      "source_name": "ESPN",
-      "headline": "Jags place QB Lawrence in concussion protocol after win",
-      "published_at": "2026-12-15T05:35:13.000Z",
-      "observed_at": "2026-12-15T06:10:25.317Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "JAX",
-        "PIT"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50787037/dobbins-says-jaguars-debut-shows-done-dirty-broncos",
-      "source_name": "ESPN",
-      "headline": "Dobbins, with TD in Jags' win, says debut shows he was 'done dirty' by Broncos",
-      "published_at": "2026-12-15T06:57:04.000Z",
-      "observed_at": "2026-12-15T07:00:33.711Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "JAX"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_waived_by",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-hunter-and-dk-metcalf-scuffled-during-the-game-exchanged-words-after-the-game",
-      "source_name": "Pro Football Talk",
-      "headline": "Travis Hunter and DK Metcalf scuffled during the game, exchanged words after the game",
-      "published_at": "2026-12-15T09:25:13.000Z",
-      "observed_at": "2026-12-15T09:30:25.711Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/uk-and-ireland-week-15-broadcast-games",
       "source_name": "NFL.com",
       "headline": "UK and Ireland Week 15 Broadcast Games",
@@ -42226,6 +42102,133 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/qb-needy-giants-claim-carson-wentz-off-waivers-from-vikings",
+      "source_name": "NFL.com",
+      "headline": "NFL Network: QB-needy Giants claim Carson Wentz off waivers from Vikings",
+      "published_at": "2027-01-01T09:53:44.000Z",
+      "observed_at": "2027-01-01T22:00:26.595Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/giants-claim-carson-wentz-vikings-news-quarterbacks",
+      "source_name": "FOX Sports",
+      "headline": "Giants Reportedly Claim Vikings QB Carson Wentz Off Waivers",
+      "published_at": "2027-01-01T21:56:35.000Z",
+      "observed_at": "2027-01-01T22:00:26.595Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.foxsports.com/stories/nfl/dj-moore-dawson-knox-injury-update-bills-news-joe-brady-presser",
+      "source_name": "FOX Sports",
+      "headline": "Bills Coach Joe Brady Gives Week 17 Game Status For DJ Moore, Dawson Knox",
+      "published_at": "2027-01-01T21:42:25.000Z",
+      "observed_at": "2027-01-01T22:00:26.595Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BUF",
+        "MIA"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-place-j-j-mccarthy-on-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants place J.J. McCarthy on injured reserve",
+      "published_at": "2027-01-01T21:56:41.000Z",
+      "observed_at": "2027-01-01T22:00:26.595Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-place-cb-taron-johnson-on-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Raiders place CB Taron Johnson on injured reserve",
+      "published_at": "2027-01-01T21:55:00.000Z",
+      "observed_at": "2027-01-01T22:00:26.595Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "LV"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-pearce-goes-unclaimed-on-waivers",
+      "source_name": "Pro Football Talk",
+      "headline": "James Pearce goes unclaimed on waivers",
+      "published_at": "2027-01-01T21:50:46.000Z",
+      "observed_at": "2027-01-01T22:00:26.595Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "free_agency",
+      "nfl_evidence": [
+        "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
