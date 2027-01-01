@@ -2,47 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/usc-ot-elijah-paige-declares-for-nfl-draft",
-      "source_name": "Pro Football Talk",
-      "headline": "USC OT Elijah Paige declares for NFL draft",
-      "published_at": "2026-12-14T23:18:40.000Z",
-      "observed_at": "2026-12-14T23:30:24.292Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/josh-allen-put-cape-back-vs-packers-can-bills-qb-keep-on",
-      "source_name": "FOX Sports",
-      "headline": "Josh Allen Put His Cape Back On Vs. Packers, Can He Do It Again When It Matters?",
-      "published_at": "2026-12-14T23:39:20.000Z",
-      "observed_at": "2026-12-14T23:50:20.194Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-work-out-ol-mekhi-becton",
       "source_name": "Pro Football Talk",
       "headline": "Bills work out OL Mekhi Becton",
@@ -42203,6 +42162,49 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-emerge-from-afc-north-tour-with-three-overtime-games-1-1-1-record-against-playoff-contenders",
+      "source_name": "Pro Football Talk",
+      "headline": "Ravens emerge from AFC North tour with three overtime games, 1-1-1 record against playoff contenders",
+      "published_at": "2027-01-01T19:14:07.000Z",
+      "observed_at": "2027-01-01T19:20:18.448Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-list-lt-christian-darrisaw-lg-joe-huber-as-questionable",
+      "source_name": "Pro Football Talk",
+      "headline": "Vikings list LT Christian Darrisaw, LG Joe Huber as questionable",
+      "published_at": "2027-01-01T19:09:05.000Z",
+      "observed_at": "2027-01-01T19:20:18.448Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NYJ"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
