@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-patriots-averaged-17-20-million-viewers",
-      "source_name": "Pro Football Talk",
-      "headline": "Vikings-Patriots averaged 17.20 million viewers",
-      "published_at": "2026-12-14T22:22:09.000Z",
-      "observed_at": "2026-12-14T22:30:22.696Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "NE"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-claim-rb-gregory-desrosiers-off-waivers-place-lb-denzel-perryman-on-ir",
-      "source_name": "Pro Football Talk",
-      "headline": "Chargers claim RB Gregory Desrosiers off waivers, place LB Denzel Perryman on IR",
-      "published_at": "2026-12-14T22:39:55.000Z",
-      "observed_at": "2026-12-14T22:50:18.600Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50783443/sources-colts-cb-gardner-neck-injury-end-season",
       "source_name": "ESPN",
       "headline": "Colts CB Gardner's neck injury to end his season, sources say",
@@ -42193,6 +42150,51 @@
         "DAL"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-week-17-bold-predictions-top-3-draft-picks-yield-flashy-rookie-returns-jets-upset-vikings",
+      "source_name": "NFL.com",
+      "headline": "NFL Week 17 bold predictions: Top 3 draft picks yield flashy rookie returns; Jets upset Vikings",
+      "published_at": "2027-01-01T05:46:41.000Z",
+      "observed_at": "2027-01-01T17:50:18.881Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NYJ"
+      ],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carnell-tate-to-miss-another-game-for-titans",
+      "source_name": "Pro Football Talk",
+      "headline": "Carnell Tate to miss another game for Titans",
+      "published_at": "2027-01-01T17:38:03.000Z",
+      "observed_at": "2027-01-01T17:50:18.881Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT",
+        "TEN"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
