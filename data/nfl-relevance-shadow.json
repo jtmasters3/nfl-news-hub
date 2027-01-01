@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-dyami-brown-to-miss-time-with-knee-injury",
-      "source_name": "Pro Football Talk",
-      "headline": "Report: Dyami Brown to miss time with knee injury",
-      "published_at": "2026-12-14T19:56:09.000Z",
-      "observed_at": "2026-12-14T20:10:20.819Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "WAS"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/nfl-week-14-sunday-aftermath-can-anyone-stop-49ers-seahawks-commanders-make-playoff-push",
       "source_name": "NFL.com",
       "headline": "NFL Week 14 Sunday aftermath: Can anyone stop 49ers? Seahawks, Commanders make playoff push",
@@ -42220,6 +42199,25 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ole-miss-dt-will-echoles-declares-for-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Ole Miss DT Will Echoles declares for the 2027 draft",
+      "published_at": "2027-01-01T13:02:24.000Z",
+      "observed_at": "2027-01-01T13:10:19.000Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
