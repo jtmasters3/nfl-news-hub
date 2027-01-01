@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.foxsports.com/stories/nfl/alabama-wide-receiver-ryan-colemanwilliams-declares-for-nfl-draft-after-3-seasons",
-      "source_name": "FOX Sports",
-      "headline": "Next Stop, Sunday: Alabama Star WR Ryan Coleman-Williams Declares For NFL Draft",
-      "published_at": "2026-12-14T23:14:02.000Z",
-      "observed_at": "2026-12-14T23:30:24.292Z",
-      "decision": "keep",
-      "classification": "nfl_with_college_context",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [
-        "college_football_phrase"
-      ],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.foxsports.com/stories/nfl/big-bets-report-bettor-pockets-277k-500-14-leg-parlay",
       "source_name": "FOX Sports",
       "headline": "Big Bets Report: Bettor Pockets $277k On $500, 14-leg Parlay",
@@ -42199,6 +42177,28 @@
         "nfl_team_detected",
         "phrase_practice_squad",
         "nfl_preserving_category:roster_move"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/eagles-rookie-qb-cole-payton-has-impressed-in-practice-will-he-get-his-shot-vs-49ers",
+      "source_name": "NFL.com",
+      "headline": "Eagles rookie QB Cole Payton has impressed in practice. Will he get his shot vs. 49ers?",
+      "published_at": "2027-01-01T11:16:05.000Z",
+      "observed_at": "2027-01-01T18:50:23.532Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI",
+        "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
