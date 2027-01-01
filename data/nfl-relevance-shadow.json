@@ -2,71 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50782497/source-chargers-releasing-pass-rusher-bud-dupree",
-      "source_name": "ESPN",
-      "headline": "Source: Chargers releasing pass rusher Dupree, finally granting his request",
-      "published_at": "2026-12-14T20:55:53.000Z",
-      "observed_at": "2026-12-14T21:20:31.055Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "LAC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50782448/lions-right-tackle-miller-miss-six-weeks-knee-injury",
-      "source_name": "ESPN",
-      "headline": "Lions lose another offensive lineman as rookie Miller (knee) out 6 weeks",
-      "published_at": "2026-12-14T20:55:53.000Z",
-      "observed_at": "2026-12-14T21:20:31.055Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DET",
-        "TEN"
-      ],
-      "detected_category": "injury",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.espn.com/nfl/story/_/id/50782310/panthers-rule-top-lb-devin-lloyd-groin-sunday",
-      "source_name": "ESPN",
-      "headline": "Panthers rule out top LB Lloyd (groin) for Sunday's game vs. Bengals",
-      "published_at": "2026-12-14T20:55:53.000Z",
-      "observed_at": "2026-12-14T21:20:31.055Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CAR",
-        "CIN"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50782339/seahawks-ty-okada-bone-not-ligament-injury-knee",
       "source_name": "ESPN",
       "headline": "Seahawks safety Okada has bone injury in knee, could return this season",
@@ -42214,6 +42149,67 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50935269/nissan-stadium-final-game-replica",
+      "source_name": "ESPN",
+      "headline": "Memento for home: Titans to give out Nissan Stadium replica in stadium's final game",
+      "published_at": "2027-01-01T14:33:08.000Z",
+      "observed_at": "2027-01-01T14:40:38.457Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "TEN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rutgets-wr-kj-duff-is-entering-the-2027-draft",
+      "source_name": "Pro Football Talk",
+      "headline": "Rutgets WR KJ Duff is entering the 2027 draft",
+      "published_at": "2027-01-01T14:36:55.000Z",
+      "observed_at": "2027-01-01T14:40:38.457Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "draft",
+      "nfl_evidence": [
+        "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-division-title-is-a-stepping-stone",
+      "source_name": "Pro Football Talk",
+      "headline": "Joe Burrow: Division title is a stepping stone",
+      "published_at": "2027-01-01T14:30:38.000Z",
+      "observed_at": "2027-01-01T14:40:38.457Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "CIN"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
