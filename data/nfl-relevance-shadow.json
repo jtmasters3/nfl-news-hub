@@ -2,29 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-week-14-sunday-aftermath-can-anyone-stop-49ers-seahawks-commanders-make-playoff-push",
-      "source_name": "NFL.com",
-      "headline": "NFL Week 14 Sunday aftermath: Can anyone stop 49ers? Seahawks, Commanders make playoff push",
-      "published_at": "2026-12-14T08:20:38.000Z",
-      "observed_at": "2026-12-14T20:30:24.139Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF",
-        "SEA",
-        "WAS"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-lb-devin-lloyd-wont-play-in-week-15",
       "source_name": "Pro Football Talk",
       "headline": "Panthers LB Devin Lloyd won't play in Week 15",
@@ -42218,6 +42195,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/byron-murphy-ii-was-pissed-off-over-pro-bowl-snub",
+      "source_name": "Pro Football Talk",
+      "headline": "Byron Murphy II was \"pissed off\" over Pro Bowl snub",
+      "published_at": "2027-01-01T13:41:20.000Z",
+      "observed_at": "2027-01-01T13:50:20.845Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "SEA"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
