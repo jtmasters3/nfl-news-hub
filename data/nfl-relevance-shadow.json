@@ -2,49 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-estimate-mike-evans-as-non-participant-monday-deebo-samuel-limited",
-      "source_name": "Pro Football Talk",
-      "headline": "49ers estimate Mike Evans as non-participant Monday, Deebo Samuel limited",
-      "published_at": "2026-12-14T22:55:45.000Z",
-      "observed_at": "2026-12-14T23:00:36.747Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SF"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.foxsports.com/stories/nfl/week-14-plays-stood-out-packers-collapse-joe-burrow-kyle-shanahan",
-      "source_name": "FOX Sports",
-      "headline": "Inside Another Late-Game Packers Collapse: How Josh Allen Tore Green Bay Apart",
-      "published_at": "2026-12-14T22:45:44.000Z",
-      "observed_at": "2026-12-14T23:10:16.790Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "GB"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-list-derwin-james-as-limited-in-return-to-practice",
       "source_name": "Pro Football Talk",
       "headline": "Chargers list Derwin James as limited in return to practice",
@@ -42205,6 +42162,45 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.espn.com/nfl/story/_/id/50938742/wr-ceedee-lamb-not-expected-clear-concussion-protocol",
+      "source_name": "ESPN",
+      "headline": "Cowboys WR Lamb not expected to clear protocol before Giants game",
+      "published_at": "2027-01-01T17:16:13.000Z",
+      "observed_at": "2027-01-01T18:20:35.209Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "NYG"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-community-celebrates-new-years-day-on-social-media-2027",
+      "source_name": "NFL.com",
+      "headline": "NFL community celebrates New Years Day on social media",
+      "published_at": "2027-01-01T06:14:32.000Z",
+      "observed_at": "2027-01-01T18:20:35.209Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
