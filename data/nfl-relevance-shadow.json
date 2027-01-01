@@ -2,45 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-von-miller-josh-downs-andre-cisco-on-track-to-play-18-games-this-season",
-      "source_name": "Pro Football Talk",
-      "headline": "Kirk Cousins, Von Miller, Josh Downs, Andre Cisco on track to play 18 games this season",
-      "published_at": "2026-12-15T12:44:13.000Z",
-      "observed_at": "2026-12-15T13:00:29.441Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nfl.com/news/j-k-dobbins-runs-for-touchdown-in-jaguars-debut-says-he-was-done-dirty-by-broncos",
-      "source_name": "NFL.com",
-      "headline": "J.K. Dobbins runs for touchdown in Jaguars debut, says he was 'done dirty' by Broncos",
-      "published_at": "2026-12-15T01:35:00.000Z",
-      "observed_at": "2026-12-15T13:40:19.886Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "DEN",
-        "JAX"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.espn.com/nfl/story/_/id/50783365/week-15-seven-things-solak-thinks-packers-jets-chiefs",
       "source_name": "ESPN",
       "headline": "Seven things Solak thinks entering Week 15: Packers will be the best team to not make the playoffs?",
@@ -42225,6 +42186,50 @@
       "detected_teams": [
         "MIN",
         "NYG"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-wr-ceedee-lamb-officially-doubtful",
+      "source_name": "Pro Football Talk",
+      "headline": "Cowboys WR CeeDee Lamb officially doubtful",
+      "published_at": "2027-01-01T22:26:55.000Z",
+      "observed_at": "2027-01-01T22:30:22.690Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "NYG"
+      ],
+      "detected_category": "coaching",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-rule-out-five-list-five-as-questionable",
+      "source_name": "Pro Football Talk",
+      "headline": "49ers rule out five, list five as questionable",
+      "published_at": "2027-01-01T22:18:02.000Z",
+      "observed_at": "2027-01-01T22:30:22.690Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PHI",
+        "SF"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
