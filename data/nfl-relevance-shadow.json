@@ -2,23 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/espn/betting/story/_/id/50780613/2026-nfl-week-15-schedule-odds-point-spreads-totals",
-      "source_name": "ESPN",
-      "headline": "Lines, spreads and totals for every game in Week 15",
-      "published_at": "2026-12-14T18:08:45.000Z",
-      "observed_at": "2026-12-14T18:30:33.255Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-tucker-kraft-likely-out-for-season-due-to-mcl-tear",
       "source_name": "Pro Football Talk",
       "headline": "Report: Tucker Kraft likely out for season due to MCL tear",
@@ -42198,6 +42181,28 @@
       "confidence": "high",
       "detected_teams": [
         "SF"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-ravens-bengals-tied-17-17-at-halftime",
+      "source_name": "Pro Football Talk",
+      "headline": "Thursday Night Football: Ravens, Bengals tied 17-17 at halftime",
+      "published_at": "2027-01-01T02:47:45.000Z",
+      "observed_at": "2027-01-01T02:50:20.273Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "BAL",
+        "CIN"
       ],
       "detected_category": "league_news",
       "nfl_evidence": [
