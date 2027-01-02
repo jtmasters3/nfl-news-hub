@@ -2,67 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-15-can-impact-afc-nfc-playoff-pictures",
-      "source_name": "NFL.com",
-      "headline": "NFL postseason probabilities: How Week 15 can impact AFC, NFC playoff pictures",
-      "published_at": "2026-12-15T07:07:16.000Z",
-      "observed_at": "2026-12-15T19:20:21.789Z",
-      "decision": "keep",
-      "classification": "ambiguous",
-      "confidence": "low",
-      "detected_teams": [],
-      "detected_category": "league_news",
-      "nfl_evidence": [],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "no_signal_fail_open"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dolphins-waive-wr-jared-wayne",
-      "source_name": "Pro Football Talk",
-      "headline": "Dolphins waive WR Jared Wayne",
-      "published_at": "2026-12-15T19:31:40.000Z",
-      "observed_at": "2026-12-15T19:40:18.915Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIA"
-      ],
-      "detected_category": "free_agency",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:free_agency"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-will-wear-red-helmets-saturday-ditch-plans-to-wear-nickel-city-alternates",
-      "source_name": "Pro Football Talk",
-      "headline": "Bills will wear red helmets Saturday, ditch plans to wear \"Nickel City\" alternates",
-      "published_at": "2026-12-15T19:27:51.000Z",
-      "observed_at": "2026-12-15T19:40:18.915Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BUF",
-        "LAC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/colston-loveland-is-not-expected-to-practice-in-week-15",
       "source_name": "Pro Football Talk",
       "headline": "Colston Loveland is not expected to practice in Week 15",
@@ -42245,6 +42184,75 @@
       "nfl_evidence": [
         "nfl_team_detected",
         "nfl_preserving_category:free_agency"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/week-17-saturday-inactives-washington-commanders-at-jacksonville-jaguars-kansas-city-chiefs-at-los-angeles-chargers",
+      "source_name": "NFL.com",
+      "headline": "Week 17 Saturday inactives: Washington Commanders at Jacksonville Jaguars; Kansas City Chiefs at Los Angeles Chargers",
+      "published_at": "2027-01-02T08:04:50.000Z",
+      "observed_at": "2027-01-02T20:10:17.419Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX",
+        "KC",
+        "LAC",
+        "LAR",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-active-for-the-commanders-jessie-bates-inactive-for-jacksonville",
+      "source_name": "Pro Football Talk",
+      "headline": "Stefon Diggs is active for the Commanders, Jessie Bates inactive for Jacksonville",
+      "published_at": "2027-01-02T20:08:43.000Z",
+      "observed_at": "2027-01-02T20:10:17.419Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "JAX",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jets-to-elevate-qb-will-levis-for-sundays-game",
+      "source_name": "Pro Football Talk",
+      "headline": "Jets to elevate QB Will Levis for Sunday's game",
+      "published_at": "2027-01-02T20:02:32.000Z",
+      "observed_at": "2027-01-02T20:10:17.419Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "MIN",
+        "NYJ"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
