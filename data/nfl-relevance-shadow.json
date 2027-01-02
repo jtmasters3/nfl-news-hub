@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/giants-room-for-error-has-evaporated-ny-could-lose-hold-of-nfc-east-with-loss-to-browns",
-      "source_name": "NFL.com",
-      "headline": "Giants' room for error has evaporated: NY could lose hold of NFC East with loss to Browns",
-      "published_at": "2026-12-15T01:01:07.000Z",
-      "observed_at": "2026-12-15T15:10:19.955Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CLE",
-        "NYG"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/have-the-bengals-bought-into-offensive-balance-win-vs-chiefs-showed-new-dimension",
       "source_name": "NFL.com",
       "headline": "Have the Bengals bought into offensive balance? Win vs. Chiefs showed new dimension",
@@ -42231,6 +42209,23 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-set-to-surpass-peyton-manning-for-most-passing-yards-in-first-10-years",
+      "source_name": "Pro Football Talk",
+      "headline": "Patrick Mahomes set to surpass Peyton Manning for most passing yards in first 10 years",
+      "published_at": "2027-01-02T09:11:26.000Z",
+      "observed_at": "2027-01-02T09:20:17.849Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
