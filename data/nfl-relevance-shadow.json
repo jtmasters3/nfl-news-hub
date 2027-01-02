@@ -2,28 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/have-the-bengals-bought-into-offensive-balance-win-vs-chiefs-showed-new-dimension",
-      "source_name": "NFL.com",
-      "headline": "Have the Bengals bought into offensive balance? Win vs. Chiefs showed new dimension",
-      "published_at": "2026-12-15T11:46:06.000Z",
-      "observed_at": "2026-12-15T15:20:23.203Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CIN",
-        "KC"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/vikings-lb-blake-cashman-says-he-s-frustrated-with-contract-situation",
       "source_name": "NFL.com",
       "headline": "Vikings LB Blake Cashman says he's 'frustrated' with contract situation",
@@ -42226,6 +42204,36 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-play-up-or-down-to-the-level-of-their-opponent-like-no-other-nfl-team",
+      "source_name": "Pro Football Talk",
+      "headline": "Commanders play up or down to the level of their opponent like no other NFL team",
+      "published_at": "2027-01-02T10:16:58.000Z",
+      "observed_at": "2027-01-02T10:30:22.749Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "ATL",
+        "CIN",
+        "DAL",
+        "IND",
+        "MIN",
+        "NYG",
+        "PHI",
+        "SEA",
+        "TEN",
+        "WAS"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
