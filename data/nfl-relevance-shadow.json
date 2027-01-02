@@ -2,51 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-havent-ruled-out-lamar-jackson-return-this-season",
-      "source_name": "Pro Football Talk",
-      "headline": "Ravens haven't ruled out Lamar Jackson return this season",
-      "published_at": "2026-12-15T14:25:16.000Z",
-      "observed_at": "2026-12-15T14:40:24.329Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "BAL",
-        "TB"
-      ],
-      "detected_category": "coaching",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/blake-cashman-frustrated-by-lack-of-contract-extension",
-      "source_name": "Pro Football Talk",
-      "headline": "Blake Cashman \"frustrated\" by lack of contract extension",
-      "published_at": "2026-12-15T14:15:27.000Z",
-      "observed_at": "2026-12-15T14:40:24.329Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "NE"
-      ],
-      "detected_category": "contract",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:contract"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/the-seahawks-are-looking-special-once-again-in-more-ways-than-one",
       "source_name": "NFL.com",
       "headline": "The Seahawks are looking special once again, in more ways than one",
@@ -42238,6 +42193,44 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/lions-lb-jack-campbell-says-in-instagram-post-that-he-has-full-movement-in-all-extremities",
+      "source_name": "NFL.com",
+      "headline": "Lions LB Jack Campbell says in Instagram post that he has full movement in all extremities",
+      "published_at": "2027-01-02T01:45:22.000Z",
+      "observed_at": "2027-01-02T01:50:18.884Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DET"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/heres-an-idea-for-making-week-18-more-relevant",
+      "source_name": "Pro Football Talk",
+      "headline": "Here's an idea for making Week 18 more relevant",
+      "published_at": "2027-01-02T01:44:23.000Z",
+      "observed_at": "2027-01-02T01:50:18.884Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
       ]
     }
   ]
