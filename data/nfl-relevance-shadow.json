@@ -2,27 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nfl.com/news/the-seahawks-are-looking-special-once-again-in-more-ways-than-one",
-      "source_name": "NFL.com",
-      "headline": "The Seahawks are looking special once again, in more ways than one",
-      "published_at": "2026-12-15T01:31:06.000Z",
-      "observed_at": "2026-12-15T14:50:17.952Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "SEA"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/giants-room-for-error-has-evaporated-ny-could-lose-hold-of-nfc-east-with-loss-to-browns",
       "source_name": "NFL.com",
       "headline": "Giants' room for error has evaporated: NY could lose hold of NFC East with loss to Browns",
@@ -42231,6 +42210,27 @@
       "non_nfl_evidence": [],
       "reason_codes": [
         "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/travis-kelce-goes-for-his-eighth-1-000-yard-season-twice-as-many-as-any-tight-end",
+      "source_name": "Pro Football Talk",
+      "headline": "Travis Kelce goes for his eighth 1,000-yard season, twice as many as any tight end",
+      "published_at": "2027-01-02T04:13:43.000Z",
+      "observed_at": "2027-01-02T04:20:20.499Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "KC"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
       ]
     }
   ]
