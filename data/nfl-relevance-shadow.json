@@ -2,26 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.espn.com/college-football/story/_/id/50789493/clemson-db-ashton-hampton-declares-nfl-draft",
-      "source_name": "ESPN",
-      "headline": "Clemson DB Hampton, a potential top-10 pick, declares for NFL draft",
-      "published_at": "2026-12-15T16:38:32.000Z",
-      "observed_at": "2026-12-15T16:50:28.087Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [],
-      "detected_category": "draft",
-      "nfl_evidence": [
-        "phrase_nfl_draft",
-        "nfl_preserving_category:draft"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/liam-coen-we-have-a-lot-of-confidence-in-quinn-ewers-if-trevor-lawrence-cant-play",
       "source_name": "Pro Football Talk",
       "headline": "Liam Coen: We have a lot of confidence in Quinn Ewers if Trevor Lawrence can't play",
@@ -42245,6 +42225,28 @@
         "nfl_team_detected",
         "phrase_nfl_draft",
         "nfl_preserving_category:draft"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-nflpa-will-do-battle-over-aaron-rodgerss-guaranteed-salary",
+      "source_name": "Pro Football Talk",
+      "headline": "Steelers, NFLPA will do battle over Aaron Rodgers's guaranteed salary",
+      "published_at": "2027-01-02T15:29:35.000Z",
+      "observed_at": "2027-01-02T15:40:19.150Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT"
+      ],
+      "detected_category": "league_news",
+      "nfl_evidence": [
+        "nfl_team_detected",
+        "phrase_nflpa"
       ],
       "non_nfl_evidence": [],
       "reason_codes": [
