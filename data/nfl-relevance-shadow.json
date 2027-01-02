@@ -2,74 +2,6 @@
   "schema_version": 1,
   "observations": [
     {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/with-stadium-bill-signed-into-law-bears-welcome-opportunity-to-build-in-illinois",
-      "source_name": "Pro Football Talk",
-      "headline": "With stadium bill signed into law, Bears welcome \"opportunity to build\" in Illinois",
-      "published_at": "2026-12-15T17:55:17.000Z",
-      "observed_at": "2026-12-15T18:00:34.352Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "CHI"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-agree-to-sign-lb-josh-ross-off-seahawks-practice-squad",
-      "source_name": "Pro Football Talk",
-      "headline": "Vikings agree to sign LB Josh Ross off Seahawks practice squad",
-      "published_at": "2026-12-15T17:49:40.000Z",
-      "observed_at": "2026-12-15T18:00:34.352Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "MIN",
-        "SEA"
-      ],
-      "detected_category": "roster_move",
-      "nfl_evidence": [
-        "nfl_team_detected",
-        "phrase_practice_squad",
-        "nfl_preserving_category:roster_move"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
-      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-milton-will-remain-the-eagles-starting-quarterback",
-      "source_name": "Pro Football Talk",
-      "headline": "Joe Milton will remain the Eagles' starting quarterback",
-      "published_at": "2026-12-15T18:09:32.000Z",
-      "observed_at": "2026-12-15T18:20:21.447Z",
-      "decision": "keep",
-      "classification": "nfl",
-      "confidence": "high",
-      "detected_teams": [
-        "IND",
-        "PHI"
-      ],
-      "detected_category": "league_news",
-      "nfl_evidence": [
-        "nfl_team_detected"
-      ],
-      "non_nfl_evidence": [],
-      "reason_codes": [
-        "kept_strong_nfl_evidence"
-      ]
-    },
-    {
       "source_url": "https://www.nfl.com/news/what-are-bears-areas-of-concern-ahead-of-4-game-gantlet-to-finish-season",
       "source_name": "NFL.com",
       "headline": "What are Bears' areas of concern ahead of 4-game gantlet to finish season?",
@@ -42245,6 +42177,67 @@
         "NYG"
       ],
       "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-saturday-jan-2",
+      "source_name": "NFL.com",
+      "headline": "NFL news roundup: Latest league updates from Saturday, Jan. 2",
+      "published_at": "2027-01-02T06:26:45.000Z",
+      "observed_at": "2027-01-02T18:30:24.732Z",
+      "decision": "keep",
+      "classification": "ambiguous",
+      "confidence": "low",
+      "detected_teams": [],
+      "detected_category": "league_news",
+      "nfl_evidence": [],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "no_signal_fail_open"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-to-activate-g-mason-mccormick-from-injured-reserve",
+      "source_name": "Pro Football Talk",
+      "headline": "Steelers to activate G Mason McCormick from injured reserve",
+      "published_at": "2027-01-02T18:25:51.000Z",
+      "observed_at": "2027-01-02T18:30:24.732Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "PIT",
+        "TEN"
+      ],
+      "detected_category": "injury",
+      "nfl_evidence": [
+        "nfl_team_detected"
+      ],
+      "non_nfl_evidence": [],
+      "reason_codes": [
+        "kept_strong_nfl_evidence"
+      ]
+    },
+    {
+      "source_url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-rule-cb-deonte-banks-out-for-sunday",
+      "source_name": "Pro Football Talk",
+      "headline": "Giants rule CB Deonte Banks out for Sunday",
+      "published_at": "2027-01-02T18:18:21.000Z",
+      "observed_at": "2027-01-02T18:30:24.732Z",
+      "decision": "keep",
+      "classification": "nfl",
+      "confidence": "high",
+      "detected_teams": [
+        "DAL",
+        "NYG"
+      ],
+      "detected_category": "league_news",
       "nfl_evidence": [
         "nfl_team_detected"
       ],
